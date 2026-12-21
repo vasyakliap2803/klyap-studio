@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Хмільний Борсук — крафтова пивоварня</title>
+  <meta name="claude:search" content="Лендинг крафтової пивоварні «Хмільний Борсук»: перевірка віку на вході, лінійка пива з фільтром стилів і шкалами міцності та гіркоти, конструктор дегустаційного сету з чотирьох келихів, процес варіння, табло кранів у тапрумі, бронювання екскурсії і афіша подій. Індустріальний темний стиль з гірчично-жовтим акцентом, вузькі гротескні заголовки і справжні фото пивоварні.">
+  <meta name="description" content="Хмільний Борсук — крафтова пивоварня і тапрум у Львові. 16 кранів, екскурсії з дегустацією, власні IPA, стаути і сауери.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="locked">
+
+<!-- AGE GATE -->
+<div class="gate" data-gate role="dialog" aria-modal="true" aria-labelledby="gate-t">
+  <div class="gate__box">
+    <svg class="badger" viewBox="0 0 120 80" aria-hidden="true"><path d="M8 52c4-22 26-38 52-38s48 16 52 38c-8 10-28 18-52 18S16 62 8 52z" class="badger__head"/><path d="M60 14c-6 0-12 6-14 22-2 16 6 30 14 30s16-14 14-30C72 20 66 14 60 14z" class="badger__stripe"/><circle cx="40" cy="44" r="4"/><circle cx="80" cy="44" r="4"/><ellipse cx="60" cy="64" rx="7" ry="5"/></svg>
+    <h2 id="gate-t">Вам уже є 18?</h2>
+    <p>Сайт про пиво, тож Борсук мусить спитати. Зловживання алкоголем шкодить вашому здоров'ю.</p>
+    <div class="gate__btns">
+      <button class="btn btn--yel" data-gate-yes>Так, мені 18+</button>
+      <button class="btn btn--line" data-gate-no>Ні</button>
+    </div>
+    <p class="gate__no" data-gate-msg hidden>Повертайтесь пізніше! А поки — наш домашній лимонад з хмелем чекає в тапрумі.</p>
+  </div>
+</div>
+
+<header class="hd" data-hd>
+  <div class="cnt hd__in">
+    <a href="#top" class="logo" aria-label="Хмільний Борсук — на головну">
+      <svg viewBox="0 0 120 80" aria-hidden="true"><path d="M8 52c4-22 26-38 52-38s48 16 52 38c-8 10-28 18-52 18S16 62 8 52z" class="badger__head"/><path d="M60 14c-6 0-12 6-14 22-2 16 6 30 14 30s16-14 14-30C72 20 66 14 60 14z" class="badger__stripe"/><circle cx="40" cy="44" r="4"/><circle cx="80" cy="44" r="4"/><ellipse cx="60" cy="64" rx="7" ry="5"/></svg>
+      <span>Хмільний<br>Борсук</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Головне меню">
+      <a href="#beers">Пиво</a>
+      <a href="#flight">Сет</a>
+      <a href="#taps">Тапрум</a>
+      <a href="#tour">Екскурсії</a>
+      <a href="#events">Події</a>
+    </nav>
+    <a href="#tour" class="btn btn--yel hd__cta">Забронювати тур</a>
+    <button class="burger" aria-label="Відкрити меню" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg" style="background-image:url(img/hero.jpg)" aria-hidden="true"></div>
+    <div class="cnt hero__in">
+      <p class="tag reveal">Львів · варимо з 2016</p>
+      <h1 class="hero__title reveal"><span>Хмільний</span><span class="outline">Борсук</span></h1>
+      <p class="hero__lead reveal">Маленька пивоварня з великим характером. Варимо 14 сортів — від прозорого лагеру до чорного як ніч імперського стауту — і наливаємо їх просто з танків у нашому тапрумі на Підзамчі.</p>
+      <div class="hero__btns reveal">
+        <a href="#beers" class="btn btn--yel">Наше пиво</a>
+        <a href="#taps" class="btn btn--line">Що зараз на кранах</a>
+      </div>
+      <div class="hero__glass reveal" aria-hidden="true">
+        <div class="glass glass--hero"><i class="glass__beer"></i><i class="glass__foam"></i><b></b><b></b><b></b><b></b></div>
+      </div>
+      <div class="seal" aria-hidden="true">
+        <svg viewBox="0 0 120 120"><defs><path id="ring" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><text><textPath href="#ring">крафт · Львів · нефільтроване · живе ·</textPath></text></svg>
+        <b>14</b><span>сортів</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="stripe" aria-hidden="true"><div class="stripe__in">
+    <span>IPA</span><i>✦</i><span>Лагер</span><i>✦</i><span>Стаут</span><i>✦</i><span>Сауер</span><i>✦</i><span>Пшеничне</span><i>✦</i><span>Портер</span><i>✦</i>
+    <span>IPA</span><i>✦</i><span>Лагер</span><i>✦</i><span>Стаут</span><i>✦</i><span>Сауер</span><i>✦</i><span>Пшеничне</span><i>✦</i><span>Портер</span><i>✦</i>
+  </div></div>
+
+  <!-- BEERS -->
+  <section class="sec" id="beers">
+    <div class="cnt">
+      <div class="sec__top">
+        <h2 class="reveal">Лінійка<br><span class="yel">пива</span></h2>
+        <div class="flt reveal" data-flt role="group" aria-label="Фільтр стилів">
+          <button class="is-on" data-f="all">Усі</button>
+          <button data-f="lager">Лагери</button>
+          <button data-f="ipa">IPA</button>
+          <button data-f="dark">Темні</button>
+          <button data-f="sour">Сауери</button>
+        </div>
+      </div>
+      <div class="beers" data-beers></div>
+    </div>
+  </section>
+
+  <!-- FLIGHT -->
+  <section class="sec flight" id="flight">
+    <div class="cnt flight__grid">
+      <div>
+        <h2 class="reveal">Зберіть<br><span class="yel">дегустаційний</span> сет</h2>
+        <p class="lead reveal">Чотири келихи по 150 мл на дерев'яній дошці. Натискайте «+ у сет» біля будь-якого пива вище або оберіть тут — і дошка наповниться.</p>
+        <div class="mini reveal" data-mini></div>
+      </div>
+      <div class="board reveal">
+        <img src="img/flight.jpg" alt="Дегустаційний сет з п'яти сортів пива на дерев'яній дошці" class="board__photo" loading="lazy">
+        <div class="tray" data-tray aria-live="polite"></div>
+        <div class="board__foot">
+          <div><span data-flight-info>Оберіть 4 сорти</span><b data-flight-price>0 ₴</b></div>
+          <div class="board__btns">
+            <button class="btn btn--line btn--sm" data-flight-clear>Очистити</button>
+            <button class="btn btn--yel btn--sm" data-flight-go>Замовити в тапрумі</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="sec process" data-process>
+    <div class="cnt">
+      <h2 class="reveal">Від зерна<br>до <span class="yel">келиха</span></h2>
+      <div class="line"><i data-line></i></div>
+      <ol class="steps">
+        <li><b>01 дн</b><h3>Солод</h3><p>Чеський пілзнер, німецький мюнхенський і трохи шоколадного солоду для темних.</p></li>
+        <li><b>02 дн</b><h3>Затирання</h3><p>90 хвилин при 66°C у 10-гектолітровому варильному котлі.</p></li>
+        <li><b>03 дн</b><h3>Хмелювання</h3><p>Цитра, Мозаїк і український Слов'янка — тричі за варку і ще раз «на холодну».</p></li>
+        <li><b>04 тиж</b><h3>Бродіння</h3><p>Від двох тижнів для IPA до трьох місяців у бочках з-під бурбону для стаутів.</p></li>
+        <li><b>05 год</b><h3>Розлив</h3><p>Без фільтрації та пастеризації — пиво живе, тому п'ємо свіжим.</p></li>
+      </ol>
+      <div class="process__pics">
+        <img src="img/tanks.jpg" alt="Пивоварня зі сталевими танками" class="reveal" loading="lazy">
+        <img src="img/hopfield.jpg" alt="Хмільник з високими рядами хмелю" class="reveal" loading="lazy">
+        <img src="img/barrels.jpg" alt="Дубові бочки для витримки" class="reveal" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- TAPS -->
+  <section class="sec taps" id="taps">
+    <div class="cnt taps__grid">
+      <div class="taps__pic reveal">
+        <img src="img/taps.jpg" alt="Ряд пивних кранів у тапрумі" loading="lazy">
+        <div class="hours"><b>Тапрум</b><span>Пн–Чт 16:00–00:00<br>Пт–Нд 13:00–02:00</span><span class="hours__now" data-open></span></div>
+      </div>
+      <div class="chalk reveal">
+        <div class="chalk__head"><h2>На кранах зараз</h2><span data-updated>оновлено щойно</span></div>
+        <ul data-taps></ul>
+        <p class="chalk__note">0,33 / 0,5 л · рівень у кезі оновлюється в реальному часі (демо)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOUR -->
+  <section class="sec tour" id="tour">
+    <div class="tour__bg" style="background-image:url(img/people.jpg)" aria-hidden="true"></div>
+    <div class="cnt tour__grid">
+      <div>
+        <h2 class="reveal">Екскурсія<br>на <span class="yel">пивоварню</span></h2>
+        <p class="lead reveal">90 хвилин серед танків з головним пивоваром: понюхаєте хміль, скуштуєте сусло просто з котла і завершите дегустацією 6 сортів з закусками.</p>
+        <ul class="tour__inc reveal">
+          <li>Дегустація 6 сортів по 100 мл</li>
+          <li>Сирна тарілка і пивні горішки</li>
+          <li>Келих з логотипом на згадку</li>
+        </ul>
+      </div>
+      <form class="tform reveal" data-tour novalidate>
+        <label class="fl"><span>Дата</span><input type="date" name="date" required></label>
+        <div class="fl"><span>Час</span><div class="tslots" data-tslots></div></div>
+        <div class="fl"><span>Учасників</span>
+          <div class="ctr"><button type="button" data-p="-1" aria-label="Менше">−</button><output data-pp>2</output><button type="button" data-p="1" aria-label="Більше">+</button></div>
+        </div>
+        <label class="fl"><span>Ім'я</span><input type="text" name="name" placeholder="Ваше ім'я" required></label>
+        <label class="fl"><span>Телефон</span><input type="tel" name="phone" placeholder="+380" required></label>
+        <div class="tform__sum"><span>До сплати</span><b data-tour-sum>900 ₴</b></div>
+        <p class="err" data-err hidden>Оберіть час і заповніть ім'я та телефон.</p>
+        <button class="btn btn--yel btn--w" type="submit">Забронювати</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- EVENTS -->
+  <section class="sec" id="events">
+    <div class="cnt">
+      <h2 class="reveal">Афіша<br><span class="yel">тапруму</span></h2>
+      <ul class="events" data-events></ul>
+    </div>
+  </section>
+  <!-- PHOTO STRIP -->
+  <section class="shots" aria-label="Фото з тапруму">
+    <div class="cnt shots__head"><h2 class="reveal">@borsuk<span class="yel">.beer</span></h2><p class="reveal">Відмічайте нас — найкращі фото потрапляють на стіну тапруму.</p></div>
+    <div class="shots__row">
+      <figure><img src="img/pour.jpg" alt="Пиво наливають з крана" loading="lazy"></figure>
+      <figure><img src="img/hops.jpg" alt="Шишки хмелю на тлі неба" loading="lazy"></figure>
+      <figure><img src="img/drops.jpg" alt="Краплі на холодному келиху" loading="lazy"></figure>
+      <figure><img src="img/three.jpg" alt="Три келихи пива серед хмелю" loading="lazy"></figure>
+      <figure><img src="img/golden.jpg" alt="Два келихи світлого пива" loading="lazy"></figure>
+      <figure><img src="img/tap.jpg" alt="Рука наливає пиво в келих" loading="lazy"></figure>
+      <figure><img src="img/dark.jpg" alt="Пиво на темному барі" loading="lazy"></figure>
+    </div>
+  </section>
+</main>
+
+<footer class="ft">
+  <div class="cnt ft__in">
+    <div class="ft__big">Пий<br>свіже.<br><span class="yel">Пий<br>розумно.</span></div>
+    <div class="ft__cols">
+      <div><h4>Тапрум</h4><p>Львів, вул. Хмельницького, 88<br>+38 (032) 290 55 16</p></div>
+      <div><h4>Пишіть</h4><p>hello@borsuk.beer<br>Instagram / Untappd</p></div>
+      <div><h4>Опт</h4><p>Кеги для барів і ресторанів<br>b2b@borsuk.beer</p></div>
+    </div>
+  </div>
+  <div class="cnt ft__bot"><span>© 2026 Хмільний Борсук. Концепт-сайт для портфоліо. Фото: Unsplash.</span><span>Надмірне вживання алкоголю шкодить вашому здоров'ю. 18+</span></div>
+</footer>
+
+<div class="toast" data-toast role="status"></div>
+<div class="modal" data-modal hidden>
+  <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="mt">
+    <h3 id="mt" data-mt>Будьмо!</h3>
+    <p data-mp></p>
+    <button class="btn btn--yel" data-mclose>Супер</button>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

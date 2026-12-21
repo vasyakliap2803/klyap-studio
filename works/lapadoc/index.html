@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ЛапаДок — ветеринарна клініка 24/7</title>
+<meta name="claude:search" content="Адаптивний лендинг цілодобової ветеринарної клініки ЛапаДок. Відвідувач переводить вік собаки чи кота в людські роки, перевіряє симптоми й отримує рівень терміновості, гортає послуги, ціни та галерею пацієнтів і записує улюбленця на прийом. Теплий кремовий фон, яскраво-помаранчевий і синій акценти, округлий шрифт, грайливі анімації. Шаблон сайту ветеринарної клініки.">
+<meta name="description" content="ЛапаДок — цілодобова ветеринарна клініка в Дніпрі: терапія, хірургія, вакцинація, УЗД, стаціонар.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="sos"><div class="wrap sos__in"><span><i></i>Екстрена допомога цілодобово, без вихідних</span><a href="tel:+380567778899">+380 56 777 88 99</a></div></div>
+<header class="header" id="header">
+  <div class="wrap header__in">
+    <a href="#top" class="logo" aria-label="ЛапаДок — на головну">
+      <svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#ff7a3d"/><g fill="#fff"><ellipse cx="20" cy="25" rx="7" ry="6"/><circle cx="11.5" cy="17" r="3"/><circle cx="16.5" cy="12" r="3"/><circle cx="23.5" cy="12" r="3"/><circle cx="28.5" cy="17" r="3"/></g></svg>
+      <i class="lw">Лапа<span>Док</span></i>
+    </a>
+    <nav class="nav" id="nav" aria-label="Головне меню">
+      <a href="#services">Послуги</a>
+      <a href="#age">Вік улюбленця</a>
+      <a href="#check">Симптоми</a>
+      <a href="#prices">Ціни</a>
+      <a href="#visit">Запис</a>
+    </nav>
+    <a href="#visit" class="btn btn--sm header__cta">Записатися</a>
+    <button class="burger" id="burger" aria-label="Відкрити меню" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero__in">
+      <div class="hero__text">
+        <div class="pets reveal" id="petPick" role="radiogroup" aria-label="Хто у вас?">
+          <button class="is-on" data-pet="dog" role="radio" aria-checked="true">Собака</button>
+          <button data-pet="cat" role="radio" aria-checked="false">Кіт</button>
+          <button data-pet="rabbit" role="radio" aria-checked="false">Кролик</button>
+          <button data-pet="bird" role="radio" aria-checked="false">Папуга</button>
+        </div>
+        <h1 class="reveal">Лікуємо так, ніби це <span id="heroWord">наш хвіст</span></h1>
+        <p class="lead reveal" id="heroLead">Терапевти, хірурги й кардіолог для собак будь-якого розміру. Без черг, з власною лабораторією і стаціонаром.</p>
+        <div class="hero__actions reveal">
+          <a href="#visit" class="btn">Записати на прийом</a>
+          <a href="#check" class="btn btn--line">Перевірити симптоми</a>
+        </div>
+      </div>
+      <div class="hero__media reveal">
+        <div class="blob"><img src="img/hero.jpg" alt="Ветеринарка оглядає смугастого кота"></div>
+        <div class="sticker sticker--a"><b>24/7</b><span>стаціонар</span></div>
+        <div class="sticker sticker--b"><b>15 хв</b><span>результати аналізів</span></div>
+        <svg class="paws" viewBox="0 0 120 200" aria-hidden="true"><g fill="#ff7a3d"><g transform="translate(20 160) rotate(-20)"><ellipse cx="0" cy="6" rx="8" ry="7"/><circle cx="-9" cy="-4" r="3.5"/><circle cx="-3" cy="-10" r="3.5"/><circle cx="4" cy="-10" r="3.5"/><circle cx="10" cy="-4" r="3.5"/></g><g transform="translate(70 110) rotate(-10)" opacity=".7"><ellipse cx="0" cy="6" rx="8" ry="7"/><circle cx="-9" cy="-4" r="3.5"/><circle cx="-3" cy="-10" r="3.5"/><circle cx="4" cy="-10" r="3.5"/><circle cx="10" cy="-4" r="3.5"/></g><g transform="translate(40 50) rotate(-20)" opacity=".4"><ellipse cx="0" cy="6" rx="8" ry="7"/><circle cx="-9" cy="-4" r="3.5"/><circle cx="-3" cy="-10" r="3.5"/><circle cx="4" cy="-10" r="3.5"/><circle cx="10" cy="-4" r="3.5"/></g></g></svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip">
+    <div class="wrap strip__in">
+      <div class="reveal"><b data-count="11">0</b><span>років поруч</span></div>
+      <div class="reveal"><b data-count="27000">0</b><span>вилікуваних пацієнтів</span></div>
+      <div class="reveal"><b data-count="18">0</b><span>лікарів</span></div>
+      <div class="reveal"><b data-count="24">0</b><span>години на добу</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2 class="h2">Усе для здоров'я <span>в одному місці</span></h2>
+        <p>Не треба їздити по місту з переляканим котом: діагностика, лікування й аптека — під одним дахом.</p>
+      </div>
+      <div class="services">
+        <article class="srv reveal" style="--c:#ffe2d1"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 8v12a10 10 0 0 0 20 0V8M24 30v6a6 6 0 0 0 12 0v-4"/><circle cx="36" cy="30" r="3"/></svg><h3>Терапія</h3><p>Огляд, план лікування і контроль в одного лікаря.</p></article>
+        <article class="srv reveal" style="--c:#dbe8ff"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 38 30 18M26 14l8 8M32 8l8 8-4 4-8-8z"/></svg><h3>Хірургія</h3><p>Стерилізація, ортопедія, онкохірургія. Газовий наркоз.</p></article>
+        <article class="srv reveal" style="--c:#fff0c2"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M30 8l10 10M35 13 17 31l-6 0 0-6 18-18M8 40l9-9"/></svg><h3>Вакцинація</h3><p>Nobivac та Eurican, ветпаспорт і чипування за 20 хвилин.</p></article>
+        <article class="srv reveal" style="--c:#dff3e4"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="10" width="32" height="22" rx="3"/><path d="M14 22h5l3-6 4 10 3-4h5M18 40h12M24 32v8"/></svg><h3>УЗД та рентген</h3><p>Цифровий рентген і УЗД експертного класу без запису наперед.</p></article>
+        <article class="srv reveal" style="--c:#f1e2ff"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M18 6h12M20 6v12L10 38a3 3 0 0 0 3 4h22a3 3 0 0 0 3-4L28 18V6M15 30h18"/></svg><h3>Лабораторія</h3><p>Кров, біохімія, гормони. Більшість результатів за 15 хвилин.</p></article>
+        <article class="srv reveal" style="--c:#ffe2d1"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 36V16M6 26h36v10M42 36v-6M14 26v-6h12a6 6 0 0 1 6 6"/><circle cx="12" cy="20" r="3"/></svg><h3>Стаціонар</h3><p>Окремі бокси для котів і собак, нагляд лікаря цілодобово.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--orange" id="age">
+    <div class="wrap age">
+      <div class="reveal">
+        <h2 class="h2">Скільки йому «по-людськи»?</h2>
+        <p>Формула «рік за сім» давно застаріла: великі собаки старіють швидше, а коти дорослішають за перші два роки. Порахуйте точніше — і дізнайтеся, які обстеження вже на часі.</p>
+        <div class="species" id="species" role="radiogroup" aria-label="Вид">
+          <button class="is-on" data-sp="cat" role="radio" aria-checked="true">Кіт</button>
+          <button data-sp="small" role="radio" aria-checked="false">Собака до 10 кг</button>
+          <button data-sp="medium" role="radio" aria-checked="false">10–25 кг</button>
+          <button data-sp="large" role="radio" aria-checked="false">Понад 25 кг</button>
+        </div>
+        <label class="slider" for="petAge"><span>Вік: <b id="petAgeOut">4 роки</b></span>
+          <input type="range" id="petAge" min="1" max="18" value="4">
+        </label>
+      </div>
+      <div class="age__card reveal" aria-live="polite">
+        <img id="ageImg" src="img/tabby.jpg" alt="">
+        <div class="age__body">
+          <span class="age__label">По-людськи це</span>
+          <b class="age__num"><span id="humanAge">32</span> роки</b>
+          <span class="age__stage" id="ageStage">Дорослий</span>
+          <p id="ageTip">Раз на рік — профогляд і вакцинація, раз на пів року — обробка від паразитів.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="check">
+    <div class="wrap check">
+      <div class="reveal">
+        <h2 class="h2">Чи треба їхати <span>просто зараз?</span></h2>
+        <p class="muted">Позначте, що бачите. Підкажемо, наскільки це терміново. Це орієнтир, а не діагноз — якщо сумніваєтесь, телефонуйте.</p>
+        <div class="symptoms" id="symptoms"></div>
+      </div>
+      <aside class="verdict reveal" id="verdict" data-level="0" aria-live="polite">
+        <div class="verdict__light"><i></i><i></i><i></i></div>
+        <h3 id="vTitle">Оберіть симптоми</h3>
+        <p id="vText">Позначте хоча б один симптом.</p>
+        <a href="tel:+380567778899" class="btn" id="vBtn" hidden>Подзвонити: +380 56 777 88 99</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section section--cream" id="team">
+    <div class="wrap team">
+      <div class="team__img reveal"><img src="img/doc.jpg" alt="Головний лікар Ігор Мартинюк у халаті зі стетоскопом" loading="lazy"></div>
+      <div class="reveal">
+        <h2 class="h2">Лікарі, які <span>не поспішають</span></h2>
+        <blockquote>«Перші пʼять хвилин прийому ми просто знайомимось. Тварина, яка не боїться, — це вже половина успішного огляду».</blockquote>
+        <p class="team__who"><b>Ігор Мартинюк</b> головний лікар, хірург, 16 років практики</p>
+        <ul class="team__list">
+          <li>Fear Free — сертифікований прийом без стресу</li>
+          <li>Окремі входи та зали очікування для котів і собак</li>
+          <li>Фото й відеозвіт зі стаціонару щодня</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="patients">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2 class="h2">Наші <span>пацієнти</span></h2>
+        <p>Вони прийшли з проблемою, а пішли з ласощами. Наведіть на фото, щоб дізнатися історію.</p>
+      </div>
+      <div class="gallery">
+        <figure class="pet reveal"><img src="img/beagle.jpg" alt="Усміхнений бігль" loading="lazy"><figcaption><b>Бакс</b>відновився після операції на коліні</figcaption></figure>
+        <figure class="pet reveal"><img src="img/cat.jpg" alt="Чорно-білий кіт на зеленому фоні" loading="lazy"><figcaption><b>Мурчик</b>вакцинація та чипування</figcaption></figure>
+        <figure class="pet pet--wide reveal"><img src="img/duo.jpg" alt="Коргі та йоркширський тер'єр біжать стежкою" loading="lazy"><figcaption><b>Тоша і Бублик</b>щорічний чек-ап для двох</figcaption></figure>
+        <figure class="pet reveal"><img src="img/frenchie.jpg" alt="Французький бульдог у жовтому светрі" loading="lazy"><figcaption><b>Жужа</b>пластика носових ходів</figcaption></figure>
+        <figure class="pet reveal"><img src="img/kitten.jpg" alt="Кошеня тягне лапку" loading="lazy"><figcaption><b>Іскра</b>перше щеплення в 9 тижнів</figcaption></figure>
+        <figure class="pet reveal"><img src="img/aussie.jpg" alt="Австралійська вівчарка на пляжі" loading="lazy"><figcaption><b>Рекс</b>лікування алергії</figcaption></figure>
+        <figure class="pet reveal"><img src="img/bed.jpg" alt="Рудий пес у лежаку" loading="lazy"><figcaption><b>Рижик</b>реабілітація після стаціонару</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--cream" id="prices">
+    <div class="wrap prices">
+      <div class="reveal">
+        <h2 class="h2">Чесні <span>ціни</span></h2>
+        <p class="muted">Вартість без прихованих доплат. Нічний прийом (22:00–8:00) — +30% до консультації.</p>
+        <img src="img/pup.jpg" alt="Золотисте цуценя біжить травою" loading="lazy">
+      </div>
+      <ul class="plist reveal">
+        <li><span>Первинний огляд терапевта</span><b>450 ₴</b></li>
+        <li><span>Комплексна вакцинація</span><b>від 650 ₴</b></li>
+        <li><span>Чипування + реєстрація</span><b>500 ₴</b></li>
+        <li><span>Загальний аналіз крові</span><b>320 ₴</b></li>
+        <li><span>УЗД черевної порожнини</span><b>750 ₴</b></li>
+        <li><span>Стерилізація кішки</span><b>2 400 ₴</b></li>
+        <li><span>Кастрація кота</span><b>1 300 ₴</b></li>
+        <li><span>Ультразвукова чистка зубів</span><b>1 800 ₴</b></li>
+        <li><span>Стаціонар, доба</span><b>від 700 ₴</b></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section visit" id="visit">
+    <div class="wrap visit__in">
+      <div class="reveal">
+        <h2 class="h2">Запишіть <span>улюбленця</span></h2>
+        <p>Передзвонимо за 10 хвилин. Якщо стан тяжкий — не чекайте запису, їдьте одразу: ми приймаємо екстрених пацієнтів без черги.</p>
+        <address>Дніпро, просп. Яворницького, 101<br>Парковка для клієнтів у дворі</address>
+      </div>
+      <form class="form reveal" id="visitForm" novalidate>
+        <div class="row">
+          <label>Ваше імʼя<input name="owner" autocomplete="name" required></label>
+          <label>Кличка<input name="pet" required></label>
+        </div>
+        <div class="row">
+          <label>Телефон<input name="phone" type="tel" autocomplete="tel" placeholder="+380" required></label>
+          <label>Хто пацієнт
+            <select name="kind"><option>Собака</option><option>Кіт</option><option>Кролик</option><option>Птах</option><option>Інше</option></select>
+          </label>
+        </div>
+        <label>Що сталося<textarea name="note" rows="3" placeholder="Наприклад: планова вакцинація"></textarea></label>
+        <button class="btn" type="submit">Записатися</button>
+        <p class="form__msg" id="visitMsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <a href="#top" class="logo"><i class="lw">Лапа<span>Док</span></i></a>
+    <p>Дніпро · цілодобово · <a href="tel:+380567778899">+380 56 777 88 99</a></p>
+    <p>© 2026 ЛапаДок · сайт-концепт для портфоліо</p>
+  </div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

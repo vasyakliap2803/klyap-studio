@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Клінінг Блиск</title>
+<meta name="claude:search" content="Сучасний сайт клінінгової служби «Блиск» зі справжніми фото прибирання та чистих інтер'єрів: послуги, калькулятор вартості за площею, чек-лист робіт, етапи, питання-відповіді та форма замовлення. Свіжий білий стиль з глибоким синім і жовтим акцентом. Версія «після» редизайну для портфоліо веб-розробника.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav><div class="w">
+  <a class="logo" href="#top"><svg viewBox="0 0 34 34"><rect width="34" height="34" rx="10" fill="#ffd400"/><path d="M17 5l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#0b2a6f"/></svg>Блиск</a>
+  <ul><li><a href="#services">Послуги</a></li><li><a href="#calc">Ціни</a></li><li><a href="#what">Що входить</a></li><li><a href="#faq">Питання</a></li></ul>
+  <a class="btn" href="#calc">Розрахувати</a>
+</div></nav>
+
+<header class="hero" id="top">
+  <img src="img/mop.jpg" alt="Клінерка миє підлогу у світлій вітальні">
+  <div class="w">
+    <h1>Прибирання квартир і будинків у Києві</h1>
+    <p>Приїдемо з власними засобами і технікою, приберемо за 3–5 годин. Точну ціну ви бачите ще до замовлення.</p>
+    <div class="cta"><a class="btn" href="#calc">Дізнатися ціну</a><a class="btn o" href="#services">Наші послуги</a></div>
+    <ul class="ticks"><li><i>✓</i>Гіпоалергенні засоби</li><li><i>✓</i>Повернемось безкоштовно, якщо щось пропустили</li><li><i>✓</i>Оплата після прийняття роботи</li></ul>
+  </div>
+</header>
+
+<section class="band" id="services"><div class="w">
+  <span class="k">Послуги</span><h2>Оберіть, що потрібно</h2>
+  <div class="svc">
+    <article class="sv"><div class="im"><img src="img/living.jpg" alt="Чиста світла вітальня" loading="lazy"></div><div><h3>Підтримуюче прибирання</h3><p>Пил, підлоги, кухня і санвузол. Ідеально раз на тиждень або два.</p><b>від 35 ₴/м²</b></div></article>
+    <article class="sv"><div class="im"><img src="img/kitchen.jpg" alt="Чиста біла кухня" loading="lazy"></div><div><h3>Генеральне прибирання</h3><p>Усе з підтримуючого плюс шафи всередині, техніка, плитка і важкодоступні місця.</p><b>від 60 ₴/м²</b></div></article>
+    <article class="sv"><div class="im"><img src="img/vac.jpg" alt="Клінерка чистить пуф пилососом" loading="lazy"></div><div><h3>Хімчистка меблів</h3><p>Дивани, крісла, матраци і килими. Професійний екстрактор, сушка до 6 годин.</p><b>від 600 ₴</b></div></article>
+  </div>
+</div></section>
+
+<section class="band calcb" id="calc"><div class="w">
+  <span class="k">Калькулятор</span><h2>Порахуйте вартість за хвилину</h2>
+  <div class="calc">
+    <div class="panel">
+      <div><div class="lbl">Тип прибирання</div><div class="seg" id="type"></div></div>
+      <div><div class="lbl"><label for="area">Площа</label><output id="areaO">60 м²</output></div><input type="range" id="area" min="20" max="200" step="5" value="60"></div>
+      <div><div class="lbl">Додатково</div><div class="ex" id="ex"></div></div>
+      <div><div class="lbl">Як часто</div><div class="seg" id="freq"></div></div>
+    </div>
+    <aside class="res" aria-live="polite">
+      <img src="img/spray.jpg" alt="Рука в рукавичці з жовтим розпилювачем" loading="lazy">
+      <div class="in">
+        <div style="color:#c9d6f5">Вартість</div>
+        <div class="big" id="price">0 ₴</div>
+        <div class="old" id="old"></div>
+        <dl><dt>Тривалість</dt><dd id="dur"></dd><dt>Команда</dt><dd id="crew"></dd><dt>Засоби й техніка</dt><dd>входять у ціну</dd></dl>
+        <button class="btn" id="order">Замовити прибирання</button>
+      </div>
+    </aside>
+  </div>
+</div></section>
+
+<section class="band" id="what"><div class="w chkg">
+  <img src="img/wipe.jpg" alt="Рука в рукавичці протирає поверхню" loading="lazy">
+  <div>
+    <span class="k">Чек-лист</span><h2>Що входить у прибирання</h2>
+    <div class="tabs" id="tabs"></div>
+    <ul class="items" id="items"></ul>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="w">
+  <span class="k">Як ми працюємо</span><h2>Чотири кроки до чистоти</h2>
+  <div class="steps">
+    <div class="st"><b>1</b><h3>Заявка</h3><p>Розраховуєте ціну онлайн і обираєте зручний час.</p></div>
+    <div class="st"><b>2</b><h3>Приїзд бригади</h3><p>Вчасно, з технікою і засобами. Спершу обходимо квартиру разом.</p></div>
+    <div class="st"><b>3</b><h3>Прибирання</h3><p>За чек-листом, кімната за кімнатою, від стелі до підлоги.</p></div>
+    <div class="st"><b>4</b><h3>Звіт і оплата</h3><p>Фото результату, оплата після прийняття роботи.</p></div>
+  </div>
+</div></section>
+
+<section class="w"><div class="bigph"><img src="img/room.jpg" alt="Чиста простора вітальня з диваном" loading="lazy"><div><h2>Повертайтеся в дім, де вже чисто</h2><p style="margin:14px 0 22px">Залиште ключі консьєржу, а ввечері отримаєте фотозвіт по кожній кімнаті.</p><a class="btn" href="#calc">Замовити прибирання</a></div></div></section>
+
+<section class="band" id="faq"><div class="w faq">
+  <span class="k">Питання</span><h2 style="margin-bottom:20px">Часті питання</h2>
+  <details open><summary>Чи потрібно бути вдома під час прибирання?</summary><p>Ні. Можна залишити ключі консьєржу або в замковій скриньці. Наприкінці бригада надішле фото кожної кімнати.</p></details>
+  <details><summary>Що, якщо мені щось не сподобається?</summary><p>Напишіть протягом 24 годин, і ми безкоштовно приїдемо переробити саме те, що вас не влаштувало.</p></details>
+  <details><summary>Ви привозите свої засоби?</summary><p>Так: пилосос з HEPA-фільтром, парогенератор, мікрофібра і гіпоалергенна хімія. Якщо у вас є улюблені засоби, використаємо їх.</p></details>
+  <details><summary>Як рахується ціна?</summary><p>Площа помножена на ставку обраного типу прибирання плюс додаткові послуги. Те, що показує калькулятор, і є фінальна ціна.</p></details>
+</div></section>
+
+<footer><div class="w">
+  <div><a class="logo" href="#top"><svg viewBox="0 0 34 34"><rect width="34" height="34" rx="10" fill="#ffd400"/><path d="M17 5l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#0b2a6f"/></svg>Блиск</a><p style="margin:0;max-width:30ch">Клінінг у Києві та передмісті.</p></div>
+  <div><b>Працюємо</b>Щодня 8:00–20:00</div>
+  <div><b>Телефон</b>+380 55 555 77 00</div>
+  <div><b>Telegram</b>@blysk_clean</div>
+  <p class="note">Демо-проєкт для портфоліо. Назва, ціни, контакти та умови вигадані. Фото: Unsplash.</p>
+</div></footer>
+
+<div class="md" id="md"><form id="mf" novalidate>
+  <h3 style="font-size:26px">Замовлення</h3>
+  <p id="mSum" style="margin:0;color:var(--mute)"></p>
+  <label>Ім'я<input id="mName" autocomplete="name"></label>
+  <label>Телефон<input id="mTel" type="tel" autocomplete="tel" placeholder="+380"></label>
+  <label>Дата<input id="mDate" type="date"></label>
+  <div class="row"><button type="button" class="x" id="mX">Скасувати</button><button class="btn b" type="submit">Надіслати</button></div>
+</form></div>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>

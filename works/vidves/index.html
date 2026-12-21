@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ВІДВЕС — ремонт квартир під ключ</title>
+<meta name="claude:search" content="Лендинг будівельної компанії ВІДВЕС: пакети ремонту з цінами за м², калькулятор кошторису і термінів, слайдер «до/після», портфоліо з фільтром і переглядом фото, етапи робіт з лінією прогресу, форма заявки з планом квартири. Світло-бетонний дизайн з чорним і будівельним жовтим, справжні фото ремонтів. Шаблон сайту ремонту квартир, будівельної бригади.">
+<meta name="description" content="ВІДВЕС — ремонт квартир і будинків під ключ у Києві. Фіксований кошторис, гарантія 3 роки, щотижневі фотозвіти.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header" id="header">
+  <div class="wrap header__in">
+    <a href="#top" class="logo" aria-label="ВІДВЕС">
+      <svg viewBox="0 0 28 40" width="22" height="32" aria-hidden="true"><path d="M14 0v24" stroke="currentColor" stroke-width="2"/><path d="M6 24h16l-8 16z" fill="#ffd400" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      ВІДВЕС
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#packages">Пакети</a>
+      <a href="#calc">Кошторис</a>
+      <a href="#works">Роботи</a>
+      <a href="#stages">Етапи</a>
+      <a href="#contact">Контакти</a>
+    </nav>
+    <a href="#contact" class="btn btn--y header__btn">Безкоштовний замір</a>
+    <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero__in">
+      <div class="hero__text">
+        <p class="hero__tag"><span class="dot"></span>Вільна бригада з 15 січня</p>
+        <h1 class="hero__title">Ремонт рівно <mark>по відвесу</mark>. І&nbsp;по кошторису.</h1>
+        <p class="hero__lead">Робимо квартири під ключ за фіксованою ціною. Якщо вийдемо за кошторис, різницю оплачуємо ми. Це прописано в договорі.</p>
+        <div class="hero__btns">
+          <a href="#calc" class="btn btn--dark">Розрахувати ремонт</a>
+          <a href="#works" class="btn btn--line">Дивитися роботи</a>
+        </div>
+        <ul class="hero__facts">
+          <li><b data-count="412">0</b>квартир здано</li>
+          <li><b>3 роки</b>гарантії</li>
+          <li><b>0</b>зірваних термінів у 2025</li>
+        </ul>
+      </div>
+      <div class="hero__pic">
+        <img src="img/hero.jpg" alt="Майстер ріже дерев'яну заготовку на будмайданчику">
+        <svg class="plumb" viewBox="0 0 40 220" aria-hidden="true"><line x1="20" y1="0" x2="20" y2="180" stroke="#111" stroke-width="1.5"/><path d="M8 180h24l-12 28z" fill="#ffd400" stroke="#111" stroke-width="2" stroke-linejoin="round"/></svg>
+        <div class="hero__card"><b>Тиждень 6 з 10</b><span>Квартира на Осокорках, 78 м²</span><div class="mini"><i style="width:60%"></i></div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marq" aria-hidden="true"><div>
+    <span>Демонтаж</span><span>Електрика</span><span>Сантехніка</span><span>Штукатурка</span><span>Плитка</span><span>Стяжка</span><span>Гіпсокартон</span><span>Фарбування</span><span>Ламінат і паркет</span><span>Двері</span><span>Меблі на замовлення</span>
+    <span>Демонтаж</span><span>Електрика</span><span>Сантехніка</span><span>Штукатурка</span><span>Плитка</span><span>Стяжка</span><span>Гіпсокартон</span><span>Фарбування</span><span>Ламінат і паркет</span><span>Двері</span><span>Меблі на замовлення</span>
+  </div></div>
+
+  <section class="section" id="packages">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2 class="title">Три пакети ремонту</h2>
+        <div class="toggle" role="group" aria-label="Матеріали">
+          <span>Лише роботи</span>
+          <button class="switch" id="matSwitch" aria-pressed="false" aria-label="Додати матеріали"><i></i></button>
+          <span>З матеріалами</span>
+        </div>
+      </div>
+      <div class="packs">
+        <article class="pack reveal" data-w="2400" data-m="1900"><img src="img/roller.jpg" alt="Фарбування стіни валиком"><div class="pack__b"><h3>Косметичний</h3><p class="pack__price"><b>2 400</b> ₴/м²</p><ul><li>Шпаклювання і фарбування стін</li><li>Заміна підлогового покриття</li><li>Заміна розеток, дверей, плінтусів</li><li>Термін від 3 тижнів</li></ul><a href="#calc" class="link" data-pack="0">Порахувати →</a></div></article>
+        <article class="pack pack--hot reveal" data-w="4600" data-m="3800"><span class="pack__badge">Обирають найчастіше</span><img src="img/bath1.jpg" alt="Сучасна ванна кімната"><div class="pack__b"><h3>Капітальний</h3><p class="pack__price"><b>4 600</b> ₴/м²</p><ul><li>Нова електрика і сантехніка</li><li>Вирівнювання стін і стяжка</li><li>Плитка у ванній і на кухні</li><li>Термін від 8 тижнів</li></ul><a href="#calc" class="link" data-pack="1">Порахувати →</a></div></article>
+        <article class="pack reveal" data-w="7200" data-m="6500"><img src="img/living.jpg" alt="Вітальня з дизайнерським ремонтом"><div class="pack__b"><h3>Дизайнерський</h3><p class="pack__price"><b>7 200</b> ₴/м²</p><ul><li>Дизайн-проєкт і авторський нагляд</li><li>Складні стелі, приховані двері</li><li>Комплектація і меблі на замовлення</li><li>Термін від 12 тижнів</li></ul><a href="#calc" class="link" data-pack="2">Порахувати →</a></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section calc-sec" id="calc">
+    <div class="wrap calc">
+      <div class="calc__l reveal">
+        <h2 class="title">Кошторис за 1 хвилину</h2>
+        <div class="field">
+          <div class="field__top"><span>Площа квартири</span><b><output id="areaOut">65</output> м²</b></div>
+          <input type="range" id="area" min="20" max="250" value="65" aria-label="Площа">
+        </div>
+        <div class="field">
+          <span class="field__lbl">Пакет</span>
+          <div class="seg" id="pack"><button class="is-on" data-i="0">Косметичний</button><button data-i="1">Капітальний</button><button data-i="2">Дизайнерський</button></div>
+        </div>
+        <div class="field">
+          <span class="field__lbl">Тип житла</span>
+          <div class="seg" id="kind"><button class="is-on" data-k="1">Вторинка</button><button data-k=".9">Новобудова</button><button data-k="1.1">Будинок</button></div>
+        </div>
+        <div class="field">
+          <span class="field__lbl">Санвузлів</span>
+          <div class="stepper"><button id="bMinus" aria-label="Менше">−</button><output id="baths">1</output><button id="bPlus" aria-label="Більше">+</button></div>
+        </div>
+        <div class="field">
+          <span class="field__lbl">Додатково</span>
+          <div class="extras" id="extras"></div>
+        </div>
+      </div>
+      <aside class="calc__r reveal">
+        <p class="calc__cap">Орієнтовна вартість робіт</p>
+        <p class="calc__sum"><span id="sum">0</span> ₴</p>
+        <p class="calc__mat">+ матеріали ≈ <b id="mat">0</b> ₴</p>
+        <div class="weeks"><p>Термін: <b id="weeks">0</b></p><div class="weeks__bar" id="wbar"></div></div>
+        <a href="#contact" class="btn btn--y btn--full" id="calcCta">Зафіксувати ціну</a>
+        <p class="calc__note">Точний кошторис після безкоштовного заміру. Розбіжність з онлайн-розрахунком зазвичай до 10%.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section ba-sec">
+    <div class="wrap ba-in">
+      <div class="reveal">
+        <h2 class="title">Було → стало</h2>
+        <p class="muted">Двокімнатна на Лівому березі, 58 м². Капітальний пакет, 9 тижнів. Потягніть повзунок.</p>
+      </div>
+      <div class="ba reveal" id="ba" style="--x:50%">
+        <img src="img/after.jpg" alt="Після ремонту: вітальня з меблями">
+        <div class="ba__before"><img src="img/before.jpg" alt="До ремонту: порожня кімната"></div>
+        <span class="ba__lbl ba__lbl--l">До</span><span class="ba__lbl ba__lbl--r">Після</span>
+        <input type="range" min="0" max="100" value="50" id="baRange" aria-label="Порівняти до і після">
+        <div class="ba__handle" aria-hidden="true"><i>⟷</i></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="works">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2 class="title">Наші об'єкти</h2>
+        <div class="tabs" id="wTabs"><button class="is-on" data-f="all">Усі</button><button data-f="kitchen">Кухні</button><button data-f="bath">Ванні</button><button data-f="living">Житлові</button></div>
+      </div>
+      <div class="works" id="wGrid">
+        <figure class="work" data-c="living"><img src="img/living.jpg" alt="Вітальня в теплих тонах"><figcaption><b>Вітальня, Печерськ</b>92 м² · дизайнерський</figcaption></figure>
+        <figure class="work" data-c="kitchen"><img src="img/kitchen1.jpg" alt="Біла кухня з островом"><figcaption><b>Кухня-острів, Осокорки</b>74 м² · капітальний</figcaption></figure>
+        <figure class="work" data-c="bath"><img src="img/bath2.jpg" alt="Ванна з дерев'яними панелями"><figcaption><b>Ванна, Голосіїв</b>6 м² · капітальний</figcaption></figure>
+        <figure class="work" data-c="living"><img src="img/dining.jpg" alt="Їдальня з зеленими стільцями"><figcaption><b>Їдальня, Ірпінь</b>140 м² · дизайнерський</figcaption></figure>
+        <figure class="work w--wide" data-c="kitchen"><img src="img/kitchen2.jpg" alt="Класична біла кухня"><figcaption><b>Кухня, Липки</b>110 м² · дизайнерський</figcaption></figure>
+        <figure class="work" data-c="bath"><img src="img/bath1.jpg" alt="Ванна з душовою"><figcaption><b>Санвузол, Поділ</b>5 м² · капітальний</figcaption></figure>
+        <figure class="work" data-c="living"><img src="img/loft.jpg" alt="Світла вітальня з килимом"><figcaption><b>Квартира-студія, Оболонь</b>46 м² · косметичний</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section stages-sec" id="stages">
+    <div class="wrap stages-in">
+      <div class="stages-l reveal">
+        <h2 class="title">Як іде ремонт</h2>
+        <p class="muted">Щопонеділка ви отримуєте фотозвіт і таблицю витрат. Оплата поетапно, лише за виконане.</p>
+        <img src="img/plan.jpg" alt="Креслення плану квартири" class="stages-img">
+      </div>
+      <ol class="stages" id="stagesList">
+        <li><b>Замір і кошторис</b><span>День 1–3</span><p>Інженер приїжджає з лазерним рівнем і тепловізором, за 2 дні надсилаємо кошторис з кожною позицією.</p></li>
+        <li><b>Договір з фіксованою ціною</b><span>День 4</span><p>Ціна, графік і штраф за кожен день затримки. Перевищення кошторису за наш рахунок.</p></li>
+        <li><b>Чорнові роботи</b><span>Тиждень 1–4</span><p>Демонтаж, електрика, сантехніка, штукатурка за маяками, стяжка. Приховані роботи фотографуємо.</p></li>
+        <li><b>Чистові роботи</b><span>Тиждень 5–8</span><p>Плитка, фарбування, підлога, стелі. Технагляд перевіряє кожну площину правилом 2 м.</p></li>
+        <li><b>Прибирання і здача</b><span>Тиждень 9</span><p>Клінінг, акт прийому з чек-листом на 86 пунктів. Гарантія 3 роки починається з цього дня.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section team-sec">
+    <div class="wrap team-in">
+      <img src="img/team.jpg" alt="Будівельна бригада на об'єкті" class="team-img reveal">
+      <div class="team-txt reveal">
+        <h2 class="title">Свої майстри, не субпідряд</h2>
+        <p class="muted">38 людей у штаті: електрики з допуском, плиточники, малярі, сантехніки та двоє інженерів технагляду. Кожен працює з нами від трьох років.</p>
+        <div class="badges">
+          <div><img src="img/electric.jpg" alt="Електрик за роботою"><span>Електрика з протоколом вимірювань</span></div>
+          <div><img src="img/drill.jpg" alt="Акумуляторний дриль"><span>Професійний інструмент, без пилу</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact-sec" id="contact">
+    <div class="wrap contact">
+      <div class="reveal">
+        <h2 class="title title--w">Запишіться на безкоштовний замір</h2>
+        <p class="contact__p">Інженер приїде у зручний день, зробить заміри та порадить, де можна заощадити. Без зобов'язань.</p>
+        <ul class="contact__list">
+          <li><b>Телефон</b><a href="tel:+380670001234">+38 (067) 000-12-34</a></li>
+          <li><b>Офіс</b>Київ, вул. Будівельників, 40</li>
+          <li><b>Графік</b>Пн–Сб 9:00–19:00</li>
+        </ul>
+      </div>
+      <form class="form reveal" id="form" novalidate>
+        <label>Ім'я<input name="name" required placeholder="Як до вас звертатися"></label>
+        <label>Телефон<input name="phone" type="tel" required placeholder="+38 (0__) ___-__-__"></label>
+        <label>Адреса об'єкта<input name="addr" placeholder="Район або ЖК"></label>
+        <label class="file">
+          <input type="file" name="plan" accept="image/*,.pdf" id="plan">
+          <span id="planLbl">Додайте план квартири (необов'язково)</span>
+        </label>
+        <p class="form__sum" id="formSum" hidden></p>
+        <button class="btn btn--y btn--full">Записатися на замір</button>
+        <p class="form__msg" id="formMsg" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <span class="logo">ВІДВЕС</span>
+    <p>© 2026 ВІДВЕС. Ремонт квартир під ключ. Демо-сайт для портфоліо: дані та контакти вигадані.</p>
+  </div>
+</footer>
+
+<div class="lb" id="lb" hidden><button class="lb__x" id="lbX" aria-label="Закрити">×</button><button class="lb__nav lb__prev" id="lbPrev" aria-label="Попереднє">←</button><figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure><button class="lb__nav lb__next" id="lbNext" aria-label="Наступне">→</button></div>
+<script src="js/script.js"></script>
+</body>
+</html>

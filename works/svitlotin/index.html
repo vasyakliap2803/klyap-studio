@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Світлотінь — фотостудія в Києві</title>
+  <meta name="claude:search" content="Світлотінь is a landing page for a Kyiv photo studio with photo shoot packages, a portfolio carousel, a retouch before and after slider, studio rental and an online booking calendar. Visitors switch shoot types, scroll a filterable gallery with a lightbox, drag the retouch handle and pick a hall, date and hours to see the total. Crisp white and ink layout with electric blue accents, elegant italic serif headlines and real portrait and wedding photos.">
+  <meta name="description" content="Світлотінь — фотостудія та оренда залів у Києві: портрети, весілля, сімейні та бізнес-зйомки. Онлайн-бронювання.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="progress" data-progress aria-hidden="true"></div>
+
+<header class="header" data-header>
+  <div class="wrap header__in">
+    <a href="#top" class="logo" aria-label="Світлотінь — на головну"><i></i>Світлотінь</a>
+    <nav class="nav" id="nav" aria-label="Головне меню">
+      <a href="#services">Зйомки</a>
+      <a href="#portfolio">Портфоліо</a>
+      <a href="#space">Студія</a>
+      <a href="#team">Фотографи</a>
+      <a href="#booking">Бронювання</a>
+    </nav>
+    <a href="#booking" class="btn btn--blue header__cta">Забронювати</a>
+    <button class="burger" data-burger aria-label="Меню" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <p class="eyebrow reveal">Фотостудія · Київ, Поділ</p>
+        <h1 class="hero__title reveal">Світло, яке <em>пам'ятає</em> вас</h1>
+        <p class="hero__lead reveal">Портрети, весілля й сімейні історії, зняті так, ніби ви забули про камеру. 240 м² денного світла, три зали та команда з п'яти фотографів.</p>
+        <div class="hero__btns reveal">
+          <a href="#booking" class="btn btn--blue">Забронювати зйомку</a>
+          <a href="#portfolio" class="btn btn--line">Портфоліо</a>
+        </div>
+      </div>
+      <div class="hero__media reveal">
+        <div class="hero__img" data-parallax><img src="img/hero.jpg" alt="Фотостудія з білим циклорамним фоном і софтбоксами" fetchpriority="high"></div>
+        <div class="hero__live"><span class="dot"></span><div><b>Зала «Біла» вільна</b><small>сьогодні з 14:00</small></div></div>
+      </div>
+    </div>
+    <div class="strip" aria-hidden="true">
+      <div class="strip__track">
+        <img src="img/p1.jpg" alt=""><img src="img/w2.jpg" alt=""><img src="img/p3.jpg" alt=""><img src="img/f1.jpg" alt=""><img src="img/p5.jpg" alt=""><img src="img/w3.jpg" alt=""><img src="img/p7.jpg" alt=""><img src="img/f2.jpg" alt="">
+        <img src="img/p1.jpg" alt=""><img src="img/w2.jpg" alt=""><img src="img/p3.jpg" alt=""><img src="img/f1.jpg" alt=""><img src="img/p5.jpg" alt=""><img src="img/w3.jpg" alt=""><img src="img/p7.jpg" alt=""><img src="img/f2.jpg" alt="">
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="head">
+        <h2 class="title reveal">Оберіть <em>свою</em> зйомку</h2>
+        <div class="tabs reveal" role="tablist" aria-label="Тип зйомки" data-tabs></div>
+      </div>
+      <div class="service" data-service aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="section portfolio" id="portfolio">
+    <div class="wrap head">
+      <h2 class="title reveal">Портфоліо</h2>
+      <div class="pf__ctrl reveal">
+        <div class="pills" data-pf-filter>
+          <button class="is-active" data-f="all">Усе</button>
+          <button data-f="portrait">Портрет</button>
+          <button data-f="wedding">Весілля</button>
+          <button data-f="family">Сім'я</button>
+        </div>
+        <div class="arrows">
+          <button data-pf-prev aria-label="Назад">←</button>
+          <button data-pf-next aria-label="Вперед">→</button>
+        </div>
+      </div>
+    </div>
+    <div class="pf" data-pf tabindex="0" aria-label="Галерея робіт"></div>
+  </section>
+
+  <!-- RETOUCH -->
+  <section class="section retouch">
+    <div class="wrap retouch__grid">
+      <div>
+        <h2 class="title reveal">Ретуш, якої <em>не видно</em></h2>
+        <p class="reveal muted">Ми не «пластикуємо» шкіру. Вирівнюємо світло та колір, прибираємо випадкове, а ваші риси залишаємо вашими. Потягніть повзунок.</p>
+        <ul class="ticks reveal">
+          <li>Кольорокорекція кожного кадру</li>
+          <li>Делікатна ретуш шкіри до 20 фото</li>
+          <li>Готові фото за 5 робочих днів</li>
+        </ul>
+      </div>
+      <div class="ba reveal" data-ba style="--x: 50%">
+        <img src="img/p2.jpg" alt="Портрет після ретуші">
+        <div class="ba__before"><img src="img/p2.jpg" alt="Портрет до ретуші"></div>
+        <span class="ba__lbl ba__lbl--l">До</span><span class="ba__lbl ba__lbl--r">Після</span>
+        <div class="ba__handle"><span>⇆</span></div>
+        <input type="range" min="0" max="100" value="50" aria-label="Порівняння до і після" data-ba-range>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPACE -->
+  <section class="section space" id="space">
+    <div class="wrap">
+      <div class="head">
+        <h2 class="title reveal">Студія <em>в оренду</em></h2>
+        <p class="muted head__note reveal">Для фотографів, відеографів і брендів. Генератори, фони, реквізит і гримерка вже в ціні.</p>
+      </div>
+      <div class="halls">
+        <article class="hall reveal"><div class="hall__img"><img src="img/hero.jpg" alt="Біла зала з циклорамою" loading="lazy"></div><div class="hall__body"><h3>Зала «Біла»</h3><p>90 м², циклорама 6×4 м, денне світло з 3 вікон</p><b>900 ₴ / год</b></div></article>
+        <article class="hall reveal"><div class="hall__img"><img src="img/neon.jpg" alt="Темна зала з неоновим написом у вікні" loading="lazy"></div><div class="hall__body"><h3>Зала «Ніч»</h3><p>70 м², чорні стіни, неон і RGB-світло для креативу</p><b>800 ₴ / год</b></div></article>
+        <article class="hall reveal"><div class="hall__img"><img src="img/gear.jpg" alt="Фотокамери та об'єктиви" loading="lazy"></div><div class="hall__body"><h3>Прокат техніки</h3><p>Камери, об'єктиви, імпульсне світло Profoto</p><b>від 400 ₴ / день</b></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="section team" id="team">
+    <div class="wrap">
+      <h2 class="title reveal">Фотографи</h2>
+      <div class="team__grid">
+        <article class="person reveal"><div class="person__img"><img src="img/ph1.jpg" alt="Фотографиня Дарина з камерою" loading="lazy"></div><h3>Дарина Біла</h3><p>Портрет і fashion · 9 років</p></article>
+        <article class="person reveal"><div class="person__img"><img src="img/ph2.jpg" alt="Фотограф Остап на вулиці міста" loading="lazy"></div><h3>Остап Мирон</h3><p>Весілля та репортаж · 11 років</p></article>
+        <article class="person reveal"><div class="person__img"><img src="img/ph3.jpg" alt="Фотографиня Яна серед квітів" loading="lazy"></div><h3>Яна Квітка</h3><p>Сімейні та дитячі зйомки · 6 років</p></article>
+        <div class="team__cta reveal"><b>5</b><p>фотографів у команді, кожен — зі своїм почерком. Не знаєте, кого обрати? Підберемо за вашим мудбордом.</p><a href="#booking" class="btn btn--blue">Підібрати</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="section booking" id="booking">
+    <div class="wrap booking__grid">
+      <div class="booking__intro">
+        <h2 class="title reveal">Бронювання</h2>
+        <p class="muted reveal">Оберіть залу, дату й годину. Бронь тримається 30 хвилин, доки ми не зв'яжемося з вами.</p>
+        <div class="summary reveal" data-summary>
+          <div><small>Зала</small><b data-s-hall>Біла</b></div>
+          <div><small>Дата</small><b data-s-date>—</b></div>
+          <div><small>Час</small><b data-s-time>—</b></div>
+          <div><small>Разом</small><b data-s-total>0 ₴</b></div>
+        </div>
+      </div>
+      <form class="book reveal" data-book novalidate>
+        <div class="seg" data-hall>
+          <button type="button" class="is-active" data-price="900" data-name="Біла">Біла · 900 ₴</button>
+          <button type="button" data-price="800" data-name="Ніч">Ніч · 800 ₴</button>
+        </div>
+        <div class="cal">
+          <div class="cal__head"><button type="button" data-cal-prev aria-label="Попередній місяць">←</button><b data-cal-title></b><button type="button" data-cal-next aria-label="Наступний місяць">→</button></div>
+          <div class="cal__wd"><span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Нд</span></div>
+          <div class="cal__grid" data-cal></div>
+        </div>
+        <div class="times" data-times></div>
+        <div class="hours">
+          <span>Тривалість</span>
+          <div class="stepper"><button type="button" data-h="-1" aria-label="Менше годин">−</button><output data-hours>2 год</output><button type="button" data-h="1" aria-label="Більше годин">+</button></div>
+        </div>
+        <div class="fields">
+          <input name="name" required placeholder="Ім'я" aria-label="Ім'я" autocomplete="name">
+          <input name="phone" type="tel" required placeholder="Телефон" aria-label="Телефон" autocomplete="tel">
+        </div>
+        <button class="btn btn--blue btn--full" type="submit">Підтвердити бронь</button>
+        <p class="book__msg" data-msg aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="cta">
+    <img src="img/neon.jpg" alt="" loading="lazy">
+    <div class="wrap cta__in">
+      <h2 class="reveal">Яка ваша <em>історія?</em></h2>
+      <a href="#booking" class="btn btn--white reveal">Розкажіть нам</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div><a href="#top" class="logo"><i></i>Світлотінь</a><p>Київ, вул. Набережно-Хрещатицька, 15, 3 поверх</p></div>
+    <div><h4>Контакти</h4><p><a href="tel:+380509991122">+380 50 999 11 22</a><br>hello@svitlotin.studio</p></div>
+    <div><h4>Години</h4><p>Щодня 08:00–22:00<br>нічні зйомки за запитом</p></div>
+    <div><h4>Соцмережі</h4><p><a href="#top">Instagram</a> · <a href="#top">Behance</a> · <a href="#top">Telegram</a></p></div>
+  </div>
+  <div class="wrap footer__bot"><span>© 2026 Світлотінь</span><span>Сайт-концепт для портфоліо. Фото: Unsplash</span></div>
+</footer>
+
+<div class="lightbox" data-lightbox aria-hidden="true" role="dialog" aria-label="Перегляд фото">
+  <button class="lb__close" data-lb-close aria-label="Закрити">✕</button>
+  <button class="lb__nav lb__nav--prev" data-lb-prev aria-label="Попереднє">←</button>
+  <img data-lb-img alt="">
+  <button class="lb__nav lb__nav--next" data-lb-next aria-label="Наступне">→</button>
+  <p class="lb__cap" data-lb-cap></p>
+</div>
+<div class="toast" data-toast role="status"></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

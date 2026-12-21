@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тиша — йога-лофт в Одесі</title>
+<meta name="claude:search" content="Адаптивний лендинг йога-студії «Тиша». Відвідувач робить дихальну вправу 4-7-8 з анімованим колом, гортає практики в каруселі, фільтрує розклад за стилем, обирає абонемент, бачить зворотний відлік до ретриту в Карпатах і записується на перше заняття. Теплі пісочні та оливкові тони з теракотовим акцентом, шрифт із засічками, плавні анімації. Шаблон сайту студії йоги та медитації.">
+<meta name="description" content="Тиша — йога-лофт в Одесі: хатха, віньяса, інь-йога, медитації та ретрити.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Inter+Tight:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header" id="header">
+  <div class="wrap header__in">
+    <a href="#top" class="logo" aria-label="Тиша — на головну">
+      <svg viewBox="0 0 40 40" width="30" height="30" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M20 30c-6-3-9-8-9-13 4 0 7 2 9 6 2-4 5-6 9-6 0 5-3 10-9 13z" fill="currentColor"/></svg>
+      тиша
+    </a>
+    <nav class="nav" id="nav" aria-label="Головне меню">
+      <a href="#breathe">Дихання</a>
+      <a href="#practices">Практики</a>
+      <a href="#schedule">Розклад</a>
+      <a href="#passes">Абонементи</a>
+      <a href="#retreat">Ретрит</a>
+    </nav>
+    <a href="#join" class="btn btn--sm header__cta">Перше заняття</a>
+    <button class="burger" id="burger" aria-label="Відкрити меню" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="hero__img" src="img/hero.jpg" alt="Жінка сидить на килимку в позі лотоса у світлій студії">
+    <div class="wrap hero__in">
+      <h1 class="hero__title"><span>Повернись</span> <span>до себе</span></h1>
+      <div class="hero__row">
+        <p>Йога-лофт на Французькому бульварі. Маленькі групи до 12 людей, теплі дерев'яні підлоги і жодного поспіху.</p>
+        <a href="#join" class="btn btn--light">Перше заняття — 150 ₴</a>
+      </div>
+    </div>
+    <a href="#intro" class="scroll-cue" aria-label="Гортати вниз"><span></span></a>
+  </section>
+
+  <section class="section intro" id="intro">
+    <div class="wrap">
+      <p class="intro__text" id="introText">Ми не обіцяємо шпагат за місяць. Ми обіцяємо годину, коли телефон лежить у шафці, а думки нарешті стихають. Решта приходить сама — гнучкість, сила, сон без перерв і спокійна голова.</p>
+      <ul class="facts">
+        <li class="reveal"><b>7</b><span>років студії</span></li>
+        <li class="reveal"><b>12</b><span>людей у групі максимум</span></li>
+        <li class="reveal"><b>42</b><span>заняття на тиждень</span></li>
+        <li class="reveal"><b>6</b><span>сертифікованих викладачів</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--olive" id="breathe">
+    <div class="wrap breathe">
+      <div class="reveal">
+        <h2 class="h2">Спробуйте просто зараз</h2>
+        <p>Техніка 4-7-8 знижує пульс і заспокоює нервову систему за кілька хвилин. Ми починаємо з неї кожне вечірнє заняття.</p>
+        <ol class="breathe__how">
+          <li><b>4 с</b> вдих носом</li>
+          <li><b>7 с</b> затримка</li>
+          <li><b>8 с</b> повільний видих ротом</li>
+        </ol>
+        <button class="btn btn--light" id="breatheBtn">Почати 4 цикли</button>
+      </div>
+      <div class="orb reveal" aria-live="polite">
+        <div class="orb__ring"></div>
+        <div class="orb__core" id="orb"></div>
+        <div class="orb__label"><b id="orbPhase">Готові?</b><span id="orbCount">натисніть «Почати»</span></div>
+        <svg class="orb__progress" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" id="orbArc"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="practices">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2 class="h2">Практики</h2>
+        <div class="arrows"><button id="pPrev" aria-label="Попередня практика">←</button><button id="pNext" aria-label="Наступна практика">→</button></div>
+      </div>
+    </div>
+    <div class="carousel" id="carousel" tabindex="0" aria-label="Практики">
+      <article class="card"><img src="img/flex.jpg" alt="Жінка в глибокому прогині у світлій студії" loading="lazy"><div><span>для всіх рівнів</span><h3>Хатха-йога</h3><p>Класика: асани з утриманням, дихання й фінальна шавасана. Найкращий старт.</p></div></article>
+      <article class="card"><img src="img/class.jpg" alt="Група в позі воїна" loading="lazy"><div><span>середній рівень</span><h3>Віньяса-флоу</h3><p>Пластичні звʼязки під музику. Сила, витривалість і легке потовиділення.</p></div></article>
+      <article class="card"><img src="img/seat.jpg" alt="Дівчина сидить на килимку в позі метелика" loading="lazy"><div><span>вечори</span><h3>Інь-йога</h3><p>Пасивні пози по 3–5 хвилин. Розслабляє фасції і готує до сну.</p></div></article>
+      <article class="card"><img src="img/arm.jpg" alt="Жінка виконує баланс на руках" loading="lazy"><div><span>досвідчені</span><h3>Аштанга</h3><p>Фіксована послідовність, сильне тіло й концентрація. Майсор-клас по суботах.</p></div></article>
+      <article class="card"><img src="img/bowl.jpg" alt="Співоча чаша в руках" loading="lazy"><div><span>п'ятниця</span><h3>Звукова медитація</h3><p>Тибетські чаші, гонг і йога-нідра. 60 хвилин глибокого відпочинку.</p></div></article>
+      <article class="card"><img src="img/dog.jpg" alt="Поза собаки мордою вниз" loading="lazy"><div><span>7:30 ранку</span><h3>Ранкова йога</h3><p>45 хвилин, щоб прокинутись без кави. Починаємо до роботи.</p></div></article>
+    </div>
+  </section>
+
+  <section class="section section--sand" id="schedule">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2 class="h2">Розклад тижня</h2>
+        <div class="chips" id="chips">
+          <button class="is-on" data-f="all">Усі</button><button data-f="Хатха">Хатха</button><button data-f="Віньяса">Віньяса</button><button data-f="Інь">Інь</button><button data-f="Медитація">Медитація</button>
+        </div>
+      </div>
+      <div class="week reveal" id="week"></div>
+    </div>
+  </section>
+
+  <section class="section" id="passes">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2 class="h2">Абонементи</h2>
+        <p>Абонемент можна заморозити на 14 днів, якщо ви захворіли чи поїхали.</p>
+      </div>
+      <div class="passes">
+        <article class="pass reveal"><h3>Разове</h3><p class="pass__price">350 ₴</p><p>Будь-яке групове заняття. Килимок і плед — наші.</p><a href="#join" class="link">Записатися →</a></article>
+        <article class="pass reveal"><h3>8 занять</h3><p class="pass__price">2 400 ₴</p><p>Діє 5 тижнів. Вистачає на дві практики щотижня.</p><a href="#join" class="link">Обрати →</a></article>
+        <article class="pass pass--main reveal"><span class="pass__tag">найчастіше обирають</span><h3>Безліміт</h3><p class="pass__price">3 600 ₴</p><p>Місяць будь-яких групових практик, медитацій і ранкових класів.</p><a href="#join" class="btn">Обрати безліміт</a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="retreat" id="retreat">
+    <img src="img/lake.jpg" alt="Людина сидить на пірсі серед гірського озера" loading="lazy">
+    <div class="wrap retreat__in">
+      <div class="retreat__box reveal">
+        <p class="retreat__when">14–18 травня 2027 · Карпати, Синевир</p>
+        <h2 class="h2">Ретрит «Гірська тиша»</h2>
+        <p>Пʼять днів йоги на світанку, походи, вегетаріанська кухня та банний чан. 16 місць.</p>
+        <div class="countdown" id="countdown" aria-label="До початку ретриту">
+          <div><b data-u="d">00</b><span>днів</span></div><div><b data-u="h">00</b><span>годин</span></div><div><b data-u="m">00</b><span>хвилин</span></div><div><b data-u="s">00</b><span>секунд</span></div>
+        </div>
+        <a href="#join" class="btn">Забронювати місце · 14 900 ₴</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section join" id="join">
+    <div class="wrap join__in">
+      <div class="join__img reveal"><img src="img/arch.jpg" alt="Йогиня в позі колеса в білій галереї" loading="lazy"></div>
+      <div class="reveal">
+        <h2 class="h2">Перше заняття за 150 ₴</h2>
+        <p class="muted">Оберіть практику — ми надішлемо найближчий час і нагадаємо, що взяти з собою (спойлер: тільки зручний одяг).</p>
+        <form class="form" id="joinForm" novalidate>
+          <div class="radios" role="radiogroup" aria-label="Практика">
+            <label><input type="radio" name="p" value="Хатха" checked><span>Хатха</span></label>
+            <label><input type="radio" name="p" value="Віньяса"><span>Віньяса</span></label>
+            <label><input type="radio" name="p" value="Інь"><span>Інь</span></label>
+            <label><input type="radio" name="p" value="Не знаю"><span>Не знаю — порадьте</span></label>
+          </div>
+          <div class="fields">
+            <input name="name" placeholder="Імʼя" autocomplete="name" required>
+            <input name="phone" type="tel" placeholder="Телефон" autocomplete="tel" required>
+          </div>
+          <button class="btn" type="submit">Записатися</button>
+          <p class="form__msg" id="joinMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <div><a href="#top" class="logo">тиша</a><p>Одеса, Французький бульвар, 22, 3 поверх</p></div>
+    <div><p><a href="tel:+380487001122">+380 48 700 11 22</a></p><p>Пн–Пт 7:00–21:30 · Сб–Нд 9:00–19:00</p></div>
+    <p class="footer__copy">© 2026 Тиша · сайт-концепт для портфоліо</p>
+  </div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

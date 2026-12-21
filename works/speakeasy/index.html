@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Speakeasy — школа англійської в Дніпрі та онлайн</title>
+  <meta name="claude:search" content="Speakeasy is a landing page for an English language school in Dnipro and online with a quick level test, course tabs for adults, kids, IT English and IELTS, flip cards with idioms, teacher profiles, a lesson package price calculator and a free trial lesson form. Visitors take a five question quiz to get their level, compare online and offline prices and book a trial. Cheerful white, navy and London bus red palette with sunny yellow highlights, rounded type and real classroom photos.">
+  <meta name="description" content="Speakeasy — англійська для дорослих і дітей у Дніпрі та онлайн. Тест рівня за 2 хвилини та безкоштовний пробний урок.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header" data-header>
+  <div class="wrap header__in">
+    <a href="#top" class="logo" aria-label="Speakeasy — на головну">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 8h28a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H18l-8 7v-7H6a3 3 0 0 1-3-3V11a3 3 0 0 1 3-3z"/><circle cx="13" cy="18" r="2"/><circle cx="20" cy="18" r="2"/><circle cx="27" cy="18" r="2"/></svg>
+      <span>Speak<b>easy</b></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Головне меню">
+      <a href="#test">Тест рівня</a>
+      <a href="#courses">Курси</a>
+      <a href="#teachers">Викладачі</a>
+      <a href="#prices">Ціни</a>
+      <a href="#faq">Питання</a>
+    </nav>
+    <a href="#trial" class="btn btn--red header__cta">Безкоштовний урок</a>
+    <button class="burger" data-burger aria-label="Меню" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <p class="pill reveal">🇬🇧 Дніпро · онлайн по всьому світу</p>
+        <h1 class="hero__title reveal">Говоріть англійською <span class="hl">з першого</span> уроку</h1>
+        <p class="hero__lead reveal">Жодних нудних таблиць часів. 80% уроку ви говорите, а викладач допомагає звучати природно — на роботі, в подорожі чи на співбесіді.</p>
+        <div class="hero__btns reveal">
+          <a href="#trial" class="btn btn--red">Записатися на пробний</a>
+          <a href="#test" class="btn btn--line">Дізнатися свій рівень</a>
+        </div>
+        <ul class="hero__stats reveal">
+          <li><b data-count="2600">0</b><span>студентів з 2017 року</span></li>
+          <li><b>4–60</b><span>вік наших учнів</span></li>
+          <li><b>12</b><span>людей максимум у групі</span></li>
+        </ul>
+      </div>
+      <div class="hero__media reveal">
+        <div class="hero__blob"><img src="img/hero.jpg" alt="Студенти сміються та навчаються разом за столом" fetchpriority="high"></div>
+        <div class="bubble bubble--1"><span data-phrase>How's it going?</span></div>
+        <div class="bubble bubble--2">Чудово, дякую! 😊</div>
+        <div class="hero__badge"><b>A1 → B2</b><span>за 9 місяців</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEST -->
+  <section class="section test" id="test">
+    <div class="wrap test__grid">
+      <div>
+        <h2 class="title reveal">Який у вас <span class="hl hl--y">рівень?</span></h2>
+        <p class="reveal muted">5 питань, 2 хвилини. Результат приблизний — точний рівень визначимо на пробному уроці.</p>
+      </div>
+      <div class="quiz reveal" data-quiz>
+        <div class="quiz__top"><span data-q-num>Питання 1 з 5</span><div class="quiz__bar"><i data-q-bar></i></div></div>
+        <div class="quiz__body" data-q-body></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES -->
+  <section class="section" id="courses">
+    <div class="wrap">
+      <div class="head">
+        <h2 class="title reveal">Курси</h2>
+        <div class="switch reveal" role="group" aria-label="Формат навчання">
+          <button class="is-active" data-format="offline">Офлайн</button>
+          <button data-format="online">Онлайн</button>
+        </div>
+      </div>
+      <div class="tabs reveal" role="tablist" data-tabs></div>
+      <div class="course" data-course aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- IDIOMS -->
+  <section class="section idioms">
+    <div class="wrap">
+      <div class="head">
+        <h2 class="title reveal">Ідіоми, яких <span class="hl hl--y">не вчать</span> у школі</h2>
+        <p class="muted reveal head__note">Натисніть на картку, щоб перевернути її.</p>
+      </div>
+      <div class="flips" data-flips></div>
+    </div>
+  </section>
+
+  <!-- TEACHERS -->
+  <section class="section" id="teachers">
+    <div class="wrap">
+      <div class="head">
+        <h2 class="title reveal">Викладачі</h2>
+        <p class="muted reveal head__note">Сертифікати CELTA або DELTA, мінімум 4 роки досвіду і жодного «відкрийте сторінку 42».</p>
+      </div>
+      <div class="teachers" data-teachers></div>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section class="section how">
+    <div class="wrap how__grid">
+      <div class="how__imgs">
+        <img class="reveal" src="img/high5.jpg" alt="Викладач і студентка дають п'ять за столом" loading="lazy">
+        <img class="reveal" src="img/online.jpg" alt="Студент у навушниках на онлайн-уроці" loading="lazy">
+      </div>
+      <div>
+        <h2 class="title reveal">Як проходить навчання</h2>
+        <ol class="steps">
+          <li class="reveal"><b>1</b><div><h3>Пробний урок</h3><p>30 хвилин з викладачем: визначаємо рівень і ціль.</p></div></li>
+          <li class="reveal"><b>2</b><div><h3>Група або індивідуально</h3><p>Підбираємо групу вашого рівня і зручний розклад.</p></div></li>
+          <li class="reveal"><b>3</b><div><h3>Speaking clubs</h3><p>Щосуботи — розмовні клуби з носіями мови, безкоштовно для студентів.</p></div></li>
+          <li class="reveal"><b>4</b><div><h3>Сертифікат</h3><p>Після кожного рівня — тест і сертифікат Speakeasy з рівнем за CEFR.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICES -->
+  <section class="section prices" id="prices">
+    <div class="wrap prices__grid">
+      <div>
+        <h2 class="title reveal">Скільки <span class="hl hl--y">коштує</span></h2>
+        <p class="muted reveal">Що більше занять у пакеті — то дешевший урок. Оплата частинами без переплат.</p>
+        <div class="calc reveal">
+          <div class="calc__row"><label for="lessons">Кількість занять</label><output data-l-out>16</output></div>
+          <input type="range" id="lessons" min="8" max="48" step="8" value="16" data-lessons>
+          <div class="calc__ticks"><span>8</span><span>16</span><span>24</span><span>32</span><span>40</span><span>48</span></div>
+          <div class="seg" data-type>
+            <button class="is-active" data-base="320">Група</button>
+            <button data-base="450">Міні-група (3–4)</button>
+            <button data-base="690">Індивідуально</button>
+          </div>
+        </div>
+      </div>
+      <div class="ticket reveal">
+        <small>Ваш пакет</small>
+        <b class="ticket__total" data-total>4 870 ₴</b>
+        <p><span data-per>304 ₴</span> за заняття · знижка <span data-disc>5%</span></p>
+        <ul>
+          <li>Матеріали та платформа включені</li>
+          <li>Speaking club щосуботи</li>
+          <li>Заморозка абонемента до 14 днів</li>
+        </ul>
+        <a href="#trial" class="btn btn--yellow btn--full">Почати з пробного</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- LONDON -->
+  <section class="london">
+    <img src="img/london.jpg" alt="Червоний двоповерховий автобус біля Біг-Бена в Лондоні" loading="lazy">
+    <div class="wrap london__in">
+      <div class="london__card reveal">
+        <small>Літо 2027</small>
+        <h2>Мовний табір у Лондоні</h2>
+        <p>2 тижні: заняття зранку, музеї та футбол після обіду. Для підлітків 13–17 років, супровід викладача Speakeasy.</p>
+        <a href="#trial" class="btn btn--red">Залишити заявку</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq" id="faq">
+    <div class="wrap faq__grid">
+      <div>
+        <h2 class="title reveal">Питання</h2>
+        <img class="faq__img reveal" src="img/books.jpg" alt="Стос кольорових книжок" loading="lazy">
+      </div>
+      <div class="faq__list">
+        <details class="reveal" open><summary>Я зовсім не знаю англійської. Мені можна?</summary><p>Так! Для нуля є групи Starter: перші 4 уроки пояснюємо українською і поступово переходимо на англійську.</p></details>
+        <details class="reveal"><summary>Що, якщо я пропущу заняття?</summary><p>У групі — отримаєте запис і домашнє завдання. Індивідуальне заняття можна перенести, попередивши за 12 годин.</p></details>
+        <details class="reveal"><summary>Чи готуєте до IELTS?</summary><p>Так, окремий інтенсивний курс 3 місяці з пробними тестами щомісяця. Середній бал наших студентів — 7.0.</p></details>
+        <details class="reveal"><summary>З якого віку беруть дітей?</summary><p>З 4 років. Для малюків — ігрові заняття по 40 хвилин, для школярів — по 60 хвилин.</p></details>
+        <details class="reveal"><summary>Можна оплатити частинами?</summary><p>Так, пакети від 24 занять можна оплатити двома-трьома платежами без переплат.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRIAL -->
+  <section class="section trial" id="trial">
+    <div class="wrap trial__grid">
+      <div class="trial__text">
+        <h2 class="title reveal">Пробний урок — <span class="hl hl--y">безкоштовно</span></h2>
+        <p class="reveal">30 хвилин з викладачем, визначення рівня та план навчання. Ні до чого не зобов'язує.</p>
+        <img class="reveal" src="img/grads.jpg" alt="Випускники підкидають шапки на тлі заходу сонця" loading="lazy">
+      </div>
+      <form class="form reveal" data-form novalidate>
+        <label class="field"><span>Ваше ім'я</span><input name="name" required autocomplete="name"></label>
+        <label class="field"><span>Телефон</span><input name="phone" type="tel" required autocomplete="tel" placeholder="+380"></label>
+        <div class="field"><span>Для кого</span>
+          <div class="chips" data-chips="who"><button type="button" class="is-active">Для себе</button><button type="button">Для дитини</button><button type="button">Для команди</button></div>
+        </div>
+        <div class="field"><span>Зручний час</span>
+          <div class="chips" data-chips="time"><button type="button">Ранок</button><button type="button" class="is-active">День</button><button type="button">Вечір</button></div>
+        </div>
+        <label class="field"><span>Рівень (якщо знаєте)</span>
+          <select name="level" data-level><option>Не знаю</option><option>A1 — Beginner</option><option>A2 — Elementary</option><option>B1 — Intermediate</option><option>B2 — Upper-Intermediate</option><option>C1 — Advanced</option></select>
+        </label>
+        <button class="btn btn--red btn--full" type="submit">Записатися</button>
+        <p class="form__msg" data-form-msg aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div><a href="#top" class="logo logo--light"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 8h28a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H18l-8 7v-7H6a3 3 0 0 1-3-3V11a3 3 0 0 1 3-3z"/></svg><span>Speak<b>easy</b></span></a><p>Англійська, якою хочеться говорити.</p></div>
+    <div><h4>Адреса</h4><p>Дніпро, просп. Яворницького, 52, офіс 4<br>Пн–Сб 09:00–21:00</p></div>
+    <div><h4>Контакти</h4><p><a href="tel:+380562223344">+380 56 222 33 44</a><br>hello@speakeasy.school</p></div>
+    <div><h4>Ми в мережах</h4><p><a href="#top">Instagram</a> · <a href="#top">YouTube</a> · <a href="#top">Telegram</a></p></div>
+  </div>
+  <div class="wrap footer__bot"><span>© 2026 Speakeasy School</span><span>Сайт-концепт для портфоліо. Фото: Unsplash</span></div>
+</footer>
+
+<div class="toast" data-toast role="status"></div>
+<script src="js/script.js"></script>
+</body>
+</html>

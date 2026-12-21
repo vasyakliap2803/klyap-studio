@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AgroLink — Pure Agriculture Products</title>
+  <meta name="claude:search" content="A one-page landing site for AgroLink, a farm produce brand, built from a Figma design. A dark hero with fresh vegetables, a global reach infographic, a Grown by Nature block, a grid of six product categories with add-to-cart buttons and a deep green footer. Scroll animations, hover effects and a responsive layout.">
+  <meta name="description" content="AgroLink — pure agriculture products. We farm, you eat.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#top" class="logo" aria-label="AgroLink home">
+        <img src="img/logo.svg" alt="" width="11" height="33">
+        <span>Agro<b>Link</b></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#top" class="nav__link is-active">Home</a>
+        <a href="#about" class="nav__link">About</a>
+        <a href="#products" class="nav__link">Products</a>
+        <a href="#contact" class="nav__link">Contact Us</a>
+      </nav>
+
+      <div class="header__icons">
+        <button class="icon-btn search-btn" type="button" aria-label="Search" id="searchBtn">
+          <img src="img/search.svg" alt="" width="22" height="22">
+        </button>
+        <button class="icon-btn cart-btn" type="button" aria-label="Cart" id="cartBtn">
+          <img src="img/cart-white.svg" alt="" width="24" height="24">
+          <span class="cart-btn__count" id="cartCount">0</span>
+        </button>
+        <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav" id="burger">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <form class="search" id="search" role="search">
+      <input type="search" id="searchInput" placeholder="Search veggies, fruits, dairy…" aria-label="Search products" autocomplete="off">
+    </form>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__bg" id="heroBg">
+        <img src="img/hero.jpg" alt="" class="hero__img">
+      </div>
+
+      <div class="hero__content">
+        <h1 class="hero__title">
+          <span class="line"><span>Pure Agriculture</span></span>
+          <span class="line"><span>Products</span></span>
+        </h1>
+        <p class="hero__text">Welcome to AgroLink. We believe in better Agriculture for better Future</p>
+      </div>
+
+      <a href="#products" class="see-all">
+        <span>See all Produce</span>
+        <img src="img/arrow-green.svg" alt="" width="24" height="12" class="see-all__arrow">
+      </a>
+    </section>
+
+    <!-- ============ GLOBAL ============ -->
+    <section class="global">
+      <div class="global__frame reveal">
+        <h2 class="title global__title">We’re <b>Global</b></h2>
+        <div class="global__scroll">
+          <img src="img/global.jpg" alt="Infographic: growth bars, world map with farms on every continent and two donut charts" class="global__img" width="1082" height="364">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GROWN BY NATURE ============ -->
+    <section class="nature" id="about">
+      <div class="nature__media reveal reveal--left">
+        <img src="img/nature.jpg" alt="Farmer holding a wooden crate full of fresh vegetables" loading="lazy">
+      </div>
+
+      <div class="nature__body">
+        <span class="bar reveal reveal--bar"></span>
+        <h2 class="title reveal" style="--d:.1s">Grown <b>by Nature</b></h2>
+        <p class="nature__text reveal" style="--d:.2s">We grow our crops naturally. We are a fast-growing agricultural technology company passionate about ensuring food security. We leverage our technology to improve productivity &amp; sales to promote food security for you and your family.</p>
+        <a href="#products" class="btn reveal" style="--d:.3s">
+          Learn more
+          <img src="img/arrow-white.svg" alt="" width="20" height="10">
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ PRODUCTS ============ -->
+    <section class="products" id="products">
+      <div class="wrap products__head">
+        <span class="bar reveal reveal--bar"></span>
+        <h2 class="title reveal" style="--d:.1s">Buy your <b>Next Food</b></h2>
+      </div>
+
+      <div class="cards" id="cards">
+        <!-- rendered by js/script.js from the PRODUCTS array; static fallback below -->
+        <article class="card reveal"><div class="card__img"><img src="img/veggies.jpg" alt="Veggies" loading="lazy"></div><h3 class="card__title">Veggies</h3></article>
+      </div>
+      <p class="products__empty" id="emptyMsg" hidden>Nothing found. Try another word.</p>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="contact">
+    <div class="wrap">
+      <div class="footer__cta">
+        <h2 class="footer__title reveal">We Farm, <b>You Eat</b></h2>
+        <a href="#contact" class="btn btn--light reveal" style="--d:.15s">
+          Work with us
+          <img src="img/arrow-white.svg" alt="" width="20" height="10">
+        </a>
+      </div>
+
+      <hr class="footer__line">
+
+      <div class="footer__grid">
+        <div class="footer__brand reveal">
+          <a href="#top" class="logo logo--lg" aria-label="AgroLink home">
+            <img src="img/logo.svg" alt="" width="12" height="37">
+            <span>Agro<b>Link</b></span>
+          </a>
+          <div class="social">
+            <a href="#contact" aria-label="Facebook"><img src="img/facebook.svg" alt="" width="10" height="20"></a>
+            <a href="#contact" aria-label="Twitter"><img src="img/twitter.svg" alt="" width="22" height="18"></a>
+            <a href="#contact" aria-label="Instagram"><img src="img/instagram.svg" alt="" width="22" height="22"></a>
+          </div>
+        </div>
+
+        <div class="footer__col reveal" style="--d:.1s">
+          <h4>Links</h4>
+          <a href="#top">Home</a>
+          <a href="#products">Products</a>
+          <a href="#about">News</a>
+        </div>
+
+        <div class="footer__col reveal" style="--d:.2s">
+          <h4>About</h4>
+          <a href="#about">Our Vision</a>
+          <a href="#about">Mission</a>
+          <a href="#about">Farm</a>
+        </div>
+
+        <div class="footer__col footer__col--wide reveal" style="--d:.3s">
+          <h4>Contact</h4>
+          <p>2. Abegilogo Akomolafe rd. Lekki-Lagos</p>
+          <a href="tel:+2347065761877">(234) 706 576 1877</a>
+          <a href="mailto:food@agrolink.com">food@agrolink.com</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

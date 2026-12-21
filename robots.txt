@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /dyakuyu.html
+
+Sitemap: https://vasyakliap2803.github.io/klyap-studio/sitemap.xml

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Піцерія Жар</title>
+<meta name="claude:search" content="Сучасний сайт неаполітанської піцерії «Жар» зі справжніми фото піци, печі й залу: меню з фільтрами й кошиком, історія про тісто, доставка і бронювання столика. Світлий стиль з томатно-червоним акцентом і великими фото. Версія «після» редизайну для портфоліо веб-розробника.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Onest:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav><div class="w">
+  <a class="logo" href="#top"><i></i>Жар</a>
+  <ul><li><a href="#menu">Меню</a></li><li><a href="#story">Про тісто</a></li><li><a href="#hall">Бронювання</a></li><li><a href="#contacts">Контакти</a></li></ul>
+  <button class="cartBtn" id="cartBtn">Кошик <b id="cnt">0</b></button>
+</div></nav>
+
+<header class="hero" id="top"><div class="w">
+  <div>
+    <span class="k">Неаполітанська піцерія · Київ</span>
+    <h1>Піца з печі на дровах за 90 секунд</h1>
+    <p>Тісто дозріває 48 годин, піч розігріта до 450 °C. Їжте в залі на Васильківській або замовляйте доставку, привеземо гарячою.</p>
+    <div class="cta"><a class="btn" href="#menu">Замовити доставку</a><a class="btn o" href="#hall">Забронювати столик</a></div>
+    <div class="stats"><div><b>35 хв</b><span>доставка по центру</span></div><div><b>450 °C</b><span>у печі</span></div><div><b>0 ₴</b><span>доставка від 600 ₴</span></div></div>
+  </div>
+  <div class="ph"><img src="img/wood.jpg" alt="Піца виїжджає з печі на дровах"><div class="badge"><b>−20%</b><span>на перше замовлення<br>з промокодом ЖАР</span></div></div>
+</div></header>
+
+<section class="band menu" id="menu"><div class="w">
+  <div class="head"><div><span class="k">Меню</span><h2>Наші піци</h2></div><div class="filters" id="filters"><button aria-pressed="true" data-f="all">Усі</button><button aria-pressed="false" data-f="meat">М'ясні</button><button aria-pressed="false" data-f="veg">Вегетаріанські</button><button aria-pressed="false" data-f="hot">Гострі</button></div></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="band story" id="story"><div class="w storyg">
+  <div class="pair"><img src="img/dough.jpg" alt="Піцайоло розминає тісто" loading="lazy"><img src="img/oven.jpg" alt="Піцайоло готує піцу на кухні" loading="lazy"></div>
+  <div>
+    <span class="k" style="color:var(--yel)">Про тісто</span>
+    <h2>Три інгредієнти і 48 годин терпіння</h2>
+    <p style="margin-top:20px">Борошно тип 00, вода, сіль і жменька дріжджів. Решту робить час: повільна ферментація дає легке, пористе тісто, яке не важко їсти навіть удвох одну велику піцу.</p>
+    <div class="steps">
+      <div class="st"><b>48 год</b><span>ферментація тіста в холоді</span></div>
+      <div class="st"><b>2 хв</b><span>розтягуємо руками, без качалки</span></div>
+      <div class="st"><b>90 с</b><span>у печі на дровах при 450 °C</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="hall" id="hall"><img src="img/rest.jpg" alt="Заповнений зал піцерії" loading="lazy"><div class="w">
+  <span class="k" style="color:var(--yel)">Зал на 60 місць</span>
+  <h2>Забронюйте столик</h2>
+  <p>Вечорами в п'ятницю й суботу в нас повна посадка. Залиште заявку, і ми притримаємо столик на 15 хвилин.</p>
+  <form id="hf" novalidate><input id="hDate" type="date" aria-label="Дата"><select id="hP" aria-label="Гостей"><option>2 гостя</option><option>3 гостя</option><option>4 гостя</option><option>5+ гостей</option></select><input id="hTel" type="tel" placeholder="Телефон" aria-label="Телефон"><button class="btn">Забронювати</button></form>
+</div></section>
+
+<section class="band"><div class="w info">
+  <div><b>11:00–23:00</b>Працюємо щодня, кухня до 22:30</div>
+  <div><b>35 хв</b>Середній час доставки в межах центру</div>
+  <div><b>Безкоштовно</b>Доставка від 600 ₴, інакше 60 ₴</div>
+</div></section>
+
+<footer id="contacts"><div class="w">
+  <div><a class="logo" href="#top"><i></i>Жар</a><p style="margin:0;max-width:30ch">Неаполітанська піца з печі на дровах.</p></div>
+  <div><b>Адреса</b>вул. Велика Васильківська, 40<br>Київ</div>
+  <div><b>Години</b>Щодня 11:00–23:00</div>
+  <div><b>Замовлення</b>+380 55 555 40 40<br>@zhar.pizza</div>
+  <p class="note">Демо-проєкт для портфоліо. Назва, меню, ціни і контакти вигадані. Фото: Unsplash.</p>
+</div></footer>
+
+<div class="dr" id="dr"><aside role="dialog" aria-label="Кошик"><button class="x" id="drX" aria-label="Закрити">×</button><h2 style="font-size:28px">Кошик</h2><div id="items"></div><div class="sum"><span>Разом</span><span id="tot">0 ₴</span></div><button class="btn" id="checkout">Оформити замовлення</button></aside></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>

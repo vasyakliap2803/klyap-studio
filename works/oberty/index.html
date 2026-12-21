@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ОБЕРТИ — автосервіс повного циклу</title>
+<meta name="claude:search" content="Лендинг автосервісу ОБЕРТИ: послуги СТО з цінами, калькулятор вартості ремонту, онлайн-запис на зручний час, етапи роботи, відгуки та FAQ. Темний індустріальний дизайн з помаранчевим акцентом, справжні фото майстерні, анімації при скролі. Шаблон сайту СТО, автосервісу, шиномонтажу.">
+<meta name="description" content="ОБЕРТИ — СТО у Києві: діагностика, ТО, ходова, двигун, шиномонтаж, детейлінг. Онлайн-запис і фіксована ціна.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<div class="topbar">
+  <div class="wrap topbar__in">
+    <span>вул. Моторна, 12, Київ</span>
+    <span>Пн–Сб 8:00–20:00 · Нд 10:00–16:00</span>
+    <a href="tel:+380441234567" class="topbar__tel">+38 (044) 123-45-67</a>
+  </div>
+</div>
+
+<header class="header" id="header">
+  <div class="wrap header__in">
+    <a href="#top" class="logo" aria-label="ОБЕРТИ">
+      <svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" stroke-width="3"/><path d="M20 20 L31 11" stroke="#ff5a1f" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="20" r="3.5" fill="#ff5a1f"/><path d="M7 26h4M29 26h4M20 5v4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <span>ОБЕРТИ</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#services">Послуги</a>
+      <a href="#calc">Калькулятор</a>
+      <a href="#about">Про нас</a>
+      <a href="#reviews">Відгуки</a>
+      <a href="#faq">FAQ</a>
+      <a href="#book" class="nav__cta">Записатися</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="hero__bg" src="img/hero.jpg" alt="Механік працює з двигуном авто">
+    <div class="wrap hero__in">
+      <div class="hero__text">
+        <p class="hero__tag"><i></i>Працюємо сьогодні до 20:00</p>
+        <h1 class="hero__title">Тримаємо ваше авто на&nbsp;високих <span>обертах</span></h1>
+        <p class="hero__lead">Діагностика за 30 хвилин, фіксована ціна до початку робіт і гарантія 12 місяців на кожен ремонт. Без «а ще ми знайшли…».</p>
+        <div class="hero__btns">
+          <a href="#book" class="btn btn--accent">Записатися на сервіс</a>
+          <a href="#calc" class="btn btn--ghost">Розрахувати вартість</a>
+        </div>
+      </div>
+      <form class="quick" id="quick">
+        <h2 class="quick__title">Швидкий запис</h2>
+        <label>Марка авто<input name="car" placeholder="Напр., Skoda Octavia" required></label>
+        <label>Телефон<input name="phone" type="tel" placeholder="+38 (0__) ___-__-__" required></label>
+        <label>Що турбує?
+          <select name="issue">
+            <option>Планове ТО</option><option>Діагностика</option><option>Стук у підвісці</option><option>Гальма</option><option>Шиномонтаж</option><option>Інше</option>
+          </select>
+        </label>
+        <button class="btn btn--accent btn--full">Передзвоніть мені</button>
+        <p class="quick__note" aria-live="polite">Передзвонимо за 10 хвилин</p>
+      </form>
+    </div>
+    <div class="wrap stats">
+      <div class="stat"><b data-count="14">0</b><span>років на ринку</span></div>
+      <div class="stat"><b data-count="27500" data-sep>0</b><span>авто відремонтовано</span></div>
+      <div class="stat"><b data-count="9">0</b><span>підйомників</span></div>
+      <div class="stat"><b data-count="12">0</b><span>міс. гарантії</span></div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true"><div class="ticker__row">
+    <span>Toyota</span><span>Volkswagen</span><span>Skoda</span><span>BMW</span><span>Renault</span><span>Hyundai</span><span>Kia</span><span>Audi</span><span>Mercedes-Benz</span><span>Nissan</span><span>Ford</span><span>Mazda</span>
+    <span>Toyota</span><span>Volkswagen</span><span>Skoda</span><span>BMW</span><span>Renault</span><span>Hyundai</span><span>Kia</span><span>Audi</span><span>Mercedes-Benz</span><span>Nissan</span><span>Ford</span><span>Mazda</span>
+  </div></div>
+
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2 class="title">Послуги та ціни</h2>
+        <div class="chips" id="svcFilter" role="tablist">
+          <button class="chip is-on" data-f="all">Усі</button>
+          <button class="chip" data-f="engine">Двигун</button>
+          <button class="chip" data-f="chassis">Ходова</button>
+          <button class="chip" data-f="care">Догляд</button>
+        </div>
+      </div>
+      <div class="svc" id="svcGrid">
+        <article class="card reveal" data-cat="engine"><div class="card__img"><img src="img/oil.jpg" alt="Заміна мастила"></div><div class="card__body"><h3>Заміна мастила і фільтрів</h3><p>Оригінальні або перевірені аналоги, утилізація відпрацювання.</p><div class="card__row"><b>від 450 ₴</b><span>40 хв</span></div></div></article>
+        <article class="card reveal" data-cat="engine"><div class="card__img"><img src="img/motor.jpg" alt="Ремонт двигуна"></div><div class="card__body"><h3>Ремонт двигуна</h3><p>ГРМ, прокладки, капремонт ДВЗ з дефектовкою та фотозвітом.</p><div class="card__row"><b>від 2 800 ₴</b><span>1–5 днів</span></div></div></article>
+        <article class="card reveal" data-cat="engine"><div class="card__img"><img src="img/wiring.jpg" alt="Автоелектрика"></div><div class="card__body"><h3>Комп'ютерна діагностика</h3><p>Сканер дилерського рівня, читання помилок усіх блоків.</p><div class="card__row"><b>від 600 ₴</b><span>30 хв</span></div></div></article>
+        <article class="card reveal" data-cat="chassis"><div class="card__img"><img src="img/tire.jpg" alt="Шиномонтаж"></div><div class="card__body"><h3>Шиномонтаж і балансування</h3><p>Диски до R22, низький профіль, сезонне зберігання шин.</p><div class="card__row"><b>від 800 ₴</b><span>30 хв</span></div></div></article>
+        <article class="card reveal" data-cat="chassis"><div class="card__img"><img src="img/wrench.jpg" alt="Ремонт ходової"></div><div class="card__body"><h3>Ходова та гальма</h3><p>Амортизатори, сайлентблоки, колодки, диски, розвал-сходження.</p><div class="card__row"><b>від 700 ₴</b><span>1–3 год</span></div></div></article>
+        <article class="card reveal" data-cat="care"><div class="card__img"><img src="img/wash.jpg" alt="Детейлінг"></div><div class="card__body"><h3>Детейлінг і мийка</h3><p>Двофазна мийка, полірування, кераміка, хімчистка салону.</p><div class="card__row"><b>від 350 ₴</b><span>від 1 год</span></div></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section calc-sec" id="calc">
+    <div class="wrap calc">
+      <div class="calc__form reveal">
+        <h2 class="title">Калькулятор вартості</h2>
+        <p class="muted">Оберіть клас авто та роботи. Ціна орієнтовна, точну назвемо після огляду, і вона не зміниться без вашої згоди.</p>
+        <fieldset class="seg" id="carClass">
+          <legend>Клас авто</legend>
+          <label><input type="radio" name="cls" value="1" checked><span>Легкове</span></label>
+          <label><input type="radio" name="cls" value="1.25"><span>Кросовер</span></label>
+          <label><input type="radio" name="cls" value="1.5"><span>Позашляховик</span></label>
+          <label><input type="radio" name="cls" value="1.8"><span>Преміум</span></label>
+        </fieldset>
+        <div class="checks" id="works"></div>
+      </div>
+      <aside class="calc__sum reveal">
+        <p class="calc__lbl">Орієнтовна вартість</p>
+        <p class="calc__total"><span id="total">0</span> ₴</p>
+        <p class="calc__time">Час роботи: <b id="hours">0 год</b></p>
+        <ul class="calc__list" id="sumList"><li class="muted">Оберіть хоча б одну послугу</li></ul>
+        <label class="calc__promo"><input type="checkbox" id="promo"> Перший візит: −10% на роботу</label>
+        <a href="#book" class="btn btn--accent btn--full">Записатися з цим розрахунком</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section about" id="about">
+    <div class="wrap about__in">
+      <div class="about__pics reveal">
+        <img src="img/tools.jpg" alt="Інструмент на стіні майстерні" class="about__big">
+        <img src="img/smile.jpg" alt="Майстер біля авто" class="about__small">
+        <div class="about__badge"><b>4.9</b><span>рейтинг<br>2 140 оцінок</span></div>
+      </div>
+      <div class="about__text reveal">
+        <h2 class="title">Сервіс, у якому видно все</h2>
+        <p class="muted">Ми відкрили ОБЕРТИ у 2012 році в гаражі на два бокси. Сьогодні це 1 200 м² чистого цеху, де ви можете зайти в робочу зону і подивитися, що відбувається з вашим авто.</p>
+        <ul class="feats">
+          <li><b>Фото- і відеозвіт</b><span>Надсилаємо у Viber кожну знайдену несправність до початку робіт.</span></li>
+          <li><b>Фіксована ціна</b><span>Кошторис погоджуємо письмово. Більше не заплатите.</span></li>
+          <li><b>Свої запчастини?</b><span>Можна. Встановимо і дамо гарантію на роботу.</span></li>
+          <li><b>Зона очікування</b><span>Кава, Wi‑Fi, робоче місце і вид на цех через скло.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section steps-sec">
+    <div class="wrap">
+      <h2 class="title reveal">Як ми працюємо</h2>
+      <ol class="steps">
+        <li class="reveal"><span class="steps__n">1</span><h3>Запис</h3><p>Онлайн або телефоном, підбираємо зручний час без черг.</p></li>
+        <li class="reveal"><span class="steps__n">2</span><h3>Діагностика</h3><p>30–60 хвилин, фото і відео несправностей у месенджер.</p></li>
+        <li class="reveal"><span class="steps__n">3</span><h3>Погодження</h3><p>Кошторис з цінами на деталі та роботу, ви вирішуєте, що робимо.</p></li>
+        <li class="reveal"><span class="steps__n">4</span><h3>Ремонт і видача</h3><p>Повертаємо замінені деталі, авто чисте, гарантія 12 місяців.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="promo">
+    <img src="img/camaro.jpg" alt="Спортивне авто у гаражі" class="promo__bg">
+    <div class="wrap promo__in reveal">
+      <p class="promo__tag">Зимова акція до 28 лютого</p>
+      <h2 class="promo__title">Підготовка до зими за 990 ₴</h2>
+      <p>Перевірка АКБ, антифризу, гальм, освітлення та шиномонтаж у подарунок при заміні мастила.</p>
+      <div class="timer" id="timer"><div><b>00</b><span>днів</span></div><div><b>00</b><span>год</span></div><div><b>00</b><span>хв</span></div><div><b>00</b><span>сек</span></div></div>
+    </div>
+  </section>
+
+  <section class="section" id="reviews">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2 class="title">Відгуки клієнтів</h2>
+        <div class="arrows"><button class="arr" id="revPrev" aria-label="Попередній">←</button><button class="arr" id="revNext" aria-label="Наступний">→</button></div>
+      </div>
+      <div class="rev" id="revTrack">
+        <figure class="rev__card"><p class="stars">★★★★★</p><blockquote>Приїхав зі стуком спереду, через годину отримав відео з люфтом стійки стабілізатора і ціну. Зробили того ж дня, рахунок копійка в копійку.</blockquote><figcaption><b>Олег</b><span>Volkswagen Passat B8</span></figcaption></figure>
+        <figure class="rev__card"><p class="stars">★★★★★</p><blockquote>Нарешті СТО, де не соромно залишити авто. Чисто, кава смачна, а мені пояснили все людською мовою, без «там треба міняти все».</blockquote><figcaption><b>Ірина</b><span>Kia Sportage</span></figcaption></figure>
+        <figure class="rev__card"><p class="stars">★★★★★</p><blockquote>Робили ГРМ і помпу. Віддали старі деталі в пакеті, показали знос. Через пів року заїхав на ТО, все пам'ятають по історії авто.</blockquote><figcaption><b>Андрій</b><span>Toyota Camry</span></figcaption></figure>
+        <figure class="rev__card"><p class="stars">★★★★☆</p><blockquote>Шиномонтаж за 25 хвилин за записом. Єдине, у суботу важко потрапити, записуйтесь заздалегідь.</blockquote><figcaption><b>Марина</b><span>Renault Duster</span></figcaption></figure>
+        <figure class="rev__card"><p class="stars">★★★★★</p><blockquote>Кераміка на кузов, тримається вже рік. Хлопці реально перфекціоністи, показали кожну панель під лампою.</blockquote><figcaption><b>Денис</b><span>BMW X5</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section faq-sec" id="faq">
+    <div class="wrap faq">
+      <h2 class="title reveal">Часті питання</h2>
+      <div class="acc reveal" id="acc">
+        <details open><summary>Чи можна чекати авто на сервісі?</summary><p>Так. Є зона очікування з кавою, Wi‑Fi та робочими місцями. Для робіт до 2 годин більшість клієнтів чекають на місці.</p></details>
+        <details><summary>Ви даєте гарантію на свої запчастини?</summary><p>На роботу 12 місяців або 20 000 км. На запчастини від нас гарантія виробника, від 6 до 24 місяців.</p></details>
+        <details><summary>Як дізнатися ціну до ремонту?</summary><p>Після діагностики надсилаємо кошторис з цінами на кожну деталь і роботу. Без вашого «так» ми нічого не робимо.</p></details>
+        <details><summary>Є підмінне авто?</summary><p>Для ремонтів від 3 днів надаємо підмінне авто за попереднім бронюванням.</p></details>
+        <details><summary>Які способи оплати?</summary><p>Готівка, картка, безготівковий розрахунок для компаній з ПДВ, розстрочка від банку-партнера до 6 місяців.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section book-sec" id="book">
+    <div class="wrap book">
+      <div class="book__info reveal">
+        <h2 class="title">Записатися на сервіс</h2>
+        <p class="muted">Оберіть день і вільний час. Адміністратор підтвердить запис дзвінком.</p>
+        <div class="contact">
+          <p><b>Адреса</b>вул. Моторна, 12, Київ</p>
+          <p><b>Телефон</b><a href="tel:+380441234567">+38 (044) 123-45-67</a></p>
+          <p><b>Графік</b>Пн–Сб 8:00–20:00, Нд 10:00–16:00</p>
+        </div>
+        <div class="map" aria-label="Схема проїзду">
+          <svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice"><rect width="400" height="220" fill="#1b1d21"/><path d="M0 150 L400 120" stroke="#33363c" stroke-width="22"/><path d="M120 0 L170 220" stroke="#33363c" stroke-width="16"/><path d="M290 0 L260 220" stroke="#2a2c31" stroke-width="10"/><path d="M0 60 L400 40" stroke="#2a2c31" stroke-width="8"/><g transform="translate(215 118)"><circle r="22" fill="#ff5a1f" opacity=".25"><animate attributeName="r" values="12;30;12" dur="2.4s" repeatCount="indefinite"/></circle><circle r="9" fill="#ff5a1f"/></g><text x="232" y="104" fill="#fff" font-family="Manrope" font-size="13" font-weight="700">ОБЕРТИ</text></svg>
+        </div>
+      </div>
+      <form class="book__form reveal" id="bookForm" novalidate>
+        <div class="row2">
+          <label>Ім'я<input name="name" required placeholder="Як до вас звертатися"></label>
+          <label>Телефон<input name="phone" type="tel" required placeholder="+38 (0__) ___-__-__"></label>
+        </div>
+        <label>Авто і рік<input name="car" placeholder="Напр., Mazda CX-5, 2019"></label>
+        <p class="lbl">День візиту</p>
+        <div class="days" id="days"></div>
+        <p class="lbl">Вільний час</p>
+        <div class="slots" id="slots"></div>
+        <label>Коментар<textarea name="msg" rows="3" placeholder="Опишіть проблему або оберіть послуги в калькуляторі"></textarea></label>
+        <button class="btn btn--accent btn--full">Підтвердити запис</button>
+        <p class="form__msg" id="bookMsg" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <div><a href="#top" class="logo"><span>ОБЕРТИ</span></a><p class="muted">Автосервіс повного циклу. Київ, з 2012 року.</p></div>
+    <nav><a href="#services">Послуги</a><a href="#calc">Калькулятор</a><a href="#about">Про нас</a><a href="#book">Запис</a></nav>
+    <p class="muted">© 2026 ОБЕРТИ. Демо-сайт для портфоліо, контакти вигадані.</p>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="Нагору">↑</button>
+<script src="js/script.js"></script>
+</body>
+</html>

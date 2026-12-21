@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Голка 13 — тату-студія у Львові</title>
+  <meta name="claude:search" content="Голка 13 is a dark landing page for a Lviv tattoo studio with a portfolio gallery, artist profiles, a tattoo price calculator and a three-step booking form. Visitors filter works by style, open them in a lightbox, estimate the cost by size, placement and colour, and book a session with a chosen artist. Black and bone palette with a sharp red accent, heavy wide display type and real tattoo photos.">
+  <meta name="description" content="Голка 13 — авторські тату у Львові: блекворк, fine line, реалізм, ботаніка. Онлайн-запис та калькулятор вартості.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800;900&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="cursor" aria-hidden="true"><span></span></div>
+
+<header class="header" data-header>
+  <div class="wrap header__in">
+    <a href="#top" class="logo" aria-label="Голка 13 — на головну">ГОЛКА<sup>13</sup></a>
+    <nav class="nav" id="nav" aria-label="Головне меню">
+      <a href="#works">Роботи</a>
+      <a href="#artists">Майстри</a>
+      <a href="#price">Вартість</a>
+      <a href="#care">Догляд</a>
+      <a href="#contacts">Контакти</a>
+    </nav>
+    <a href="#book" class="btn btn--red header__cta">Записатися</a>
+    <button class="burger" data-burger aria-label="Меню" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg"><img src="img/hero.jpg" alt="Майстер у рукавичках набиває татуювання на руці" fetchpriority="high"></div>
+    <div class="wrap hero__in">
+      <p class="hero__tag reveal">Тату-студія · Львів · 18+</p>
+      <h1 class="hero__title">
+        <span class="line"><span>Шкіра</span></span>
+        <span class="line"><span>пам'ятає</span></span>
+        <span class="line"><span><em>все</em>.</span></span>
+      </h1>
+      <div class="hero__bottom reveal">
+        <p>Авторські ескізи, стерильність рівня операційної і майстри, які не повторюють чужі роботи. Кожне тату — одне на світі.</p>
+        <a href="#book" class="btn btn--red">Обговорити ідею</a>
+        <a href="#works" class="btn btn--ghost">Дивитись роботи</a>
+      </div>
+    </div>
+    <ul class="hero__stats wrap">
+      <li><b data-count="3800">0</b><span>сеансів з 2014 року</span></li>
+      <li><b>4</b><span>майстри-резиденти</span></li>
+      <li><b>100%</b><span>одноразові картриджі</span></li>
+    </ul>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>Блекворк</span><i>✕</i><span>Fine line</span><i>✕</i><span>Реалізм</span><i>✕</i><span>Ботаніка</span><i>✕</i><span>Орнамент</span><i>✕</i><span>Кавер-ап</span><i>✕</i>
+      <span>Блекворк</span><i>✕</i><span>Fine line</span><i>✕</i><span>Реалізм</span><i>✕</i><span>Ботаніка</span><i>✕</i><span>Орнамент</span><i>✕</i><span>Кавер-ап</span><i>✕</i>
+    </div>
+  </div>
+
+  <!-- WORKS -->
+  <section class="section" id="works">
+    <div class="wrap">
+      <div class="head">
+        <h2 class="title reveal">Роботи</h2>
+        <div class="filters reveal" role="group" aria-label="Стиль">
+          <button class="is-active" data-filter="all">Усі</button>
+          <button data-filter="black">Блекворк</button>
+          <button data-filter="fine">Fine line</button>
+          <button data-filter="real">Реалізм</button>
+          <button data-filter="flora">Ботаніка</button>
+        </div>
+      </div>
+      <div class="gallery" data-gallery></div>
+    </div>
+  </section>
+
+  <!-- ARTISTS -->
+  <section class="section artists" id="artists">
+    <div class="wrap">
+      <div class="head">
+        <h2 class="title reveal">Майстри</h2>
+        <p class="head__note reveal">Кожен майстер веде лише свій стиль. Оберіть того, чий почерк вам відгукується.</p>
+      </div>
+      <div class="artists__grid" data-artists></div>
+    </div>
+  </section>
+
+  <!-- PRICE -->
+  <section class="section price" id="price">
+    <div class="wrap price__grid">
+      <div>
+        <h2 class="title reveal">Скільки <em>коштує</em></h2>
+        <p class="reveal price__lead">Точну ціну майстер назве після ескізу, але орієнтир можна побачити вже зараз. Мінімальна вартість сеансу — 1 500 ₴.</p>
+        <div class="price__img reveal"><img src="img/process.jpg" alt="Процес татуювання крупним планом" loading="lazy"></div>
+      </div>
+      <form class="calc reveal" data-calc>
+        <div class="calc__row">
+          <label for="size">Розмір</label>
+          <output data-size-out>10 см</output>
+        </div>
+        <input type="range" id="size" min="3" max="40" value="10" data-size>
+        <div class="calc__row"><span>Місце</span></div>
+        <div class="seg" data-place>
+          <button type="button" class="is-active" data-k="1">Рука</button>
+          <button type="button" data-k="1.15">Нога</button>
+          <button type="button" data-k="1.3">Спина</button>
+          <button type="button" data-k="1.45">Ребра / шия</button>
+        </div>
+        <div class="calc__row"><span>Колір</span></div>
+        <div class="seg" data-color>
+          <button type="button" class="is-active" data-k="1">Чорно-біле</button>
+          <button type="button" data-k="1.35">Кольорове</button>
+        </div>
+        <label class="check"><input type="checkbox" data-cover><span>Перекриття старого тату (кавер-ап)</span></label>
+        <div class="calc__res">
+          <small>Орієнтовна вартість</small>
+          <b data-price>2 400 – 3 100 ₴</b>
+          <span data-hours>≈ 2 год роботи · 1 сеанс</span>
+        </div>
+        <a href="#book" class="btn btn--red btn--full">Записатися на консультацію</a>
+      </form>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section process">
+    <div class="wrap">
+      <h2 class="title reveal">Як ми працюємо</h2>
+      <ol class="process__list">
+        <li class="reveal"><span>Консультація</span><p>Безкоштовно, 20 хвилин. Обговорюємо ідею, розмір і місце, дивимось шкіру.</p></li>
+        <li class="reveal"><span>Ескіз</span><p>Майстер малює авторський ескіз за 3–7 днів. Дві правки входять у вартість.</p></li>
+        <li class="reveal"><span>Сеанс</span><p>Одноразові голки, плівки й рукавички. Розкриваємо стерильні пакети при вас.</p></li>
+        <li class="reveal"><span>Загоєння</span><p>Даємо плівку другої шкіри та пишемо в месенджер, щоб перевірити, як усе гоїться.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CARE -->
+  <section class="section care" id="care">
+    <div class="wrap care__grid">
+      <h2 class="title reveal">Догляд <em>після</em></h2>
+      <div class="tabs reveal">
+        <div class="tabs__nav" role="tablist">
+          <button role="tab" aria-selected="true" data-tab="0">1–3 день</button>
+          <button role="tab" aria-selected="false" data-tab="1">4–14 день</button>
+          <button role="tab" aria-selected="false" data-tab="2">Після місяця</button>
+        </div>
+        <div class="tabs__panel" data-panel role="tabpanel"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOK -->
+  <section class="section book" id="book">
+    <div class="wrap book__grid">
+      <div>
+        <h2 class="title reveal">Запис</h2>
+        <p class="reveal book__lead">Заповніть три короткі кроки — адміністратор напише вам у Telegram протягом години в робочий час.</p>
+        <ul class="book__info reveal">
+          <li><b>Передплата</b><span>500 ₴, зараховується у вартість</span></li>
+          <li><b>Вік</b><span>лише з 18 років, з документом</span></li>
+          <li><b>Перенесення</b><span>безкоштовно за 48 годин</span></li>
+        </ul>
+      </div>
+      <form class="booking reveal" data-book novalidate>
+        <div class="booking__progress"><i data-progress></i></div>
+        <div class="booking__steps">
+          <fieldset class="step is-active" data-step="0">
+            <legend>Крок 1 — майстер</legend>
+            <div class="pick" data-pick-artist></div>
+          </fieldset>
+          <fieldset class="step" data-step="1">
+            <legend>Крок 2 — ідея</legend>
+            <label class="field"><span>Опишіть, що хочете набити</span><textarea name="idea" rows="4" required placeholder="Наприклад: гілка оливи вздовж передпліччя, тонкою лінією"></textarea></label>
+            <label class="field"><span>Місце на тілі</span><input name="place" required placeholder="Передпліччя"></label>
+          </fieldset>
+          <fieldset class="step" data-step="2">
+            <legend>Крок 3 — контакти</legend>
+            <label class="field"><span>Ім'я</span><input name="name" required autocomplete="name"></label>
+            <label class="field"><span>Telegram або телефон</span><input name="contact" required placeholder="@nickname"></label>
+            <label class="check"><input type="checkbox" name="age" required><span>Мені виповнилося 18 років</span></label>
+          </fieldset>
+          <div class="step step--done" data-step="3">
+            <b>✕</b>
+            <h3>Заявку надіслано</h3>
+            <p data-done-text></p>
+          </div>
+        </div>
+        <div class="booking__nav">
+          <button type="button" class="btn btn--ghost" data-prev>Назад</button>
+          <button type="button" class="btn btn--red" data-next>Далі</button>
+        </div>
+        <p class="booking__err" data-err aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="contacts">
+  <div class="wrap">
+    <a href="#top" class="footer__big">ГОЛКА<sup>13</sup></a>
+    <div class="footer__grid">
+      <div><h4>Адреса</h4><p>Львів, вул. Староєврейська, 13<br>вхід з двору, 2 поверх</p></div>
+      <div><h4>Години</h4><p>Вт–Нд 11:00–21:00<br>Пн — лише за записом</p></div>
+      <div><h4>Зв'язок</h4><p><a href="tel:+380671313131">+380 67 131 31 31</a><br>@holka13_studio</p></div>
+      <div><h4>Соцмережі</h4><p><a href="#top">Instagram</a> · <a href="#top">TikTok</a> · <a href="#top">Telegram</a></p></div>
+    </div>
+    <div class="footer__bot"><span>© 2026 Голка 13</span><span>Сайт-концепт для портфоліо. Фото: Unsplash</span></div>
+  </div>
+</footer>
+
+<div class="lightbox" data-lightbox aria-hidden="true" role="dialog" aria-label="Перегляд роботи">
+  <button class="lightbox__close" data-lb-close aria-label="Закрити">✕</button>
+  <button class="lightbox__nav lightbox__nav--prev" data-lb-prev aria-label="Попередня">←</button>
+  <figure><img data-lb-img alt=""><figcaption data-lb-cap></figcaption></figure>
+  <button class="lightbox__nav lightbox__nav--next" data-lb-next aria-label="Наступна">→</button>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

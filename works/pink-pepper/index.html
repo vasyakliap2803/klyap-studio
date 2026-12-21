@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pink Pepper — студія манікюру та краси</title>
+<meta name="claude:search" content="Адаптивний лендинг студії манікюру та краси Pink Pepper. Відвідувач переглядає прайс по вкладках, збирає візит у конструкторі з підрахунком ціни й тривалості, приміряє колір і форму нігтів на інтерактивному превʼю, гортає галерею робіт з лайтбоксом і записується на вільний час. Ніжна пудрово-рожева палітра з глибоким сливовим і червоним акцентом, елегантний шрифт із засічками. Шаблон сайту б'юті-салону.">
+<meta name="description" content="Pink Pepper — манікюр, педикюр, брови та догляд за обличчям у Львові.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header" id="header">
+  <div class="wrap header__in">
+    <a href="#top" class="logo" aria-label="Pink Pepper — на головну">
+      <svg viewBox="0 0 32 40" width="22" height="28" aria-hidden="true"><path d="M16 10c8 0 12 7 12 15 0 8-5 13-12 13S4 33 4 25c0-8 4-15 12-15z" fill="#e0475a"/><path d="M16 10c0-4 2-7 6-8" stroke="#3b1f2b" stroke-width="2.5" fill="none" stroke-linecap="round"/><ellipse cx="11" cy="20" rx="2.5" ry="5" fill="#fff" opacity=".5"/></svg>
+      Pink <em>Pepper</em>
+    </a>
+    <nav class="nav" id="nav" aria-label="Головне меню">
+      <a href="#services">Послуги</a>
+      <a href="#try">Приміряти</a>
+      <a href="#works">Роботи</a>
+      <a href="#studio">Студія</a>
+      <a href="#book">Контакти</a>
+    </nav>
+    <a href="#book" class="btn btn--sm header__cta">Записатися</a>
+    <button class="burger" id="burger" aria-label="Відкрити меню" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero__in">
+      <div class="hero__text">
+        <p class="eyebrow reveal">Студія манікюру · Львів, площа Ринок</p>
+        <h1 class="reveal">Руки, які <em>хочеться</em> показувати</h1>
+        <p class="hero__lead reveal">Апаратний манікюр, стійке покриття до чотирьох тижнів і дизайн, який помічають. Стерильно, затишно, без поспіху.</p>
+        <div class="hero__actions reveal">
+          <a href="#book" class="btn">Обрати час</a>
+          <a href="#try" class="link">Приміряти колір →</a>
+        </div>
+        <ul class="hero__facts reveal">
+          <li><b>4.9</b><span>рейтинг у Google</span></li>
+          <li><b>9 000+</b><span>манікюрів зроблено</span></li>
+          <li><b>21 день</b><span>гарантія на покриття</span></li>
+        </ul>
+      </div>
+      <div class="hero__media reveal">
+        <div class="arch"><img src="img/hero.jpg" alt="Ніжний нюдовий манікюр на пухнастому пледі"></div>
+        <div class="badge badge--a"><span>✦</span> Стерилізація класу&nbsp;B</div>
+        <div class="badge badge--b"><img src="img/red.jpg" alt=""><div><b>Love, red</b><small>колір сезону</small></div></div>
+        <svg class="hero__ring" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="circ" d="M100 100m-80 0a80 80 0 1 1 160 0a80 80 0 1 1-160 0"/></defs><text><textPath href="#circ">pink pepper · nail &amp; beauty · since 2019 · </textPath></text></svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee__track">
+    <span>манікюр</span><span>педикюр</span><span>нюд</span><span>френч</span><span>брови</span><span>ламінування вій</span><span>догляд</span><span>манікюр</span><span>педикюр</span><span>нюд</span><span>френч</span><span>брови</span><span>ламінування вій</span><span>догляд</span>
+  </div></div>
+
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2 class="h2">Послуги <em>й ціни</em></h2>
+        <p>Ціни фіксовані: жодних «від» і доплат у кінці візиту. Зняття старого покриття вже включене.</p>
+      </div>
+      <div class="tabs reveal" role="tablist" id="tabs">
+        <button role="tab" aria-selected="true" class="is-on" data-tab="0">Манікюр</button>
+        <button role="tab" aria-selected="false" data-tab="1">Педикюр</button>
+        <button role="tab" aria-selected="false" data-tab="2">Брови й вії</button>
+        <button role="tab" aria-selected="false" data-tab="3">Обличчя</button>
+      </div>
+      <div class="price reveal">
+        <ul class="price__list" id="priceList"></ul>
+        <figure class="price__img"><img id="priceImg" src="img/mani.jpg" alt="Майстриня робить манікюр під лампою"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--plum" id="try">
+    <div class="wrap try">
+      <div class="try__preview reveal">
+        <svg viewBox="0 0 400 360" id="hand" role="img" aria-label="Превʼю нігтів з обраним кольором">
+          <defs>
+            <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3c9b5"/><stop offset="1" stop-color="#e3a98f"/></linearGradient>
+            <linearGradient id="gloss" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+          </defs>
+          <g id="fingers"></g>
+        </svg>
+        <p class="try__name" id="shadeName">Пудровий нюд</p>
+      </div>
+      <div class="try__panel reveal">
+        <h2 class="h2">Приміряй <em>до візиту</em></h2>
+        <p>Оберіть відтінок і форму — майстриня побачить ваш вибір у записі та підготує все заздалегідь.</p>
+        <h3>Відтінок</h3>
+        <div class="swatches" id="swatches" role="radiogroup" aria-label="Відтінок"></div>
+        <h3>Форма</h3>
+        <div class="shapes" id="shapes" role="radiogroup" aria-label="Форма нігтя">
+          <button data-shape="almond" class="is-on" aria-checked="true" role="radio">Мигдаль</button>
+          <button data-shape="oval" role="radio" aria-checked="false">Овал</button>
+          <button data-shape="square" role="radio" aria-checked="false">Квадрат</button>
+        </div>
+        <label class="check"><input type="checkbox" id="french"><span></span>Додати френч</label>
+        <a href="#book" class="btn btn--light" id="useShade">Записатися з цим кольором</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="builder">
+    <div class="wrap builder">
+      <div class="reveal">
+        <h2 class="h2">Зберіть <em>свій візит</em></h2>
+        <p class="muted">Позначте послуги — ми порахуємо вартість і скільки часу ви проведете в кріслі. Комбо від двох послуг дає знижку 10%.</p>
+        <div class="combo" id="combo"></div>
+      </div>
+      <aside class="bill reveal" aria-live="polite">
+        <h3>Ваш візит</h3>
+        <ul id="billList"><li class="empty">Нічого не обрано</li></ul>
+        <div class="bill__row"><span>Тривалість</span><b id="billTime">0 хв</b></div>
+        <div class="bill__row bill__row--disc" id="billDiscRow" hidden><span>Знижка комбо</span><b id="billDisc">0 ₴</b></div>
+        <div class="bill__total"><span>Разом</span><b id="billTotal">0 ₴</b></div>
+        <a href="#book" class="btn" id="billBtn">Перейти до запису</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section section--blush" id="works">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2 class="h2">Наші <em>роботи</em></h2>
+        <p>Без фільтрів і ретуші — тільки денне світло зі студії. Натисніть на фото, щоб роздивитися.</p>
+      </div>
+      <div class="works">
+        <button class="work reveal" data-full="img/lilac.jpg"><img src="img/lilac.jpg" alt="Лавандовий манікюр з металевим відблиском" loading="lazy"><span>Лаванда + хром</span></button>
+        <button class="work work--tall reveal" data-full="img/dark.jpg"><img src="img/dark.jpg" alt="Чорний манікюр із золотими акцентами" loading="lazy"><span>Чорний із золотом</span></button>
+        <button class="work reveal" data-full="img/red.jpg"><img src="img/red.jpg" alt="Червоний манікюр з написом love" loading="lazy"><span>Love, red</span></button>
+        <button class="work reveal" data-full="img/hero.jpg"><img src="img/hero.jpg" alt="Нюдовий манікюр" loading="lazy"><span>Ідеальний нюд</span></button>
+        <button class="work reveal" data-full="img/makeup.jpg"><img src="img/makeup.jpg" alt="Вечірній макіяж зі стрілками" loading="lazy"><span>Вечірній макіяж</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="studio">
+    <div class="wrap studio">
+      <figure class="studio__img reveal"><img src="img/salon.jpg" alt="Світлий інтерʼєр студії з дзеркалами" loading="lazy"><figcaption>Площа Ринок, 32 — другий поверх з видом на ратушу</figcaption></figure>
+      <div class="reveal">
+        <h2 class="h2">Студія, де <em>не поспішають</em></h2>
+        <ul class="perks">
+          <li><b>Сухожар і крафт-пакети</b><span>Інструмент відкривається при вас. Пилки та бафи — одноразові.</span></li>
+          <li><b>Покриття, які ми носимо самі</b><span>Luxio, Kodi та Edlen — без різкого запаху й алергенів.</span></li>
+          <li><b>Кава, чай і плед</b><span>Лате на вівсяному — за рахунок студії, Wi-Fi без пароля.</span></li>
+          <li><b>Гарантія 21 день</b><span>Відшарування чи скол — виправимо безкоштовно.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--blush" id="reviews">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2 class="h2">Кажуть <em>гості</em></h2>
+        <div class="arrows"><button id="prev" aria-label="Попередній відгук">←</button><button id="next" aria-label="Наступний відгук">→</button></div>
+      </div>
+      <div class="reviews" id="revTrack" tabindex="0">
+        <blockquote class="review"><p>«Ходжу третій рік. Покриття тримається до наступного запису, а дівчата ніколи не відмовляють у складному дизайні».</p><cite>Оксана · постійна гостя</cite></blockquote>
+        <blockquote class="review"><p>«Нарешті студія, де не пиляють кутикулу до крові. Апаратний манікюр — акуратно й швидко».</p><cite>Марта · манікюр + покриття</cite></blockquote>
+        <blockquote class="review"><p>«Приміряла колір на сайті, прийшла — а все вже підготовлено. Дрібниця, а приємно».</p><cite>Софія · френч</cite></blockquote>
+        <blockquote class="review"><p>«Брови тепер виглядають природно, ніби я з ними народилась. І ще та сама кава…»</p><cite>Ірина · архітектура брів</cite></blockquote>
+      </div>
+      <p class="note">Відгуки — приклад вмісту для демо-сайту.</p>
+    </div>
+  </section>
+
+  <section class="section book" id="book">
+    <div class="wrap book__in">
+      <div class="reveal">
+        <h2 class="h2">Запишіться <em>онлайн</em></h2>
+        <p>Оберіть день і вільне віконце. Підтвердимо у Viber протягом 10 хвилин.</p>
+        <div class="contacts">
+          <p><b>Адреса</b>Львів, площа Ринок, 32</p>
+          <p><b>Телефон</b><a href="tel:+380671234567">+380 67 123 45 67</a></p>
+          <p><b>Години</b>Щодня 9:00–21:00</p>
+        </div>
+      </div>
+      <form class="book__form reveal" id="bookForm" novalidate>
+        <div class="dates" id="dates" role="radiogroup" aria-label="Дата"></div>
+        <div class="slots" id="slots" role="radiogroup" aria-label="Час"></div>
+        <input type="text" name="name" placeholder="Ваше імʼя" autocomplete="name" required>
+        <input type="tel" name="phone" placeholder="Телефон" autocomplete="tel" required>
+        <p class="book__pick" id="bookPick">Колір: Пудровий нюд · Мигдаль</p>
+        <button class="btn" type="submit">Підтвердити запис</button>
+        <p class="book__msg" id="bookMsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <a href="#top" class="logo">Pink <em>Pepper</em></a>
+    <nav><a href="#services">Послуги</a><a href="#works">Роботи</a><a href="#book">Запис</a><a href="#" aria-label="Instagram">Instagram</a></nav>
+    <span>© 2026 Pink Pepper · сайт-концепт для портфоліо</span>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lightbox__close" id="lbClose" aria-label="Закрити">×</button>
+  <img id="lbImg" src="" alt="">
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>

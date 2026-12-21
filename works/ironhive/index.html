@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IRONHIVE — фітнес-клуб</title>
+<meta name="claude:search" content="Адаптивний лендинг фітнес-клубу IRONHIVE. Відвідувач гортає героїчний екран з фото тренування, напрямки, розклад занять з вкладками по днях, калькулятор калорій та ІМТ, тренерів, абонементи з перемикачем місяць/рік і форму запису на пробне заняття. Темна графітова тема з червоно-помаранчевим акцентом, анімації появи та ховери. Шаблон сайту спортзалу.">
+<meta name="description" content="IRONHIVE — фітнес-клуб у Києві: силові, функціональні, бокс, групові заняття та персональні тренування.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<header class="header" id="header">
+  <div class="wrap header__in">
+    <a href="#top" class="logo" aria-label="IRONHIVE — на головну">
+      <svg viewBox="0 0 40 44" width="34" height="38" aria-hidden="true"><path d="M20 2 38 12v20L20 42 2 32V12z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 15v14M27 15v14M13 22h14" stroke="#ff4119" stroke-width="4" stroke-linecap="square"/></svg>
+      <span>IRON<b>HIVE</b></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Головне меню">
+      <a href="#programs">Напрямки</a>
+      <a href="#schedule">Розклад</a>
+      <a href="#calc">Калькулятор</a>
+      <a href="#coaches">Тренери</a>
+      <a href="#prices">Абонементи</a>
+      <a href="#contacts">Контакти</a>
+    </nav>
+    <a href="#trial" class="btn btn--sm header__cta">Пробне заняття</a>
+    <button class="burger" id="burger" aria-label="Відкрити меню" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="hero__bg" src="img/hero.jpg" alt="Атлет виконує станову тягу в темному залі">
+    <div class="wrap hero__in">
+      <p class="hero__tag reveal"><i></i> Відкрито 24/7 · Київ, Поділ</p>
+      <h1 class="hero__title reveal">Сильніший<br>ніж <span>учора</span></h1>
+      <p class="hero__text reveal">2 400 м² заліза, рингу та функціональної зони. Тренуйся вдень і вночі — ми не зачиняємось.</p>
+      <div class="hero__actions reveal">
+        <a href="#trial" class="btn">Перше заняття безкоштовно</a>
+        <a href="#prices" class="btn btn--ghost">Ціни</a>
+      </div>
+      <ul class="hero__stats reveal">
+        <li><b data-count="2400">0</b><span>м² простору</span></li>
+        <li><b data-count="32">0</b><span>тренери</span></li>
+        <li><b data-count="120">0</b><span>занять щотижня</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>Силові</span><span>Кросфіт</span><span>Бокс</span><span>Сайкл</span><span>Стретчинг</span><span>Функціонал</span><span>Сауна</span><span>Персональні</span>
+      <span>Силові</span><span>Кросфіт</span><span>Бокс</span><span>Сайкл</span><span>Стретчинг</span><span>Функціонал</span><span>Сауна</span><span>Персональні</span>
+    </div>
+  </div>
+
+  <section class="section" id="programs">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2 class="h2">Шість зон.<br>Одна мета.</h2>
+        <p>Кожна зона спроєктована під свій тип навантаження — від важкої атлетики до відновлення.</p>
+      </div>
+      <div class="programs">
+        <article class="prog reveal"><img src="img/power.jpg" alt="Штанга на помості" loading="lazy"><div class="prog__body"><span>01 зона</span><h3>Силовий зал</h3><p>Помости Eleiko, 4 силові рами, гантелі до 60 кг.</p></div></article>
+        <article class="prog reveal"><img src="img/func.jpg" alt="Тренування з канатами" loading="lazy"><div class="prog__body"><span>02 зона</span><h3>Функціонал</h3><p>Канати, санки, гирі, rig-конструкція на 12 станцій.</p></div></article>
+        <article class="prog reveal"><img src="img/grip.jpg" alt="Хват грифа крупним планом" loading="lazy"><div class="prog__body"><span>03 зона</span><h3>Бокс і ММА</h3><p>Ринг 6×6, 14 груш, татамі для боротьби.</p></div></article>
+        <article class="prog reveal"><img src="img/cardio.jpg" alt="Кардіозона з велотренажерами" loading="lazy"><div class="prog__body"><span>04 зона</span><h3>Кардіо</h3><p>40 тренажерів Technogym з панорамними вікнами.</p></div></article>
+        <article class="prog reveal"><img src="img/group.jpg" alt="Групове заняття на килимках" loading="lazy"><div class="prog__body"><span>05 зона</span><h3>Групові студії</h3><p>Пілатес, стретчинг, табата, сайкл — 3 зали.</p></div></article>
+        <article class="prog reveal"><img src="img/abs.jpg" alt="Дівчина качає прес біля вікна" loading="lazy"><div class="prog__body"><span>06 зона</span><h3>Відновлення</h3><p>Фінська сауна, хамам, масажні кабінети.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark" id="schedule">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2 class="h2">Розклад<br>групових</h2>
+        <div class="filters" id="levelFilter">
+          <button class="chip is-on" data-level="all">Усі рівні</button>
+          <button class="chip" data-level="Новачок">Новачок</button>
+          <button class="chip" data-level="Середній">Середній</button>
+          <button class="chip" data-level="Профі">Профі</button>
+        </div>
+      </div>
+      <div class="days reveal" id="days" role="tablist"></div>
+      <ul class="classes" id="classes" aria-live="polite"></ul>
+    </div>
+  </section>
+
+  <section class="section" id="calc">
+    <div class="wrap calc">
+      <div class="calc__intro reveal">
+        <h2 class="h2">Скільки тобі<br>треба калорій?</h2>
+        <p>Порахуй добову норму та індекс маси тіла за формулою Міффліна — Сан-Жеора. На першому занятті тренер складе план харчування під твою ціль.</p>
+        <img src="img/dumb.jpg" alt="Атлет бере гантелі з ряду" loading="lazy">
+      </div>
+      <form class="calc__form reveal" id="calcForm">
+        <div class="seg" role="radiogroup" aria-label="Стать">
+          <label><input type="radio" name="sex" value="m" checked><span>Чоловік</span></label>
+          <label><input type="radio" name="sex" value="f"><span>Жінка</span></label>
+        </div>
+        <div class="range"><label for="age">Вік <output id="ageOut">28</output> р.</label><input type="range" id="age" min="16" max="70" value="28"></div>
+        <div class="range"><label for="height">Зріст <output id="heightOut">178</output> см</label><input type="range" id="height" min="140" max="210" value="178"></div>
+        <div class="range"><label for="weight">Вага <output id="weightOut">80</output> кг</label><input type="range" id="weight" min="40" max="160" value="80"></div>
+        <label class="sel">Активність
+          <select id="activity">
+            <option value="1.2">Сидяча робота</option>
+            <option value="1.375">1–3 тренування на тиждень</option>
+            <option value="1.55" selected>3–5 тренувань на тиждень</option>
+            <option value="1.725">Щоденні тренування</option>
+          </select>
+        </label>
+        <div class="calc__res">
+          <div><span>Підтримка ваги</span><b id="kcal">2 700</b><small>ккал / день</small></div>
+          <div><span>Схуднення</span><b id="kcalCut">2 200</b><small>ккал / день</small></div>
+          <div><span>ІМТ</span><b id="bmi">25.2</b><small id="bmiTxt">норма</small></div>
+        </div>
+        <div class="gauge" aria-hidden="true"><i id="gaugeDot"></i></div>
+      </form>
+    </div>
+  </section>
+
+  <section class="section section--dark" id="coaches">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2 class="h2">Тренери, які<br>самі виступають</h2>
+        <p>Майстри спорту, чемпіони України з пауерліфтингу та кросфіту. Кожен проходить атестацію двічі на рік.</p>
+      </div>
+      <div class="coaches">
+        <article class="coach reveal"><div class="coach__img"><img src="img/coach1.jpg" alt="Тренер Артем з гантеллю" loading="lazy"></div><h3>Артем Коваль</h3><p>Силові · бодибілдинг</p><span>12 років досвіду</span></article>
+        <article class="coach reveal"><div class="coach__img"><img src="img/coach2.jpg" alt="Тренерка Дарина зі штангою на плечах" loading="lazy"></div><h3>Дарина Мельник</h3><p>Пауерліфтинг · кросфіт</p><span>КМС, 8 років</span></article>
+        <article class="coach reveal"><div class="coach__img"><img src="img/coach3.jpg" alt="Тренер Максим робить віджимання на гантелях" loading="lazy"></div><h3>Максим Лисенко</h3><p>Функціонал · TRX</p><span>9 років досвіду</span></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="prices">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2 class="h2">Абонементи</h2>
+        <div class="toggle" id="billing">
+          <button class="is-on" data-period="m">Щомісяця</button>
+          <button data-period="y">На рік <em>−20%</em></button>
+        </div>
+      </div>
+      <div class="plans">
+        <article class="plan reveal">
+          <h3>Day</h3><p class="plan__sub">Ранок і день, 7:00–17:00</p>
+          <div class="plan__price"><b data-m="890" data-y="710">890</b> ₴/міс</div>
+          <ul><li>Тренажерний і кардіо зал</li><li>Роздягальні та душ</li><li>Вступна консультація</li></ul>
+          <a href="#trial" class="btn btn--ghost-dark">Обрати</a>
+        </article>
+        <article class="plan plan--hot reveal">
+          <span class="plan__badge">Хіт</span>
+          <h3>Full 24/7</h3><p class="plan__sub">Цілодобово, усі зони</p>
+          <div class="plan__price"><b data-m="1490" data-y="1190">1 490</b> ₴/міс</div>
+          <ul><li>Усі зони без обмежень</li><li>Групові заняття</li><li>Сауна та хамам</li><li>2 гостьові візити на місяць</li></ul>
+          <a href="#trial" class="btn">Обрати</a>
+        </article>
+        <article class="plan reveal">
+          <h3>Personal</h3><p class="plan__sub">Full 24/7 + 8 персональних</p>
+          <div class="plan__price"><b data-m="5900" data-y="4720">5 900</b> ₴/міс</div>
+          <ul><li>Усе з тарифу Full</li><li>8 тренувань з тренером</li><li>План харчування</li><li>InBody-тест щомісяця</li></ul>
+          <a href="#trial" class="btn btn--ghost-dark">Обрати</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery" aria-label="Фото клубу">
+    <img src="img/hall.jpg" alt="Ряди гантелей у залі" loading="lazy">
+    <img src="img/floor.jpg" alt="Простора зала з тренажерами" loading="lazy">
+    <img src="img/cardio.jpg" alt="Кардіозона" loading="lazy">
+  </section>
+
+  <section class="section trial" id="trial">
+    <div class="wrap trial__in">
+      <div class="reveal">
+        <h2 class="h2">Перше тренування — <span>за наш рахунок</span></h2>
+        <p>Залиш номер, адміністратор передзвонить за 15 хвилин, підбере час і тренера.</p>
+      </div>
+      <form class="trial__form reveal" id="trialForm" novalidate>
+        <input type="text" name="name" placeholder="Ім'я" required autocomplete="name">
+        <input type="tel" name="phone" placeholder="+380 __ ___ __ __" required autocomplete="tel">
+        <select name="goal" aria-label="Ціль"><option>Схуднути</option><option>Набрати м'язи</option><option>Стати витривалішим</option><option>Просто почати</option></select>
+        <button class="btn" type="submit">Записатися</button>
+        <p class="trial__msg" id="trialMsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="contacts">
+  <div class="wrap footer__in">
+    <div>
+      <a href="#top" class="logo"><svg viewBox="0 0 40 44" width="30" height="34" aria-hidden="true"><path d="M20 2 38 12v20L20 42 2 32V12z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M13 15v14M27 15v14M13 22h14" stroke="#ff4119" stroke-width="4"/></svg><span>IRON<b>HIVE</b></span></a>
+      <p>Фітнес-клуб нового покоління. Тренуйся без компромісів.</p>
+    </div>
+    <div><h4>Адреса</h4><p>Київ, вул. Набережно-Хрещатицька, 15<br>м. Поштова площа</p></div>
+    <div><h4>Контакти</h4><p><a href="tel:+380441234567">+380 44 123 45 67</a><br>hello@ironhive.ua</p></div>
+    <div><h4>Години</h4><p>Цілодобово, без вихідних<br>Ресепшн 7:00–23:00</p></div>
+  </div>
+  <div class="wrap footer__bottom"><span>© 2026 IRONHIVE</span><span>Сайт-концепт для портфоліо</span></div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="Нагору">↑</button>
+<script src="js/script.js"></script>
+</body>
+</html>

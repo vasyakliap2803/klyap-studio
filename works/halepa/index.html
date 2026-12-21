@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ХАЛЕПА® — streetwear з Харкова</title>
+  <meta name="claude:search" content="ХАЛЕПА is a landing page for a Ukrainian streetwear brand and online clothing store with a drop countdown, a filterable and sortable catalog, quick view with sizes, a shop-the-look lookbook and a cart drawer with a free shipping bar. Visitors pick sizes, add tees, hoodies, jackets and caps to the cart and sign up for early drop access. Black and white brutalist layout with acid lime accents, chunky mono display type and real street fashion photos.">
+  <meta name="description" content="ХАЛЕПА® — український streetwear. Футболки, худі, денім і аксесуари. DROP 07 «Тиха тривога».">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="topbar"><div class="topbar__track"><span>Безкоштовна доставка від 2 000 ₴</span><span>DROP 07 «Тиха тривога» — скоро</span><span>Обмін 14 днів</span><span>Шиємо в Харкові</span><span>Безкоштовна доставка від 2 000 ₴</span><span>DROP 07 «Тиха тривога» — скоро</span><span>Обмін 14 днів</span><span>Шиємо в Харкові</span></div></div>
+
+<header class="header" data-header>
+  <div class="wrap header__in">
+    <button class="burger" data-burger aria-label="Меню" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Головне меню">
+      <a href="#shop">Каталог</a>
+      <a href="#look">Лукбук</a>
+      <a href="#drop">Drop 07</a>
+      <a href="#store">Шоурум</a>
+    </nav>
+    <a href="#top" class="logo" aria-label="ХАЛЕПА — на головну">ХАЛЕПА<sup>®</sup></a>
+    <div class="header__act">
+      <label class="search"><input type="search" placeholder="Пошук" aria-label="Пошук товарів" data-search><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></label>
+      <button class="cart-btn" data-cart-open aria-label="Кошик">Кошик <b data-count>0</b></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__img"><img src="img/hero.jpg" alt="Хлопець у вітрівці простягає руку до камери на тлі стіни з графіті" fetchpriority="high"></div>
+    <div class="wrap hero__in">
+      <p class="hero__tag">SS / 2027 · DROP 07</p>
+      <h1 class="hero__title"><span>Тиха</span><span>тривога</span></h1>
+      <div class="hero__row">
+        <p>Колекція про місто, яке не спить. Щільний хлопок 280 г/м², оверсайз-крій, вишивка замість принтів. Тираж — 300 одиниць на модель.</p>
+        <a href="#shop" class="btn btn--lime">Купити зараз</a>
+      </div>
+    </div>
+    <span class="hero__sticker" aria-hidden="true">made in<br>Kharkiv</span>
+  </section>
+
+  <div class="ticker" aria-hidden="true"><div class="ticker__track"><span>ХАЛЕПА</span><span>★</span><span>НЕ ХОДИ ЯК УСІ</span><span>★</span><span>ХАЛЕПА</span><span>★</span><span>НЕ ХОДИ ЯК УСІ</span><span>★</span><span>ХАЛЕПА</span><span>★</span><span>НЕ ХОДИ ЯК УСІ</span><span>★</span><span>ХАЛЕПА</span><span>★</span><span>НЕ ХОДИ ЯК УСІ</span><span>★</span></div></div>
+
+  <!-- SHOP -->
+  <section class="section" id="shop">
+    <div class="wrap">
+      <div class="shop__head">
+        <h2 class="title reveal">Каталог <small data-found>12</small></h2>
+        <div class="shop__ctrl reveal">
+          <div class="chips" data-cats>
+            <button class="is-active" data-cat="all">Усе</button>
+            <button data-cat="tee">Футболки</button>
+            <button data-cat="hood">Світшоти</button>
+            <button data-cat="outer">Верхній одяг</button>
+            <button data-cat="acc">Аксесуари</button>
+          </div>
+          <label class="sort"><span class="sr">Сортування</span>
+            <select data-sort>
+              <option value="pop">Популярні</option>
+              <option value="new">Новинки</option>
+              <option value="asc">Ціна: зростання</option>
+              <option value="desc">Ціна: спадання</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <div class="grid" data-grid></div>
+      <p class="empty" data-empty hidden>Нічого не знайшли. Спробуйте інший запит.</p>
+    </div>
+  </section>
+
+  <!-- LOOKBOOK -->
+  <section class="section look" id="look">
+    <div class="wrap">
+      <h2 class="title reveal">Лукбук <span class="lime">SS27</span></h2>
+      <div class="look__grid">
+        <figure class="look__main reveal">
+          <img src="img/l1.jpg" alt="Дівчина в червоній футболці з чорною курткою на плечі" loading="lazy">
+          <button class="spot" style="--x: 52%; --y: 68%" data-spot="tee-black" aria-label="Футболка в образі"><span>+</span></button>
+          <button class="spot" style="--x: 78%; --y: 45%" data-spot="leather" aria-label="Куртка в образі"><span>+</span></button>
+          <figcaption>Look 01 · натисніть «+», щоб купити образ</figcaption>
+        </figure>
+        <figure class="reveal"><img src="img/l3.jpg" alt="Дівчина в смугастих штанах на бірюзовому тлі" loading="lazy"><figcaption>Look 02</figcaption></figure>
+        <figure class="reveal"><img src="img/l2.jpg" alt="Жовтий спортивний костюм на баскетбольному майданчику" loading="lazy"><figcaption>Look 03</figcaption></figure>
+        <figure class="reveal"><img src="img/l4.jpg" alt="Дівчина в чорній футболці біля рожевої стіни" loading="lazy"><figcaption>Look 04</figcaption></figure>
+        <figure class="reveal"><img src="img/l6.jpg" alt="Сірий худі зі спини" loading="lazy"><figcaption>Look 05</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- DROP -->
+  <section class="drop" id="drop">
+    <div class="wrap drop__grid">
+      <div>
+        <p class="drop__tag reveal">Наступний дроп</p>
+        <h2 class="drop__title reveal">DROP 08 «Сирена»</h2>
+        <div class="timer reveal" data-timer>
+          <div><b data-t="d">00</b><span>днів</span></div>
+          <div><b data-t="h">00</b><span>годин</span></div>
+          <div><b data-t="m">00</b><span>хвилин</span></div>
+          <div><b data-t="s">00</b><span>секунд</span></div>
+        </div>
+        <form class="early reveal" data-early>
+          <input type="email" required placeholder="e-mail для раннього доступу" aria-label="E-mail">
+          <button class="btn btn--black">Хочу першим</button>
+        </form>
+        <p class="early__msg" data-early-msg aria-live="polite"></p>
+      </div>
+      <div class="drop__img reveal"><img src="img/l5.jpg" alt="Дівчина в червоній сукні-світшоті біля білої стіни" loading="lazy"></div>
+    </div>
+  </section>
+
+  <!-- STORE -->
+  <section class="section store" id="store">
+    <div class="wrap store__grid">
+      <div class="store__img reveal"><img src="img/store.jpg" alt="Інтер'єр шоуруму з одягом на полицях" loading="lazy"></div>
+      <div class="store__body">
+        <h2 class="title reveal">Шоурум</h2>
+        <p class="reveal">Приходьте приміряти. Кава безкоштовно, музика гучно, консультанти — без нав'язливості.</p>
+        <dl class="reveal">
+          <div><dt>Адреса</dt><dd>Харків, вул. Сумська, 44, двір</dd></div>
+          <div><dt>Години</dt><dd>Щодня 11:00–21:00</dd></div>
+          <div><dt>Телефон</dt><dd><a href="tel:+380577770707">+380 57 777 07 07</a></dd></div>
+        </dl>
+        <ul class="perks reveal">
+          <li><b>14</b><span>днів на обмін</span></li>
+          <li><b>2–3</b><span>дні доставка по Україні</span></li>
+          <li><b>300</b><span>одиниць на модель</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer__big">ХАЛЕПА<sup>®</sup></p>
+    <div class="footer__grid">
+      <div><h4>Магазин</h4><a href="#shop">Каталог</a><a href="#look">Лукбук</a><a href="#drop">Дропи</a></div>
+      <div><h4>Допомога</h4><a href="#store">Доставка й оплата</a><a href="#store">Обмін і повернення</a><a href="#size" data-size-open>Таблиця розмірів</a></div>
+      <div><h4>Соцмережі</h4><a href="#top">Instagram</a><a href="#top">TikTok</a><a href="#top">Telegram</a></div>
+    </div>
+    <div class="footer__bot"><span>© 2026 ХАЛЕПА®</span><span>Сайт-концепт для портфоліо. Фото: Unsplash</span></div>
+  </div>
+</footer>
+
+<!-- QUICK VIEW -->
+<div class="modal" data-modal aria-hidden="true" role="dialog" aria-label="Швидкий перегляд">
+  <div class="modal__box">
+    <button class="modal__close" data-modal-close aria-label="Закрити">✕</button>
+    <div class="modal__img"><img data-m-img alt=""></div>
+    <div class="modal__body">
+      <small data-m-cat></small>
+      <h3 data-m-name></h3>
+      <b class="modal__price" data-m-price></b>
+      <p data-m-desc></p>
+      <div class="sizes" data-m-sizes></div>
+      <button class="link" data-size-open>Таблиця розмірів</button>
+      <button class="btn btn--lime btn--full" data-m-add>Додати в кошик</button>
+      <p class="modal__err" data-m-err aria-live="polite"></p>
+    </div>
+  </div>
+</div>
+
+<!-- SIZE GUIDE -->
+<div class="modal" data-size-modal aria-hidden="true" role="dialog" aria-label="Таблиця розмірів">
+  <div class="modal__box modal__box--sm">
+    <button class="modal__close" data-size-close aria-label="Закрити">✕</button>
+    <h3>Таблиця розмірів</h3>
+    <p>Крій оверсайз — якщо любите ближче до тіла, беріть на розмір менше.</p>
+    <table>
+      <thead><tr><th>Розмір</th><th>Груди, см</th><th>Довжина, см</th></tr></thead>
+      <tbody><tr><td>XS</td><td>112</td><td>68</td></tr><tr><td>S</td><td>116</td><td>70</td></tr><tr><td>M</td><td>120</td><td>72</td></tr><tr><td>L</td><td>124</td><td>74</td></tr><tr><td>XL</td><td>128</td><td>76</td></tr></tbody>
+    </table>
+  </div>
+</div>
+
+<!-- CART -->
+<div class="overlay" data-overlay></div>
+<aside class="cart" data-cart aria-hidden="true" aria-label="Кошик">
+  <div class="cart__head"><h3>Кошик</h3><button data-cart-close aria-label="Закрити">✕</button></div>
+  <div class="ship"><p data-ship-text></p><div class="ship__bar"><i data-ship-bar></i></div></div>
+  <ul class="cart__list" data-cart-list></ul>
+  <div class="cart__foot">
+    <div class="cart__sum"><span>Разом</span><b data-total>0 ₴</b></div>
+    <button class="btn btn--lime btn--full" data-checkout>Оформити</button>
+  </div>
+</aside>
+
+<div class="toast" data-toast role="status"></div>
+<script src="js/script.js"></script>
+</body>
+</html>

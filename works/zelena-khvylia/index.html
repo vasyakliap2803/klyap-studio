@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Зелена хвиля — автошкола</title>
+<meta name="claude:search" content="Лендинг автошколи Зелена хвиля: анімований світлофор, категорії навчання у вкладках, ціни з перемикачем механіка/автомат, міні-тест з ПДР з підрахунком балів, шлях до посвідчення з авто, що їде дорогою під час скролу, інструктори, набір груп і форма запису. Яскравий дружній дизайн: білий, темно-синій і зелений світлофорний акцент, справжні фото. Шаблон сайту автошколи, курсів водіння.">
+<meta name="description" content="Автошкола «Зелена хвиля» — навчання водінню категорій A, B, C у Києві. Теорія онлайн, практика на сучасних авто, 92% складають з першого разу.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header" id="header">
+  <div class="wrap header__in">
+    <a href="#top" class="logo" aria-label="Зелена хвиля">
+      <span class="logo__tl" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>Зелена <b>хвиля</b></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#cats">Категорії</a>
+      <a href="#prices">Ціни</a>
+      <a href="#quiz">Тест ПДР</a>
+      <a href="#team">Інструктори</a>
+      <a href="#groups">Групи</a>
+    </nav>
+    <a href="#signup" class="btn btn--green header__btn">Записатися</a>
+    <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero__in">
+      <div class="hero__text">
+        <p class="pill">Набір відкрито · нові групи щотижня</p>
+        <h1 class="hero__title">Права з&nbsp;першого разу. <span>Без стресу.</span></h1>
+        <p class="hero__lead">Терплячі інструктори, теорія онлайн у зручному темпі та практика на сучасних авто з автоматом або механікою. 92% наших учнів складають іспит у ТСЦ з першої спроби.</p>
+        <div class="hero__btns">
+          <a href="#signup" class="btn btn--green">Почати навчання</a>
+          <a href="#quiz" class="btn btn--ghost">Пройти тест ПДР</a>
+        </div>
+        <div class="hero__trust">
+          <div class="avatars"><img src="img/s1.jpg" alt=""><img src="img/s2.jpg" alt=""><img src="img/s3.jpg" alt=""></div>
+          <p><b>4 870 випускників</b><br>рейтинг 4,9 з 5</p>
+        </div>
+      </div>
+      <div class="hero__pic">
+        <div class="hero__img"><img src="img/hero.jpg" alt="Руки водія на кермі під час руху"></div>
+        <div class="tl" id="tl" aria-hidden="true"><i class="r"></i><i class="y"></i><i class="g"></i></div>
+        <div class="hero__chip hero__chip--a"><b>92%</b>складають з 1-го разу</div>
+        <div class="hero__chip hero__chip--b"><b>від 2,5 міс</b>до посвідчення</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cats">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2 class="title">Оберіть категорію</h2>
+        <p class="muted">Навчання відповідає державній програмі. Після курсу ви отримуєте свідоцтво про закінчення автошколи.</p>
+      </div>
+      <div class="cats reveal">
+        <div class="cats__tabs" role="tablist" id="catTabs">
+          <button class="is-on" role="tab" aria-selected="true" data-i="0"><b>B</b>Легкові</button>
+          <button role="tab" aria-selected="false" data-i="1"><b>A</b>Мотоцикли</button>
+          <button role="tab" aria-selected="false" data-i="2"><b>C</b>Вантажні</button>
+          <button role="tab" aria-selected="false" data-i="3"><b>+</b>Досвідченим</button>
+        </div>
+        <div class="cats__panel" id="catPanel" role="tabpanel" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section road-sec" id="road">
+    <div class="wrap">
+      <h2 class="title reveal">Шлях до посвідчення</h2>
+      <div class="road" id="road-track">
+        <div class="road__line"><span class="road__fill" id="roadFill"></span></div>
+        <div class="road__car" id="roadCar" aria-hidden="true">
+          <svg viewBox="0 0 64 32" width="64" height="32"><rect x="4" y="12" width="56" height="12" rx="5" fill="#19c37d"/><path d="M14 12l6-8h20l8 8z" fill="#19c37d"/><path d="M21 11l4-5h7v5zM35 11V6h5l5 5z" fill="#cff5e4"/><circle cx="17" cy="25" r="5" fill="#13235b"/><circle cx="47" cy="25" r="5" fill="#13235b"/><circle cx="17" cy="25" r="2" fill="#fff"/><circle cx="47" cy="25" r="2" fill="#fff"/><rect x="56" y="15" width="4" height="3" rx="1" fill="#ffd84d"/></svg>
+        </div>
+        <ol class="road__steps">
+          <li><b>Запис і медогляд</b><span>1 день</span></li>
+          <li><b>Теорія онлайн</b><span>6–8 тижнів</span></li>
+          <li><b>Автодром</b><span>8 занять</span></li>
+          <li><b>Місто</b><span>від 12 занять</span></li>
+          <li><b>Іспит у ТСЦ</b><span>теорія + практика</span></li>
+          <li><b>Посвідчення!</b><span>в той же день</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="prices">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2 class="title">Ціни на категорію B</h2>
+        <div class="gear" role="group" aria-label="Коробка передач">
+          <button class="is-on" data-g="mt">Механіка</button>
+          <button data-g="at">Автомат</button>
+          <span class="gear__pill" aria-hidden="true"></span>
+        </div>
+      </div>
+      <div class="plans">
+        <article class="plan reveal" data-mt="14900" data-at="16400"><h3>Базовий</h3><p class="plan__price"><b>14 900</b> ₴</p><ul><li>Теорія онлайн з куратором</li><li>20 практичних занять</li><li>Навчальне авто для іспиту</li><li>Розстрочка 0% на 3 міс.</li></ul><a href="#signup" class="btn btn--line btn--full" data-plan="Базовий">Обрати</a></article>
+        <article class="plan plan--best reveal" data-mt="19900" data-at="21900"><span class="plan__tag">Хіт</span><h3>Впевнений</h3><p class="plan__price"><b>19 900</b> ₴</p><ul><li>Усе з «Базового»</li><li>30 практичних занять</li><li>Нічна їзда і траса</li><li>Пробний іспит з маршрутом ТСЦ</li></ul><a href="#signup" class="btn btn--green btn--full" data-plan="Впевнений">Обрати</a></article>
+        <article class="plan reveal" data-mt="27500" data-at="29900"><h3>VIP</h3><p class="plan__price"><b>27 500</b> ₴</p><ul><li>Індивідуальна теорія</li><li>40 занять, вибір інструктора</li><li>Подача авто з дому</li><li>Безкоштовна перездача</li></ul><a href="#signup" class="btn btn--line btn--full" data-plan="VIP">Обрати</a></article>
+      </div>
+      <p class="note reveal">Додаткове заняття: <b id="extraLesson">550 ₴</b> · Пальне входить у вартість · Ціни для групи вихідного дня такі ж</p>
+    </div>
+  </section>
+
+  <section class="section quiz-sec" id="quiz">
+    <div class="wrap quiz-in">
+      <div class="reveal">
+        <h2 class="title title--w">Перевірте себе: 5 питань з ПДР</h2>
+        <p class="quiz__p">Справжні питання з білетів ТСЦ. Наберете 5 з 5? Отримаєте знижку 10% на навчання.</p>
+        <img src="img/parking.jpg" alt="Автомобілі на парковці, вигляд згори" class="quiz__img">
+      </div>
+      <div class="quiz reveal" id="quizBox">
+        <div class="quiz__top"><span id="qNum">Питання 1 з 5</span><div class="quiz__dots" id="qDots"></div></div>
+        <h3 class="quiz__q" id="qText"></h3>
+        <div class="quiz__a" id="qAns"></div>
+        <p class="quiz__ex" id="qEx" aria-live="polite"></p>
+        <button class="btn btn--green" id="qNext" hidden>Далі</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="team">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2 class="title">Інструктори</h2>
+        <p class="muted">Кожен пройшов наш курс «педагогіка за кермом». Кричати на учнів у нас заборонено.</p>
+      </div>
+      <div class="team">
+        <article class="ins reveal"><div class="ins__img"><img src="img/i1.jpg" alt="Інструктор Андрій"></div><h3>Андрій Коваль</h3><p class="ins__car">Skoda Fabia · механіка</p><p class="ins__meta"><span>★ 4,9</span><span>11 років</span><span>Оболонь</span></p><button class="btn btn--line btn--sm" data-ins="Андрій Коваль">Хочу до Андрія</button></article>
+        <article class="ins reveal"><div class="ins__img"><img src="img/i2.jpg" alt="Інструкторка Олена"></div><h3>Олена Руденко</h3><p class="ins__car">Toyota Corolla · автомат</p><p class="ins__meta"><span>★ 5,0</span><span>7 років</span><span>Позняки</span></p><button class="btn btn--line btn--sm" data-ins="Олена Руденко">Хочу до Олени</button></article>
+        <article class="ins reveal"><div class="ins__img"><img src="img/i3.jpg" alt="Інструктор Михайло"></div><h3>Михайло Гнатюк</h3><p class="ins__car">Yamaha MT-07 · категорія A</p><p class="ins__meta"><span>★ 4,9</span><span>15 років</span><span>Автодром</span></p><button class="btn btn--line btn--sm" data-ins="Михайло Гнатюк">Хочу до Михайла</button></article>
+        <article class="ins reveal"><div class="ins__img"><img src="img/i4.jpg" alt="Інструкторка Дарина"></div><h3>Дарина Лисенко</h3><p class="ins__car">VW Polo · механіка</p><p class="ins__meta"><span>★ 4,8</span><span>5 років</span><span>Святошин</span></p><button class="btn btn--line btn--sm" data-ins="Дарина Лисенко">Хочу до Дарини</button></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section fleet">
+    <div class="wrap fleet-in">
+      <div class="fleet__pics reveal">
+        <img src="img/polo.jpg" alt="Навчальний хетчбек" class="f1">
+        <img src="img/rav.jpg" alt="Навчальний кросовер" class="f2">
+        <img src="img/moto.jpg" alt="Навчальний мотоцикл" class="f3">
+      </div>
+      <div class="reveal">
+        <h2 class="title">Автопарк 2022–2025 років</h2>
+        <p class="muted">24 авто з подвійними педалями, камерами і кондиціонером. Мотоцикли для категорії A та власний закритий автодром 1,2 га на Троєщині.</p>
+        <ul class="ticks"><li>Кожне авто проходить ТО щомісяця</li><li>Такі ж моделі, як на іспиті в ТСЦ</li><li>Автодром з усіма вправами: естакада, паралельна парковка, розворот</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section groups-sec" id="groups">
+    <div class="wrap">
+      <h2 class="title reveal">Найближчі групи</h2>
+      <div class="groups" id="groupList"></div>
+    </div>
+  </section>
+
+  <section class="section reviews">
+    <div class="wrap">
+      <h2 class="title reveal">Що кажуть випускники</h2>
+      <div class="revs">
+        <figure class="rev reveal"><blockquote>«Я боялася навіть сідати за кермо. Олена жодного разу не підвищила голос, а на 15-му занятті я сама їхала по Подолу в годину пік. Склала з першого разу!»</blockquote><figcaption><img src="img/s1.jpg" alt=""><span><b>Вікторія, 24</b>категорія B, автомат</span></figcaption></figure>
+        <figure class="rev reveal"><blockquote>«Пробний іспит по маршруту ТСЦ вирішує все. На справжньому іспиті вже знав кожен поворот і кожен знак.»</blockquote><figcaption><img src="img/s3.jpg" alt=""><span><b>Тарас, 31</b>категорія B, механіка</span></figcaption></figure>
+        <figure class="rev reveal"><blockquote>«Теорію проходила вечорами з телефону, тести дуже схожі на справжні. Набрала 20 з 20.»</blockquote><figcaption><img src="img/s2.jpg" alt=""><span><b>Ліза, 19</b>категорія B</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section signup-sec" id="signup">
+    <div class="wrap signup">
+      <div class="signup__l reveal">
+        <h2 class="title">Записатися на навчання</h2>
+        <p class="muted">Залиште заявку, і менеджер підбере групу, філію та інструктора. Перше заняття з теорії безкоштовне.</p>
+        <img src="img/sea.jpg" alt="Авто на дорозі вздовж моря" class="signup__img">
+      </div>
+      <form class="form reveal" id="form" novalidate>
+        <div class="row2">
+          <label>Ім'я<input name="name" required placeholder="Ваше ім'я"></label>
+          <label>Телефон<input name="phone" type="tel" required placeholder="+38 (0__) ___-__-__"></label>
+        </div>
+        <div class="row2">
+          <label>Категорія<select name="cat"><option>B · механіка</option><option>B · автомат</option><option>A · мотоцикл</option><option>C · вантажні</option><option>Додаткові заняття</option></select></label>
+          <label>Пакет<select name="plan" id="fPlan"><option>Базовий</option><option selected>Впевнений</option><option>VIP</option></select></label>
+        </div>
+        <label>Інструктор<select name="ins" id="fIns"><option>Підберіть мені</option><option>Андрій Коваль</option><option>Олена Руденко</option><option>Михайло Гнатюк</option><option>Дарина Лисенко</option></select></label>
+        <fieldset class="times"><legend>Зручний час</legend>
+          <label><input type="checkbox" name="t" value="ранок" checked><span>Ранок</span></label>
+          <label><input type="checkbox" name="t" value="день"><span>День</span></label>
+          <label><input type="checkbox" name="t" value="вечір"><span>Вечір</span></label>
+          <label><input type="checkbox" name="t" value="вихідні"><span>Вихідні</span></label>
+        </fieldset>
+        <p class="promo" id="promoNote" hidden>Знижку 10% за тест ПДР застосовано ✓</p>
+        <button class="btn btn--green btn--full">Надіслати заявку</button>
+        <p class="form__msg" id="formMsg" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <div><span class="logo logo--w"><span class="logo__tl" aria-hidden="true"><i></i><i></i><i></i></span><span>Зелена <b>хвиля</b></span></span><p>Автошкола в Києві. Філії: Оболонь, Позняки, Святошин.</p></div>
+    <p><a href="tel:+380931112233">+38 (093) 111-22-33</a><br>Пн–Сб 9:00–20:00</p>
+    <p>© 2026 «Зелена хвиля». Демо-сайт для портфоліо: імена, ціни та контакти вигадані.</p>
+  </div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

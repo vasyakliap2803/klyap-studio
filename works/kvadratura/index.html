@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Квадратура — агентство нерухомості</title>
+<meta name="claude:search" content="Лендинг агентства нерухомості Квадратура: пошук об'єктів з фільтрами за типом, кімнатами і ціною, вибране, картка об'єкта у вікні, іпотечний калькулятор зі слайдерами, райони, агенти та форма оцінки квартири. Світлий сучасний дизайн з кобальтовим акцентом і справжніми фото будинків та інтер'єрів. Шаблон сайту ріелтора, каталогу квартир, real estate.">
+<meta name="description" content="Квадратура — купівля, продаж та оренда квартир і будинків у Києві та передмісті. Перевірені об'єкти, юридичний супровід.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header" id="header">
+  <div class="wrap header__in">
+    <a href="#top" class="logo" aria-label="Квадратура">
+      <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="7" fill="#2747ff"/><path d="M9 23V12l7-4 7 4v11h-5v-6h-4v6z" fill="#fff"/></svg>
+      <span>квадратура</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#catalog">Каталог</a>
+      <a href="#mortgage">Іпотека</a>
+      <a href="#districts">Райони</a>
+      <a href="#sell">Продати</a>
+      <a href="#agents">Агенти</a>
+    </nav>
+    <div class="header__right">
+      <a href="#catalog" class="fav-link" id="favLink" aria-label="Вибране"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 21s-7.5-4.6-9.5-9.2C1 8.3 3.2 4.5 7 4.5c2.1 0 3.6 1.1 5 2.9 1.4-1.8 2.9-2.9 5-2.9 3.8 0 6 3.8 4.5 7.3C19.5 16.4 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><b id="favCount">0</b></a>
+      <a href="tel:+380445550055" class="header__tel">+38 044 555 00 55</a>
+      <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero__top">
+        <h1 class="hero__title">Знайдемо дім,<br>у який хочеться <span class="hl">повертатися</span></h1>
+        <p class="hero__lead">1 400+ перевірених квартир і будинків у Києві та передмісті. Юрист перевіряє кожен об'єкт до того, як ви поїдете на перегляд.</p>
+      </div>
+      <div class="hero__pic">
+        <img src="img/hero.jpg" alt="Сучасний будинок з басейном">
+        <form class="search" id="search">
+          <div class="search__tabs" role="tablist">
+            <button type="button" class="stab is-on" data-deal="buy">Купити</button>
+            <button type="button" class="stab" data-deal="rent">Орендувати</button>
+          </div>
+          <div class="search__row">
+            <label>Тип<select name="type"><option value="all">Усі типи</option><option value="flat">Квартира</option><option value="house">Будинок</option></select></label>
+            <label>Кімнат<select name="rooms"><option value="0">Будь-яка</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4+</option></select></label>
+            <label>Район<select name="district"><option value="all">Усі райони</option><option>Печерськ</option><option>Поділ</option><option>Оболонь</option><option>Конча-Заспа</option><option>Ірпінь</option><option>Буча</option></select></label>
+            <button class="btn btn--blue">Знайти</button>
+          </div>
+        </form>
+      </div>
+      <div class="stats">
+        <div><b data-count="1420">0</b><span>об'єктів у базі</span></div>
+        <div><b data-count="3800">0</b><span>угод з 2015 року</span></div>
+        <div><b><span data-count="21">0</span> день</b><span>середній термін продажу</span></div>
+        <div><b>0 ₴</b><span>комісія для покупця новобудов</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="catalog">
+    <div class="wrap">
+      <div class="cat-head reveal">
+        <h2 class="title">Каталог об'єктів</h2>
+        <p class="found" id="found" aria-live="polite"></p>
+      </div>
+      <div class="filters reveal" id="filters">
+        <div class="seg" id="fDeal"><button class="is-on" data-v="buy">Купівля</button><button data-v="rent">Оренда</button></div>
+        <div class="seg" id="fType"><button class="is-on" data-v="all">Усі</button><button data-v="flat">Квартири</button><button data-v="house">Будинки</button></div>
+        <div class="seg" id="fRooms"><button class="is-on" data-v="0">Кімн.</button><button data-v="1">1</button><button data-v="2">2</button><button data-v="3">3</button><button data-v="4">4+</button></div>
+        <label class="range">До <b id="priceOut"></b><input type="range" id="fPrice" min="0" max="100" value="100"></label>
+        <label class="sort">Сортування<select id="fSort"><option value="new">Спочатку нові</option><option value="asc">Дешевші</option><option value="desc">Дорожчі</option><option value="area">Більша площа</option></select></label>
+        <button class="chip-fav" id="fFav" aria-pressed="false">♥ Вибране</button>
+      </div>
+      <div class="grid" id="grid"></div>
+      <p class="empty" id="empty" hidden>Нічого не знайшли. Спробуйте змінити фільтри або <a href="#sell">залиште запит</a>, і ми підберемо варіанти.</p>
+    </div>
+  </section>
+
+  <section class="section mort" id="mortgage">
+    <div class="wrap mort__in">
+      <div class="mort__form reveal">
+        <h2 class="title">Іпотечний калькулятор</h2>
+        <p class="muted">Розрахунок за програмою «єОселя» та комерційними програмами банків-партнерів.</p>
+        <label class="sl"><span>Вартість житла <b id="oPrice"></b></span><input type="range" id="mPrice" min="800000" max="15000000" step="100000" value="3200000"></label>
+        <label class="sl"><span>Перший внесок <b id="oDown"></b></span><input type="range" id="mDown" min="10" max="70" step="5" value="20"></label>
+        <label class="sl"><span>Термін <b id="oTerm"></b></span><input type="range" id="mTerm" min="3" max="20" step="1" value="15"></label>
+        <div class="seg seg--rate" id="mRate"><button class="is-on" data-v="7">єОселя 7%</button><button data-v="3">ЗСУ/медики 3%</button><button data-v="15.5">Комерційна 15,5%</button></div>
+      </div>
+      <div class="mort__res reveal">
+        <p class="muted">Щомісячний платіж</p>
+        <p class="mort__pay"><span id="mPay">0</span> ₴</p>
+        <div class="mort__bar"><span id="barBody"></span><span id="barInt"></span></div>
+        <ul class="mort__legend">
+          <li><i class="b1"></i>Тіло кредиту<b id="lBody"></b></li>
+          <li><i class="b2"></i>Відсотки<b id="lInt"></b></li>
+          <li><i class="b3"></i>Перший внесок<b id="lDown"></b></li>
+        </ul>
+        <a href="#sell" class="btn btn--white">Отримати схвалення банку</a>
+        <p class="small">Розрахунок орієнтовний, ануїтетна схема.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="districts">
+    <div class="wrap">
+      <div class="cat-head reveal">
+        <h2 class="title">Райони, які ми знаємо найкраще</h2>
+        <div class="arrows"><button class="arr" id="dPrev" aria-label="Назад">←</button><button class="arr" id="dNext" aria-label="Далі">→</button></div>
+      </div>
+      <div class="districts" id="dTrack">
+        <a class="dist" href="#catalog" data-d="Печерськ"><img src="img/sky.jpg" alt=""><span><b>Печерськ</b>від 72 000 $ · 186 об'єктів</span></a>
+        <a class="dist" href="#catalog" data-d="Поділ"><img src="img/b2.jpg" alt=""><span><b>Поділ</b>від 64 000 $ · 142 об'єкти</span></a>
+        <a class="dist" href="#catalog" data-d="Оболонь"><img src="img/b1.jpg" alt=""><span><b>Оболонь</b>від 51 000 $ · 230 об'єктів</span></a>
+        <a class="dist" href="#catalog" data-d="Конча-Заспа"><img src="img/h7.jpg" alt=""><span><b>Конча-Заспа</b>від 240 000 $ · 58 будинків</span></a>
+        <a class="dist" href="#catalog" data-d="Ірпінь"><img src="img/h8.jpg" alt=""><span><b>Ірпінь</b>від 38 000 $ · 310 об'єктів</span></a>
+        <a class="dist" href="#catalog" data-d="Буча"><img src="img/h9.jpg" alt=""><span><b>Буча</b>від 42 000 $ · 175 об'єктів</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section why">
+    <div class="wrap why__in">
+      <h2 class="title reveal">Чому з нами спокійно</h2>
+      <div class="why__grid">
+        <div class="wcard reveal"><b>Юрист на кожну угоду</b><p>Перевіряємо історію власності, обтяження, арешти та дозвільні документи забудовника.</p></div>
+        <div class="wcard reveal"><b>Чесні фото</b><p>Знімаємо самі, без «ширококутної магії». Розмір кімнати на фото такий, як у житті.</p></div>
+        <div class="wcard reveal"><b>Онлайн-перегляд</b><p>Відеотур з агентом у реальному часі, якщо ви в іншому місті чи країні.</p></div>
+        <div class="wcard reveal"><b>Фіксована комісія</b><p>Від 2%, прописана в договорі. Жодних «доплат за терміновість».</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section sell" id="sell">
+    <div class="wrap sell__in">
+      <div class="sell__pic reveal"><img src="img/a5.jpg" alt="Світла вітальня"><div class="sell__badge"><b>21 день</b>середній термін продажу</div></div>
+      <form class="sell__form reveal" id="sellForm" novalidate>
+        <h2 class="title">Продаєте квартиру?</h2>
+        <p class="muted">Безкоштовно оцінимо ринкову вартість за даними реальних угод у вашому будинку.</p>
+        <div class="row2">
+          <label>Адреса або ЖК<input name="addr" required placeholder="вул. Набережна, 4"></label>
+          <label>Площа, м²<input name="area" type="number" min="10" max="1000" required placeholder="64"></label>
+        </div>
+        <div class="seg" id="sRooms"><button type="button" class="is-on">1</button><button type="button">2</button><button type="button">3</button><button type="button">4+</button></div>
+        <div class="row2">
+          <label>Ім'я<input name="name" required placeholder="Ваше ім'я"></label>
+          <label>Телефон<input name="phone" type="tel" required placeholder="+38 0__ ___ __ __"></label>
+        </div>
+        <button class="btn btn--blue btn--full">Оцінити безкоштовно</button>
+        <p class="msg" id="sellMsg" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="section" id="agents">
+    <div class="wrap">
+      <h2 class="title reveal">Агенти, які відповідають на дзвінки</h2>
+      <div class="agents">
+        <article class="agent reveal"><img src="img/ag1.jpg" alt="Катерина Мельник"><div><b>Катерина Мельник</b><span>Новобудови, Печерськ</span><p>9 років у нерухомості · 340 угод</p><a href="tel:+380445550056" class="link">Зателефонувати</a></div></article>
+        <article class="agent reveal"><img src="img/ag2.jpg" alt="Роман Іваненко"><div><b>Роман Іваненко</b><span>Заміські будинки</span><p>7 років у нерухомості · 210 угод</p><a href="tel:+380445550057" class="link">Зателефонувати</a></div></article>
+        <article class="agent reveal"><img src="img/ag3.jpg" alt="Софія Бондар"><div><b>Софія Бондар</b><span>Оренда, релокація</span><p>5 років у нерухомості · 560 угод</p><a href="tel:+380445550058" class="link">Зателефонувати</a></div></article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <div><a href="#top" class="logo logo--w"><span>квадратура</span></a><p>Агентство нерухомості. Київ, вул. Хрещатик, 15, офіс 40.</p></div>
+    <nav><a href="#catalog">Каталог</a><a href="#mortgage">Іпотека</a><a href="#sell">Продати</a><a href="#agents">Агенти</a></nav>
+    <p>© 2026 Квадратура. Демо-сайт для портфоліо: об'єкти, ціни та контакти вигадані.</p>
+  </div>
+</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="modal__x" id="mClose" aria-label="Закрити">×</button>
+    <div id="mBody"></div>
+  </div>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>

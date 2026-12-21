@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Бутон Бюро — квіткова майстерня</title>
+  <meta name="claude:search" content="Бутон Бюро is a landing page for a Kyiv flower shop and florist studio with a bouquet catalog, a bouquet builder, a flower subscription and delivery booking. Visitors filter bouquets by occasion, add them to a cart drawer, assemble their own bouquet with live price and pick a delivery slot. Light editorial look with deep plum bands, coral accents, an elegant serif and real flower photos.">
+  <meta name="description" content="Бутон Бюро — авторські букети, квіткова підписка та доставка по Києву за 90 хвилин.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header" data-header>
+  <div class="container header__in">
+    <a href="#top" class="logo" aria-label="Бутон Бюро — на головну">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 6c5 4 7 9 5 15-2 4-8 4-10 0-2-6 0-11 5-15z"/><path d="M20 21v14M20 28c-4-1-7-3-8-7 4 0 7 2 8 7zM20 30c3-1 6-3 7-6-3 0-6 2-7 6z"/></svg>
+      <span>Бутон <i>Бюро</i></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Головне меню">
+      <a href="#catalog">Каталог</a>
+      <a href="#builder">Зібрати букет</a>
+      <a href="#subscription">Підписка</a>
+      <a href="#delivery">Доставка</a>
+      <a href="#about">Про нас</a>
+    </nav>
+    <div class="header__act">
+      <a class="header__tel" href="tel:+380441234567">+380 44 123 45 67</a>
+      <button class="cart-btn" data-cart-open aria-label="Відкрити кошик">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <b data-cart-count>0</b>
+      </button>
+      <button class="burger" data-burger aria-label="Меню" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <p class="hero__kicker reveal">Квіткова майстерня на Подолі · з 2016 року</p>
+        <h1 class="hero__title reveal">Квіти, що кажуть <em>більше</em> за слова</h1>
+        <p class="hero__lead reveal">Збираємо сезонні букети вручну щоранку з квітів від українських фермерів і привозимо по Києву за 90 хвилин. Без пластику, з листівкою, написаною від руки.</p>
+        <div class="hero__cta reveal">
+          <a href="#catalog" class="btn btn--dark">Обрати букет</a>
+          <a href="#builder" class="btn btn--line">Зібрати свій</a>
+        </div>
+        <ul class="hero__facts reveal">
+          <li><b data-count="12400">0</b><span>букетів за рік</span></li>
+          <li><b>90 хв</b><span>доставка по місту</span></li>
+          <li><b>4.9</b><span>рейтинг у Google</span></li>
+        </ul>
+      </div>
+      <div class="hero__media">
+        <div class="hero__img reveal reveal--img"><img src="img/hero.jpg" alt="Ніжний букет з півоній та троянд у крафтовій обгортці" fetchpriority="high"></div>
+        <div class="hero__badge">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><defs><path id="circ" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><text><textPath href="#circ">свіжі квіти щоранку · свіжі квіти щоранку · </textPath></text></svg>
+          <span>✿</span>
+        </div>
+        <div class="hero__card">
+          <img src="img/b-peony.jpg" alt="">
+          <div><small>Хіт тижня</small><b>Півонієвий ранок</b><span>2 450 ₴</span></div>
+          <button class="hero__add" data-add="peony" aria-label="Додати до кошика">+</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>День народження</span><i>✿</i><span>Освідчення</span><i>✿</i><span>Весілля</span><i>✿</i><span>Вибачення</span><i>✿</i><span>Просто так</span><i>✿</i><span>Новосілля</span><i>✿</i><span>Подяка</span><i>✿</i>
+      <span>День народження</span><i>✿</i><span>Освідчення</span><i>✿</i><span>Весілля</span><i>✿</i><span>Вибачення</span><i>✿</i><span>Просто так</span><i>✿</i><span>Новосілля</span><i>✿</i><span>Подяка</span><i>✿</i>
+    </div>
+  </div>
+
+  <!-- CATALOG -->
+  <section class="section" id="catalog">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="section__title reveal">Букети <em>цього тижня</em></h2>
+        <div class="filters reveal" role="tablist" aria-label="Привід">
+          <button class="chip is-active" data-filter="all">Усі</button>
+          <button class="chip" data-filter="love">Романтика</button>
+          <button class="chip" data-filter="bday">День народження</button>
+          <button class="chip" data-filter="wedding">Весілля</button>
+          <button class="chip" data-filter="just">Просто так</button>
+        </div>
+      </div>
+      <div class="products" data-products></div>
+    </div>
+  </section>
+
+  <!-- BUILDER -->
+  <section class="builder" id="builder">
+    <div class="container builder__grid">
+      <div class="builder__intro">
+        <h2 class="section__title reveal">Зберіть <em>свій</em> букет</h2>
+        <p class="reveal">Оберіть квіти та обгортку, а флорист складе їх у гармонійну композицію. Ціна рахується одразу.</p>
+        <div class="builder__preview reveal" data-preview>
+          <div class="preview__stems" data-stems><p class="preview__empty">Додайте першу квітку ✿</p></div>
+          <div class="preview__wrap" data-wrap-label>Крафт</div>
+        </div>
+      </div>
+      <div class="builder__panel reveal">
+        <h3>1. Квіти</h3>
+        <ul class="flowers" data-flowers></ul>
+        <h3>2. Обгортка</h3>
+        <div class="wraps" data-wraps>
+          <label><input type="radio" name="wrap" value="0" data-name="Крафт" checked><span>Крафт<small>безкоштовно</small></span></label>
+          <label><input type="radio" name="wrap" value="150" data-name="Фетр"><span>Фетр<small>+150 ₴</small></span></label>
+          <label><input type="radio" name="wrap" value="350" data-name="Капелюшна коробка"><span>Коробка<small>+350 ₴</small></span></label>
+        </div>
+        <h3>3. Листівка</h3>
+        <textarea data-note maxlength="140" rows="2" placeholder="Напишіть кілька теплих слів — ми перепишемо від руки"></textarea>
+        <div class="builder__total">
+          <div><small>Разом</small><b data-build-total>0 ₴</b></div>
+          <button class="btn btn--coral" data-build-add>Додати в кошик</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section class="section steps">
+    <div class="container">
+      <h2 class="section__title reveal">Від поля <em>до ваших рук</em></h2>
+      <ol class="steps__list">
+        <li class="reveal"><b>06:00</b><h3>Забираємо квіти</h3><p>Півонії з Вінниччини, тюльпани з Київщини, троянди з Еквадору — лише те, що зрізали вчора.</p></li>
+        <li class="reveal"><b>09:00</b><h3>Флорист збирає</h3><p>Кожен букет збирається під замовлення, а не стоїть на вітрині з учорашнього дня.</p></li>
+        <li class="reveal"><b>+ 90 хв</b><h3>Кур'єр у дорозі</h3><p>Ви отримуєте фото букета перед відправкою та посилання для відстеження.</p></li>
+        <li class="reveal"><b>7 днів</b><h3>Гарантія свіжості</h3><p>Якщо квіти зів'яли раніше — замінимо букет безкоштовно.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- SUBSCRIPTION -->
+  <section class="sub" id="subscription">
+    <div class="container sub__grid">
+      <div class="sub__img reveal reveal--img"><img src="img/home.jpg" alt="Білі тюльпани у вазі на дерев'яній тумбі біля ліжка" loading="lazy"></div>
+      <div class="sub__body">
+        <h2 class="section__title reveal">Квіткова <em>підписка</em></h2>
+        <p class="reveal">Свіжий сезонний букет щотижня чи раз на два тижні — вдома чи в офісі. Можна поставити на паузу будь-коли.</p>
+        <div class="toggle reveal" role="group" aria-label="Частота">
+          <button class="is-active" data-freq="1">Щотижня</button>
+          <button data-freq="2">Раз на 2 тижні</button>
+        </div>
+        <div class="plans reveal" data-plans></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANTS -->
+  <section class="section plants">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="section__title reveal">А ще — <em>рослини</em>, що живуть роками</h2>
+        <a href="#catalog" class="link-arrow reveal">Весь каталог →</a>
+      </div>
+      <div class="plants__grid">
+        <article class="plant reveal"><img src="img/plant1.jpg" alt="Фікус ліроподібний" loading="lazy"><h3>Фікус ліровидний</h3><p>Для світлих кімнат · 90 см</p><div class="plant__row"><b>1 890 ₴</b><button class="btn-sm" data-add="ficus">У кошик</button></div></article>
+        <article class="plant reveal"><img src="img/plant2.jpg" alt="Евкаліпт" loading="lazy"><h3>Евкаліпт срібний</h3><p>Ароматний, невибагливий · 60 см</p><div class="plant__row"><b>1 150 ₴</b><button class="btn-sm" data-add="eucalyptus">У кошик</button></div></article>
+        <article class="plant reveal"><img src="img/plant3.jpg" alt="Бонсай фікус гінсенг" loading="lazy"><h3>Бонсай «Гінсенг»</h3><p>У керамічному горщику · 35 см</p><div class="plant__row"><b>990 ₴</b><button class="btn-sm" data-add="bonsai">У кошик</button></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container about__grid">
+      <div class="about__imgs">
+        <img class="reveal reveal--img" src="img/shop.jpg" alt="Вхід до квіткової крамниці з відрами квітів" loading="lazy">
+        <img class="reveal reveal--img" src="img/moody.jpg" alt="Яскравий букет із протеєю на темному тлі" loading="lazy">
+      </div>
+      <div class="about__body">
+        <h2 class="section__title reveal">Маленька крамниця <em>з великим серцем</em></h2>
+        <p class="reveal">Бутон Бюро почалося з одного прилавка на Контрактовій площі. Сьогодні це студія на 6 флористів, власна майстерня і квіти, які ми знаємо на ім'я. Ми працюємо без пінопласту й пластику, а обрізки віддаємо на компост міській фермі.</p>
+        <ul class="about__nums">
+          <li class="reveal"><b>6</b><span>флористів у команді</span></li>
+          <li class="reveal"><b>40+</b><span>сортів квітів щотижня</span></li>
+          <li class="reveal"><b>0 г</b><span>пластику в пакуванні</span></li>
+        </ul>
+        <div class="insta">
+          <img src="img/dahlia.jpg" alt="Жоржина" loading="lazy">
+          <img src="img/hydrangea.jpg" alt="Синя гортензія" loading="lazy">
+          <img src="img/sunflower.jpg" alt="Соняшники" loading="lazy">
+          <img src="img/roses.jpg" alt="Червоні троянди" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DELIVERY -->
+  <section class="delivery" id="delivery">
+    <div class="container delivery__grid">
+      <div>
+        <h2 class="section__title reveal">Доставка <em>у зручний час</em></h2>
+        <ul class="zones reveal">
+          <li><span>Поділ, Центр, Печерськ</span><b>безкоштовно</b></li>
+          <li><span>Лівий берег, Оболонь, Голосіїв</span><b>150 ₴</b></li>
+          <li><span>Передмістя до 15 км</span><b>290 ₴</b></li>
+        </ul>
+        <p class="reveal small">Замовлення до 20:00 доставляємо того ж дня. Сюрприз-доставка: кур'єр не скаже, від кого квіти, доки ви не дозволите.</p>
+      </div>
+      <form class="dform reveal" data-dform novalidate>
+        <h3>Оберіть день і час</h3>
+        <div class="days" data-days></div>
+        <div class="slots" data-slots>
+          <button type="button">09–12</button><button type="button" class="is-active">12–15</button><button type="button">15–18</button><button type="button">18–21</button>
+        </div>
+        <label class="field"><span>Ваше ім'я</span><input name="name" required autocomplete="name"></label>
+        <label class="field"><span>Телефон</span><input name="phone" required type="tel" autocomplete="tel" placeholder="+380"></label>
+        <label class="field"><span>Адреса доставки</span><input name="addr" required autocomplete="street-address"></label>
+        <button class="btn btn--coral btn--full" type="submit">Підтвердити доставку</button>
+        <p class="dform__msg" data-dmsg aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq">
+    <div class="container faq__grid">
+      <h2 class="section__title reveal">Часті <em>питання</em></h2>
+      <div class="faq__list">
+        <details class="reveal"><summary>Чи можна замовити анонімно?</summary><p>Так. Позначте «сюрприз» у коментарі — кур'єр не назве відправника, а на листівці буде лише ваш текст.</p></details>
+        <details class="reveal"><summary>Що, якщо отримувача немає вдома?</summary><p>Кур'єр зателефонує вам і отримувачу. Якщо ніхто не відповідає — повторна доставка того ж дня безкоштовно.</p></details>
+        <details class="reveal"><summary>Як довго стоять букети?</summary><p>Від 5 до 10 днів залежно від сортів. До кожного букета додаємо підживлення та інструкцію з догляду.</p></details>
+        <details class="reveal"><summary>Ви оформлюєте весілля та події?</summary><p>Так, у нас окремий івент-відділ. Напишіть нам — підготуємо мудборд і кошторис за 48 годин.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <a href="#top" class="logo logo--light"><span>Бутон <i>Бюро</i></span></a>
+      <p>Київ, вул. Ярославська, 21<br>щодня 08:00–21:00</p>
+    </div>
+    <div><h4>Магазин</h4><a href="#catalog">Букети</a><a href="#builder">Конструктор</a><a href="#subscription">Підписка</a></div>
+    <div><h4>Клієнтам</h4><a href="#delivery">Доставка</a><a href="#about">Про нас</a><a href="#top">Оферта</a></div>
+    <form class="footer__sub" data-news>
+      <h4>Новини та знижки</h4>
+      <div><input type="email" required placeholder="Ваш e-mail" aria-label="E-mail"><button class="btn btn--coral">OK</button></div>
+    </form>
+  </div>
+  <div class="container footer__bot"><span>© 2026 Бутон Бюро</span><span>Сайт-концепт для портфоліо. Фото: Unsplash</span></div>
+</footer>
+
+<!-- CART -->
+<div class="overlay" data-overlay></div>
+<aside class="cart" data-cart aria-label="Кошик" aria-hidden="true">
+  <div class="cart__head"><h3>Ваш кошик</h3><button data-cart-close aria-label="Закрити">✕</button></div>
+  <ul class="cart__list" data-cart-list></ul>
+  <div class="cart__foot">
+    <div class="cart__sum"><span>Разом</span><b data-cart-total>0 ₴</b></div>
+    <button class="btn btn--coral btn--full" data-checkout>Оформити замовлення</button>
+  </div>
+</aside>
+
+<div class="toast" data-toast role="status"></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Смерекова тиша — еко-готель у Карпатах</title>
+  <meta name="claude:search" content="Лендинг еко-готелю «Смерекова тиша» в Карпатах: перемикач сезону літо/зима змінює фото і активності, картки шале, СПА з чаном і басейном, калькулятор бронювання з датами, гостями та додатковими послугами і галерея з переглядом фото. Глибока лісова зелень, лляний фон, мідні акценти, елегантні засічкові заголовки і справжні фото гір та шале.">
+  <meta name="description" content="Смерекова тиша — еко-готель і шале у Ворохті. Чан на дровах, інфініті-басейн з видом на Говерлу, 35 хвилин до Буковелю.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-season="summer">
+
+<header class="top" data-top>
+  <div class="frame top__in">
+    <a href="#home" class="brand" aria-label="Смерекова тиша — на головну">
+      <svg viewBox="0 0 40 48" aria-hidden="true"><path d="M20 2l9 12h-5l8 10h-6l9 12H5l9-12H8l8-10h-5z"/><path d="M20 36v10"/></svg>
+      <span>Смерекова<br>тиша</span>
+    </a>
+    <nav class="menu" id="menu" aria-label="Головне меню">
+      <a href="#rooms">Шале</a>
+      <a href="#spa">СПА</a>
+      <a href="#season">Активності</a>
+      <a href="#gallery">Галерея</a>
+      <a href="#book">Бронювання</a>
+    </nav>
+    <div class="season" role="radiogroup" aria-label="Сезон" data-season-switch>
+      <button role="radio" aria-checked="true" data-s="summer">Літо</button>
+      <button role="radio" aria-checked="false" data-s="winter">Зима</button>
+    </div>
+    <button class="burger" aria-label="Відкрити меню" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="home">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg is-on" data-bg="summer" style="background-image:url(img/hero.jpg)" aria-hidden="true"></div>
+    <div class="hero__bg" data-bg="winter" style="background-image:url(img/winter.jpg)" aria-hidden="true"></div>
+    <div class="frame hero__in">
+      <p class="hero__loc reveal">Ворохта · 1 100 м над рівнем моря</p>
+      <h1 class="reveal">Тиша, яку<br><em data-hero-word>чути</em></h1>
+      <p class="hero__sub reveal" data-hero-sub>Дванадцять шале серед смерек, чан на дровах під зорями і ранкова кава з видом на Чорногору.</p>
+      <form class="quick reveal" data-quick>
+        <label><span>Заїзд</span><input type="date" name="in" required></label>
+        <label><span>Виїзд</span><input type="date" name="out" required></label>
+        <label><span>Гості</span>
+          <select name="g"><option value="1">1 гість</option><option value="2" selected>2 гостя</option><option value="3">3 гостя</option><option value="4">4 гостя</option><option value="5">5 гостей</option><option value="6">6 гостей</option></select>
+        </label>
+        <button class="btn btn--copper" type="submit">Перевірити</button>
+      </form>
+    </div>
+    <div class="hero__weather reveal" aria-live="polite"><b data-temp>+17°</b><span data-sky>сонячно, вітер 2 м/с</span></div>
+  </section>
+
+  <!-- FACTS -->
+  <section class="facts">
+    <div class="frame facts__grid">
+      <div class="reveal"><b data-to="1100">0</b><span>метрів над рівнем моря</span></div>
+      <div class="reveal"><b data-to="12">0</b><span>шале з дерева смереки</span></div>
+      <div class="reveal"><b data-to="35">0</b><span>хвилин до Буковелю</span></div>
+      <div class="reveal"><b data-to="4">0</b><span>гектари власного лісу</span></div>
+    </div>
+  </section>
+
+  <!-- ROOMS -->
+  <section class="block" id="rooms">
+    <div class="frame">
+      <div class="block__head">
+        <p class="over reveal">Проживання</p>
+        <h2 class="reveal">Шале, у яких хочеться залишитися</h2>
+        <p class="reveal">Кожне шале збудоване з карпатської смереки місцевими майстрами з Ворохти. Панорамні вікна, піч, власна тераса і жодного телевізора.</p>
+      </div>
+      <div class="rooms" data-rooms></div>
+    </div>
+  </section>
+
+  <!-- SPA -->
+  <section class="spa block" id="spa">
+    <div class="frame spa__grid">
+      <div class="spa__pics reveal">
+        <img src="img/tub.jpg" alt="Дерев'яний чан з видом на гори" class="spa__a" loading="lazy">
+        <img src="img/pool.jpg" alt="Чоловік відпочиває в інфініті-басейні з видом на гори" class="spa__b" loading="lazy">
+      </div>
+      <div>
+        <p class="over reveal">СПА «Джерело»</p>
+        <h2 class="reveal">Гаряча вода, холодне повітря, тепле серце</h2>
+        <ul class="spa__list">
+          <li class="reveal"><b>Чан на дровах</b><span>Вода з гірського джерела, трави з полонини: чебрець, ялиця, м'ята. 2 години для двох.</span><em>1 500 ₴</em></li>
+          <li class="reveal"><b>Інфініті-басейн</b><span>Підігрів до +34° навіть у мороз, вид на Говерлу і Петрос.</span><em>для гостей</em></li>
+          <li class="reveal"><b>Фінська сауна і купіль</b><span>Після сауни — у крижану купіль або просто в сніг.</span><em>для гостей</em></li>
+          <li class="reveal"><b>Масаж «Гуцульський»</b><span>Теплі камені з Прута і олія карпатської ялиці, 60 хвилин.</span><em>1 900 ₴</em></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEASON -->
+  <section class="block season-sec" id="season">
+    <div class="frame">
+      <div class="block__head block__head--row">
+        <div>
+          <p class="over reveal">Що робити</p>
+          <h2 class="reveal" data-season-title>Літо в горах</h2>
+        </div>
+        <div class="season season--big reveal" role="radiogroup" aria-label="Сезон активностей" data-season-switch>
+          <button role="radio" aria-checked="true" data-s="summer">Літо</button>
+          <button role="radio" aria-checked="false" data-s="winter">Зима</button>
+        </div>
+      </div>
+      <div class="acts" data-acts aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- BOOK -->
+  <section class="book block" id="book">
+    <div class="frame book__grid">
+      <form class="book__form" data-book novalidate>
+        <p class="over">Бронювання</p>
+        <h2>Розрахуйте свій відпочинок</h2>
+        <fieldset class="pick">
+          <legend>Шале</legend>
+          <div class="pick__list" data-room-pick></div>
+        </fieldset>
+        <div class="two">
+          <label class="f"><span>Заїзд</span><input type="date" name="in" required></label>
+          <label class="f"><span>Виїзд</span><input type="date" name="out" required></label>
+        </div>
+        <div class="two">
+          <div class="f"><span>Дорослі</span><div class="cnt"><button type="button" data-c="ad" data-d="-1" aria-label="Менше дорослих">−</button><output data-ad>2</output><button type="button" data-c="ad" data-d="1" aria-label="Більше дорослих">+</button></div></div>
+          <div class="f"><span>Діти до 12</span><div class="cnt"><button type="button" data-c="ch" data-d="-1" aria-label="Менше дітей">−</button><output data-ch>0</output><button type="button" data-c="ch" data-d="1" aria-label="Більше дітей">+</button></div></div>
+        </div>
+        <fieldset class="extras">
+          <legend>Додатково</legend>
+          <label><input type="checkbox" name="breakfast" checked><span>Сніданок з бринзою і банушем <em>350 ₴ / гість / ніч</em></span></label>
+          <label><input type="checkbox" name="chan"><span>Вечір у чані <em>1 500 ₴</em></span></label>
+          <label><input type="checkbox" name="transfer"><span>Трансфер з Івано-Франківська <em>2 200 ₴</em></span></label>
+          <label><input type="checkbox" name="pet"><span>З собакою <em>400 ₴ / ніч</em></span></label>
+        </fieldset>
+      </form>
+      <aside class="sum" aria-live="polite">
+        <img src="img/fire.jpg" alt="Вітальня шале з каміном" data-sum-img loading="lazy">
+        <div class="sum__body">
+          <h3 data-sum-room>Шале «Ґражда»</h3>
+          <p class="sum__dates" data-sum-dates>—</p>
+          <ul data-sum-lines></ul>
+          <div class="sum__total"><span>Разом</span><b data-sum-total>0 ₴</b></div>
+          <p class="sum__warn" data-sum-warn hidden></p>
+          <button class="btn btn--copper btn--full" data-sum-go>Забронювати</button>
+          <p class="sum__note">Безкоштовне скасування за 7 днів до заїзду.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="block" id="gallery">
+    <div class="frame">
+      <div class="block__head">
+        <p class="over reveal">Галерея</p>
+        <h2 class="reveal">Подивіться, де ви прокинетесь</h2>
+      </div>
+      <div class="masonry" data-gallery>
+        <button class="reveal" data-full="img/fog.jpg"><img src="img/fog.jpg" alt="Смерековий ліс у тумані" loading="lazy"></button>
+        <button class="reveal" data-full="img/chalet.jpg"><img src="img/chalet.jpg" alt="Дерев'яне шале під скелями" loading="lazy"></button>
+        <button class="reveal" data-full="img/sunset.jpg"><img src="img/sunset.jpg" alt="Захід сонця над карпатськими хребтами" loading="lazy"></button>
+        <button class="reveal" data-full="img/window.jpg"><img src="img/window.jpg" alt="Гостя біля вікна з видом на засніжений ліс" loading="lazy"></button>
+        <button class="reveal" data-full="img/valley.jpg"><img src="img/valley.jpg" alt="Будиночок у зеленій долині" loading="lazy"></button>
+        <button class="reveal" data-full="img/ski.jpg"><img src="img/ski.jpg" alt="Засніжене шале і підйомник" loading="lazy"></button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="frame foot__grid">
+    <div>
+      <a href="#home" class="brand">
+        <svg viewBox="0 0 40 48" aria-hidden="true"><path d="M20 2l9 12h-5l8 10h-6l9 12H5l9-12H8l8-10h-5z"/><path d="M20 36v10"/></svg>
+        <span>Смерекова<br>тиша</span>
+      </a>
+      <p class="foot__txt">Еко-готель і шале в Карпатах. Відпочинок, після якого не хочеться в місто.</p>
+    </div>
+    <div><h4>Адреса</h4><p>смт Ворохта, вул. Лісова, 7<br>Івано-Франківська обл.</p></div>
+    <div><h4>Контакти</h4><p>+38 (067) 404 11 00<br>stay@smerekova.com.ua</p></div>
+    <div><h4>Рецепція</h4><p>Цілодобово<br>Заїзд з 15:00, виїзд до 12:00</p></div>
+  </div>
+  <div class="frame foot__bottom"><span>© 2026 Смерекова тиша. Концепт-сайт для портфоліо.</span><span>Фото: Unsplash</span></div>
+</footer>
+
+<div class="lightbox" data-lightbox hidden>
+  <button class="lb__x" data-lb-close aria-label="Закрити">×</button>
+  <button class="lb__nav lb__prev" data-lb="-1" aria-label="Попереднє фото">‹</button>
+  <img src="" alt="" data-lb-img>
+  <button class="lb__nav lb__next" data-lb="1" aria-label="Наступне фото">›</button>
+  <p data-lb-cap></p>
+</div>
+
+<div class="modal" data-modal hidden>
+  <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="mh">
+    <svg viewBox="0 0 40 48" aria-hidden="true"><path d="M20 2l9 12h-5l8 10h-6l9 12H5l9-12H8l8-10h-5z"/><path d="M20 36v10"/></svg>
+    <h3 id="mh">Чекаємо в горах!</h3>
+    <p data-modal-text></p>
+    <button class="btn btn--copper" data-modal-close>Дякую</button>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Тамада — грузинський ресторан</title>
+  <meta name="claude:search" content="Лендинг грузинського ресторану «Тамада»: меню з вкладками хачапурі, хінкалі, мангал і десерти, калькулятор застілля на компанію, винна карта з фільтром, слайдер грузинських тостів і форма бронювання столу. Темно-винна палітра з золотом, класичні засічкові заголовки і справжні фото грузинських страв.">
+  <meta name="description" content="Тамада — грузинський ресторан у Києві. Хачапурі з печі, хінкалі ручної ліпки, 120 грузинських вин і застілля, як у Тбілісі.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Forum&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header" data-header>
+  <div class="container header__inner">
+    <a href="#top" class="logo" aria-label="Тамада — на головну">
+      <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3l4 8 9 1-6 6 2 9-9-4-9 4 2-9-6-6 9-1z"/><circle cx="20" cy="20" r="17"/></svg>
+      <span class="logo__text">Тамада<small>грузинська кухня</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Головне меню">
+      <a href="#about">Про нас</a>
+      <a href="#menu">Меню</a>
+      <a href="#feast">Застілля</a>
+      <a href="#wine">Вино</a>
+      <a href="#reserve">Контакти</a>
+    </nav>
+    <a class="header__phone" href="tel:+380443331155">+38 (044) 333 11 55</a>
+    <a href="#reserve" class="btn btn--gold header__cta">Забронювати</a>
+    <button class="burger" aria-label="Відкрити меню" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg" style="background-image:url(img/hero.jpg)" aria-hidden="true"></div>
+    <div class="container hero__inner">
+      <p class="hero__hello reveal">Гамарджоба, генацвале!</p>
+      <h1 class="hero__title reveal">Тут стіл накривають,<br>як для <span class="rotator" data-rotator>рідних</span></h1>
+      <p class="hero__lead reveal">Хачапурі з кам'яної печі, хінкалі, які ліпимо при вас, і вино з квеврі. Справжнє грузинське застілля в серці Києва — щодня з 12:00 до 23:00.</p>
+      <div class="hero__actions reveal">
+        <a href="#reserve" class="btn btn--gold">Забронювати стіл</a>
+        <a href="#menu" class="btn btn--ghost">Дивитися меню</a>
+      </div>
+      <ul class="hero__stats reveal">
+        <li><b data-count="14">0</b><span>видів хачапурі</span></li>
+        <li><b data-count="120">0</b><span>грузинських вин</span></li>
+        <li><b data-count="28">0</b><span>складок на хінкалі</span></li>
+      </ul>
+    </div>
+    <a href="#about" class="hero__scroll" aria-label="Гортати вниз"><span></span></a>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container about__grid">
+      <div class="about__photos reveal">
+        <img src="img/bread.jpg" alt="Пекар розкачує тісто для хачапурі" class="about__img about__img--a" loading="lazy">
+        <img src="img/dough.jpg" alt="Хінкалі ручної ліпки на борошняному столі" class="about__img about__img--b" loading="lazy">
+        <div class="about__badge"><b>2014</b><span>рік, коли ми<br>вперше розпалили піч</span></div>
+      </div>
+      <div class="about__text">
+        <p class="kicker reveal">Наша історія</p>
+        <h2 class="title reveal">Рецепти бабусі Нателли та київська гостинність</h2>
+        <p class="reveal">«Тамада» почалася з кухні нашої родини в Кутаїсі. Шеф Гіоргі Беридзе привіз звідти рецепт тіста для аджарулі, закваску для мацоні і правило: гість має піти ситим, щасливим і з тостом у серці.</p>
+        <p class="reveal">Сир сулугуні ми робимо самі, зелень везуть фермери з Київщини, а спеції — ткемалі, уцхо-сунелі, сванська сіль — приїжджають прямо з базару Дезертирка в Тбілісі.</p>
+        <div class="chef reveal">
+          <div class="chef__sign">Гіоргі Беридзе</div>
+          <span>шеф-кухар і засновник</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu section section--cream" id="menu">
+    <div class="container">
+      <div class="section__head">
+        <p class="kicker reveal">Меню</p>
+        <h2 class="title reveal">Від печі, мангалу і серця</h2>
+      </div>
+      <div class="tabs reveal" role="tablist" aria-label="Категорії меню" data-tabs></div>
+      <div class="menu__body">
+        <figure class="menu__photo">
+          <img src="img/khach.jpg" alt="" data-menu-photo>
+          <figcaption data-menu-caption>Аджарські хачапурі</figcaption>
+        </figure>
+        <ul class="menu__list" data-menu-list aria-live="polite"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEAST -->
+  <section class="feast section" id="feast">
+    <div class="container feast__grid">
+      <div>
+        <p class="kicker reveal">Калькулятор супри</p>
+        <h2 class="title reveal">Скільки їжі замовити на компанію?</h2>
+        <p class="reveal feast__lead">Грузини кажуть: стіл має прогинатися. Оберіть кількість гостей і формат — ми порахуємо, скільки хачапурі, хінкалі та шашлику знадобиться, щоб ніхто не пішов голодним.</p>
+        <div class="feast__form reveal">
+          <label class="field">
+            <span>Гостей: <b data-guests-out>6</b></span>
+            <input type="range" min="2" max="20" value="6" data-guests aria-label="Кількість гостей">
+          </label>
+          <div class="seg" role="radiogroup" aria-label="Формат застілля" data-mode>
+            <button role="radio" aria-checked="false" data-k="0.8">Легка вечеря</button>
+            <button role="radio" aria-checked="true" data-k="1" class="is-active">Класична супра</button>
+            <button role="radio" aria-checked="false" data-k="1.35">Грузинське весілля</button>
+          </div>
+        </div>
+      </div>
+      <div class="feast__card reveal">
+        <img src="img/table.jpg" alt="Накритий грузинський стіл з вином" loading="lazy">
+        <div class="feast__result" aria-live="polite">
+          <ul data-feast-list></ul>
+          <div class="feast__total">
+            <span>Орієнтовно</span>
+            <b data-feast-total>0 ₴</b>
+            <small data-feast-per>0 ₴ з людини</small>
+          </div>
+          <a href="#reserve" class="btn btn--gold" data-feast-book>Забронювати на 6 гостей</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY STRIP -->
+  <section class="strip" aria-label="Фото страв">
+    <figure><img src="img/combo.jpg" alt="Хачапурі та хінкалі на дерев'яному столі" loading="lazy"><figcaption>Хачапурі + хінкалі = любов</figcaption></figure>
+    <figure><img src="img/mtsvadi.jpg" alt="Мцваді на мангалі з соусами" loading="lazy"><figcaption>Мцваді на виноградній лозі</figcaption></figure>
+    <figure><img src="img/khinkali.jpg" alt="Хінкалі на скатертині з орнаментом" loading="lazy"><figcaption>Хінкалі з бараниною</figcaption></figure>
+    <figure><img src="img/fruit.jpg" alt="Фрукти і чурчхела на базарі" loading="lazy"><figcaption>Чурчхела з базару</figcaption></figure>
+    <figure><img src="img/khach2.jpg" alt="Аджарулі з жовтком" loading="lazy"><figcaption>Аджарулі з жовтком</figcaption></figure>
+  </section>
+
+  <!-- WINE -->
+  <section class="wine section" id="wine">
+    <div class="wine__bg" style="background-image:url(img/cellar.jpg)" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section__head section__head--light">
+        <p class="kicker reveal">Винна карта</p>
+        <h2 class="title reveal">8000 років виноробства в одному келиху</h2>
+        <p class="reveal">Наш сомельє Ніно привозить вина від маленьких родинних марані Кахеті та Імереті. Натисніть на картку, щоб дізнатися, до чого пасує вино.</p>
+      </div>
+      <div class="chips reveal" data-wine-filter>
+        <button class="is-active" data-f="all">Усі</button>
+        <button data-f="red">Червоні</button>
+        <button data-f="white">Білі</button>
+        <button data-f="amber">Бурштинові</button>
+        <button data-f="strong">Чача</button>
+      </div>
+      <div class="wines" data-wines></div>
+    </div>
+  </section>
+
+  <!-- TOASTS -->
+  <section class="toasts section section--cream">
+    <div class="container toasts__grid">
+      <img src="img/wine.jpg" alt="Пляшка грузинського вина з келихом на тлі гір" class="toasts__img reveal">
+      <div class="toasts__box reveal">
+        <p class="kicker">Тост вечора</p>
+        <div class="toasts__track" data-toast-track aria-live="polite"></div>
+        <div class="toasts__nav">
+          <button class="round" data-toast-prev aria-label="Попередній тост">←</button>
+          <span data-toast-count>1 / 5</span>
+          <button class="round" data-toast-next aria-label="Наступний тост">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVE -->
+  <section class="reserve section" id="reserve">
+    <div class="container reserve__grid">
+      <div class="reserve__info">
+        <p class="kicker reveal">Бронювання</p>
+        <h2 class="title reveal">Зарезервуйте свій стіл</h2>
+        <p class="reveal">Підтвердимо бронь дзвінком протягом 15 хвилин. Для компаній від 12 гостей — окрема зала «Винний льох» з власним тамадою.</p>
+        <ul class="contacts reveal">
+          <li><span>Адреса</span>Київ, вул. Ярославів Вал, 14</li>
+          <li><span>Телефон</span>+38 (044) 333 11 55</li>
+          <li><span>Години</span>Пн–Нд, 12:00 – 23:00</li>
+          <li><span>Пошта</span>hello@tamada.kyiv.ua</li>
+        </ul>
+      </div>
+      <form class="form reveal" data-reserve novalidate>
+        <div class="form__row">
+          <label class="field"><span>Дата</span><input type="date" name="date" required data-date></label>
+          <div class="field">
+            <span>Гостей</span>
+            <div class="stepper">
+              <button type="button" data-step="-1" aria-label="Менше гостей">−</button>
+              <output data-people>2</output>
+              <button type="button" data-step="1" aria-label="Більше гостей">+</button>
+            </div>
+          </div>
+        </div>
+        <div class="field">
+          <span>Час</span>
+          <div class="times" data-times></div>
+        </div>
+        <div class="field">
+          <span>Зала</span>
+          <div class="halls" data-halls>
+            <label><input type="radio" name="hall" value="Головна зала" checked><b>Головна зала</b><small>з видом на піч</small></label>
+            <label><input type="radio" name="hall" value="Тераса"><b>Тераса</b><small>виноградна альтанка</small></label>
+            <label><input type="radio" name="hall" value="Винний льох"><b>Винний льох</b><small>від 8 гостей</small></label>
+          </div>
+        </div>
+        <div class="form__row">
+          <label class="field"><span>Ім'я</span><input type="text" name="name" placeholder="Як до вас звертатись" required></label>
+          <label class="field"><span>Телефон</span><input type="tel" name="phone" placeholder="+380" required></label>
+        </div>
+        <p class="form__error" data-error hidden>Будь ласка, заповніть дату, час, ім'я та телефон.</p>
+        <button class="btn btn--gold btn--full" type="submit">Підтвердити бронювання</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <a href="#top" class="logo logo--footer">
+      <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3l4 8 9 1-6 6 2 9-9-4-9 4 2-9-6-6 9-1z"/><circle cx="20" cy="20" r="17"/></svg>
+      <span class="logo__text">Тамада<small>грузинська кухня</small></span>
+    </a>
+    <p>Гаумарджос! Чекаємо вас щодня з 12:00 до 23:00.</p>
+    <nav class="footer__social" aria-label="Соцмережі">
+      <a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="Facebook">FB</a><a href="#" aria-label="TikTok">TT</a>
+    </nav>
+  </div>
+  <div class="container footer__bottom">
+    <span>© 2026 Тамада. Концепт-сайт для портфоліо.</span>
+    <span>Фото: Unsplash</span>
+  </div>
+</footer>
+
+<div class="modal" data-modal hidden>
+  <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="mtitle">
+    <div class="modal__icon">✓</div>
+    <h3 id="mtitle">Мадлоба!</h3>
+    <p data-modal-text></p>
+    <button class="btn btn--gold" data-modal-close>Чудово</button>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
