@@ -12,9 +12,10 @@
   <link rel="stylesheet" href="css/reset.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="v-hero-split v-nav-bar v-offer-rows v-about-right v-gal-bento v-steps-cards v-rv-grid v-faq-center v-book-card v-ft-big v-marq-off v-order-c">
 <div class="progress" data-progress></div>
 <header class="hd" data-hd>
+<div class="hd__bar"><div class="wrap"><span>Stará louka 22, 360 01 Karlovy Vary</span><span>Po–Ne 10:00–21:00</span><a href="tel:+420555353022">+420 555 353 022</a></div></div>
   <div class="wrap hd__in">
     <a href="#top" class="logo" aria-label="Masáže Klid"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 34C6 14 18 4 36 4c0 20-10 32-30 30z" fill="#9a7b56"/><path d="M8 32 28 12" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><span>Masáže Klid</span></a>
     <nav class="nav" aria-label="Menu">
@@ -26,11 +27,8 @@
 </header>
 
 <main>
-<section class="hero" id="top"><span class="blob" style="width:520px;height:520px;background:#9a7b56;left:-160px;top:40px"></span><span class="blob" style="width:460px;height:460px;background:#c7b08e;right:-140px;top:220px;animation-delay:-6s"></span>
-<div class="wrap"><p class="eyebrow" data-in style="--i:60ms">Masážní studio · Karlovy Vary</p><h1><span class="ln"><span style="--i:120ms">Hodina, kdy</span></span><span class="ln"><span style="--i:230ms"><em>nemusíte</em> nic</span></span></h1><p class="lead" data-in style="--i:420ms">Relaxační, sportovní a lávové masáže v klidném studiu u Teplé. Teplé oleje, tichá hudba a čaj na závěr.</p><div class="hero__btns" data-in style="--i:540ms"><a href="#contact" class="btn">Rezervovat masáž <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#offer" class="btn btn--ghost">Masáže</a></div>
-<div class="fan" data-tilt data-in style="--i:640ms"><figure><img src="img/p2.jpg" alt="Masážní olej"></figure><figure><img src="img/hero.jpg" alt="Relaxační masáž zad" fetchpriority="high"></figure><figure><img src="img/p3.jpg" alt="Masáž ramen"></figure></div></div></section>
-
-<div class="marq" aria-hidden="true"><div class="marq__t"><span>Relaxační masáž</span><span>Lávové kameny</span><span>Sportovní masáž</span><span>Masáž pro páry</span><span>Dárkové poukazy</span></div><div class="marq__t"><span>Relaxační masáž</span><span>Lávové kameny</span><span>Sportovní masáž</span><span>Masáž pro páry</span><span>Dárkové poukazy</span></div></div>
+<section class="hero hx hx--split" id="top"><div class="hx__txt"><div><p class="eyebrow" data-in style="--i:60ms">Masážní studio · Karlovy Vary</p><h1><span class="ln"><span style="--i:120ms">Hodina, kdy</span></span><span class="ln"><span style="--i:230ms"><em>nemusíte</em> nic</span></span></h1><p class="lead" data-in style="--i:420ms">Relaxační, sportovní a lávové masáže v klidném studiu u Teplé. Teplé oleje, tichá hudba a čaj na závěr.</p><div class="hero__btns" data-in style="--i:540ms"><a href="#contact" class="btn">Rezervovat masáž <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#offer" class="btn btn--ghost">Masáže</a></div><div class="hx__mini" data-in style="--i:660ms"><div><b>6</b><span>masérů</span></div><div><b>12</b><span>druhů masáží</span></div></div></div></div>
+<div class="hx__media" data-in style="--i:200ms"><img src="img/hero.jpg" alt="Relaxační masáž zad" fetchpriority="high" data-tilt><div class="hx__chip"><b>4,9</b><span>hodnocení</span></div></div></section>
 
 <section class="sec" id="offer">
   <div class="wrap">
@@ -40,40 +38,39 @@
   </div>
 </section>
 
-<section class="sec" id="about" style="padding-top:0">
+<section class="sec" style="padding-top:0" aria-label="Galerie">
+  <div class="wrap"><div class="gal"><a href="img/p4.jpg" data-zoom data-rv><img src="img/p4.jpg" alt="Svíčky a ručníky" loading="lazy"></a><a href="img/p5.jpg" data-zoom data-rv><img src="img/p5.jpg" alt="Wellness relax" loading="lazy"></a><a href="img/p6.jpg" data-zoom data-rv><img src="img/p6.jpg" alt="Masérka při práci" loading="lazy"></a><a href="img/p2.jpg" data-zoom data-rv><img src="img/p2.jpg" alt="Masážní olej" loading="lazy"></a></div></div>
+</section>
+
+<section class="sec" style="padding-top:0" id="reviews">
+  <div class="wrap">
+    <p class="eyebrow">Recenze</p>
+    <div class="rvg"><figure class="rv" data-rv><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Nejlepší lávová masáž, jakou jsem kdy měla. Odcházela jsem jako znovuzrozená.”</blockquote><cite><i>S</i><span><b>Simona Králová</b><small>klientka</small></span></cite></figure><figure class="rv" data-rv><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Masáž pro páry jsme dostali jako svatební dar. Nádherný zážitek.”</blockquote><cite><i>L</i><span><b>Lukáš a Tereza</b><small>klienti</small></span></cite></figure><figure class="rv" data-rv><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Pravidelně chodím na sportovní masáž. Profesionální přístup.”</blockquote><cite><i>J</i><span><b>Jan Kopecký</b><small>triatlonista</small></span></cite></figure></div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" id="about">
   <div class="wrap about">
     <div class="about__media" data-rv><img src="img/about.jpg" alt="Klidné masážní studio" loading="lazy"><div class="about__badge"><b>Certifikovaní</b>maséři s praxí v lázních</div></div>
     <div><p class="eyebrow">O nás</p><h2 data-rv>Studio pro <em>odpočinek</em></h2><p data-rv>Klid jsme otevřeli v secesním domě kousek od kolonády. Pracujeme s maséry, kteří prošli lázeňskými domy, a dbáme na ticho a soukromí.</p><ul class="points" data-rv><li>Tichá studia s vyhřívanými lehátky</li><li>Sprchy a župany</li><li>Bylinkový čaj po každé masáži</li></ul><div class="stats" data-rv><div><b data-count="6">6</b><span>masérů</span></div><div><b data-count="12">12</b><span>druhů masáží</span></div><div><b data-count="4,9">4,9</b><span>hodnocení</span></div></div></div>
   </div>
 </section>
 
-<section class="sec" style="padding-top:0" aria-label="Galerie">
-  <div class="wrap"><div class="gal"><a href="img/p4.jpg" data-zoom data-rv><img src="img/p4.jpg" alt="Svíčky a ručníky" loading="lazy"></a><a href="img/p5.jpg" data-zoom data-rv><img src="img/p5.jpg" alt="Wellness relax" loading="lazy"></a><a href="img/p6.jpg" data-zoom data-rv><img src="img/p6.jpg" alt="Masérka při práci" loading="lazy"></a><a href="img/p2.jpg" data-zoom data-rv><img src="img/p2.jpg" alt="Masážní olej" loading="lazy"></a></div></div>
-</section>
-
-<section class="sec" id="steps" style="padding-top:0">
+<section class="sec" style="padding-top:0" id="steps">
   <div class="wrap">
     <div class="head"><div><p class="eyebrow">Jak to funguje</p><h2 data-rv>Jak to <em>probíhá</em></h2></div></div>
     <div class="steps"><div class="step" data-rv><h3>Rezervace</h3><p>Online nebo telefonicky.</p></div><div class="step" data-rv><h3>Příchod</h3><p>10 minut předem na čaj.</p></div><div class="step" data-rv><h3>Masáž</h3><p>Jen vy a váš masér.</p></div><div class="step" data-rv><h3>Odpočinek</h3><p>Čaj a chvíle ticha.</p></div></div>
   </div>
 </section>
 
-<section class="sec" id="reviews" style="padding-top:0">
-  <div class="wrap">
-    <p class="eyebrow">Recenze</p>
-    <div class="rvs"><div class="rvs__t" data-slides><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Nejlepší lávová masáž, jakou jsem kdy měla. Odcházela jsem jako znovuzrozená.”</blockquote><cite><i>S</i><span><b>Simona Králová</b><small>klientka</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Masáž pro páry jsme dostali jako svatební dar. Nádherný zážitek.”</blockquote><cite><i>L</i><span><b>Lukáš a Tereza</b><small>klienti</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Pravidelně chodím na sportovní masáž. Profesionální přístup.”</blockquote><cite><i>J</i><span><b>Jan Kopecký</b><small>triatlonista</small></span></cite></figure></div></div>
-    <div class="rvs__nav"><button type="button" data-prev aria-label="Předchozí"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button type="button" data-next aria-label="Další"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><div class="dots" data-dots></div></div>
-  </div>
-</section>
-
-<section class="sec" id="faq" style="padding-top:0">
+<section class="sec" style="padding-top:0" id="faq">
   <div class="wrap faqw">
     <div><p class="eyebrow">Časté dotazy</p><h2 data-rv>Časté <em>dotazy</em></h2><p class="lead">Nenašli jste odpověď? Napište nám, odpovídáme rychle.</p></div>
     <div class="faq"><details><summary>Co si mám vzít s sebou?<i aria-hidden="true"></i></summary><p>Nic, župan i ručník dostanete u nás.</p></details><details><summary>Prodáváte poukazy?<i aria-hidden="true"></i></summary><p>Ano, tištěné i elektronické, platné 12 měsíců.</p></details><details><summary>Mohu na masáž v těhotenství?<i aria-hidden="true"></i></summary><p>Ano, nabízíme těhotenskou masáž od 2. trimestru.</p></details><details><summary>Jak zrušit termín?<i aria-hidden="true"></i></summary><p>Zdarma do 24 hodin předem.</p></details></div>
   </div>
 </section>
 
-<section class="sec" id="contact" style="padding-top:0">
+<section class="sec" style="padding-top:0" id="contact">
   <div class="wrap">
     <div class="book" data-rv>
       <div>

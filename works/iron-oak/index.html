@@ -12,9 +12,10 @@
   <link rel="stylesheet" href="css/reset.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="v-hero-collage v-nav-bar v-offer-cards v-about-left v-gal-strip v-steps-cards v-rv-grid v-faq-split v-book-full v-ft-big v-marq-off v-order-c">
 <div class="progress" data-progress></div>
 <header class="hd" data-hd>
+<div class="hd__bar"><div class="wrap"><span>1201 E Cesar Chavez St, Austin, TX 78702</span><span>Daily 5:00–23:00</span><a href="tel:+15125550120">+1 512 555 0120</a></div></div>
   <div class="wrap hd__in">
     <a href="#top" class="logo" aria-label="Iron &amp; Oak"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="10" fill="#ff7a45"/><path d="M12 28 28 12" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg><span>Iron &amp; Oak</span></a>
     <nav class="nav" aria-label="Menu">
@@ -26,13 +27,8 @@
 </header>
 
 <main>
-<section class="hero" id="top"><div class="wrap hero__g">
-<div><p class="eyebrow" data-in style="--i:60ms">East Austin · Open 5am–11pm</p><h1><span class="ln"><span style="--i:120ms">Lift heavy.</span></span><span class="ln"><span style="--i:230ms"><em>Feel good.</em></span></span></h1><p class="lead" data-in style="--i:420ms">A strength gym for real people. Coached classes, open gym and personal training with coaches who actually remember your name.</p><div class="hero__btns" data-in style="--i:540ms"><a href="#contact" class="btn">Try a free week <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#offer" class="btn btn--ghost">See memberships</a></div></div>
-<div class="hero__wrapm" data-in style="--i:300ms"><div class="hero__media" data-tilt><img src="img/hero.jpg" alt="Athlete lifting a barbell" fetchpriority="high"></div>
-<div class="sticker"><div>7 days<small>free trial</small></div></div></div>
-</div></section>
-
-<div class="marq" aria-hidden="true"><div class="marq__t"><span>Strength</span><span>Conditioning</span><span>Kettlebells</span><span>Open gym</span><span>Mobility</span></div><div class="marq__t"><span>Strength</span><span>Conditioning</span><span>Kettlebells</span><span>Open gym</span><span>Mobility</span></div></div>
+<section class="hero hx hx--collage" id="top"><div class="wrap"><div><p class="eyebrow" data-in style="--i:60ms">East Austin · Open 5am–11pm</p><h1><span class="ln"><span style="--i:120ms">Lift heavy.</span></span><span class="ln"><span style="--i:230ms"><em>Feel good.</em></span></span></h1><p class="lead" data-in style="--i:420ms">A strength gym for real people. Coached classes, open gym and personal training with coaches who actually remember your name.</p><div class="hero__btns" data-in style="--i:540ms"><a href="#contact" class="btn">Try a free week <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#offer" class="btn btn--ghost">See memberships</a></div><div class="hx__mini" data-in style="--i:660ms"><div><b>900</b><span>members</span></div><div><b>14</b><span>coaches</span></div></div></div>
+<div style="position:relative;--i:300ms" data-in><div class="hx__col" data-tilt><figure><img src="img/hero.jpg" alt="Athlete lifting a barbell" fetchpriority="high"></figure><figure><img src="img/p1.jpg" alt="Weightlifting close-up"></figure><figure><img src="img/p2.jpg" alt="Kettlebell workout"></figure></div><div class="hx__chip"><b>7 days</b><span>free trial</span></div></div></div></section>
 
 <section class="sec" id="offer">
   <div class="wrap">
@@ -42,40 +38,39 @@
   </div>
 </section>
 
-<section class="sec" id="about" style="padding-top:0">
+<section class="sec" style="padding-top:0" aria-label="Gallery">
+  <div class="wrap"><div class="gal"><a href="img/p4.jpg" data-zoom data-rv><img src="img/p4.jpg" alt="Dumbbells on a rack" loading="lazy"></a><a href="img/p5.jpg" data-zoom data-rv><img src="img/p5.jpg" alt="Woman training in the gym" loading="lazy"></a><a href="img/p6.jpg" data-zoom data-rv><img src="img/p6.jpg" alt="Gym floor" loading="lazy"></a><a href="img/p2.jpg" data-zoom data-rv><img src="img/p2.jpg" alt="Kettlebell workout" loading="lazy"></a></div></div>
+</section>
+
+<section class="sec" style="padding-top:0" id="reviews">
+  <div class="wrap">
+    <p class="eyebrow">Reviews</p>
+    <div class="rvg"><figure class="rv" data-rv><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“First gym where I did not feel judged. I deadlifted my bodyweight after three months.”</blockquote><cite><i>M</i><span><b>Megan Ross</b><small>Member</small></span></cite></figure><figure class="rv" data-rv><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Coaches are top-tier and the kettlebell class is brutal in the best way.”</blockquote><cite><i>D</i><span><b>Diego Alvarez</b><small>Member</small></span></cite></figure><figure class="rv" data-rv><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Clean, friendly and never crowded. Worth every dollar.”</blockquote><cite><i>J</i><span><b>Jordan Blake</b><small>Member</small></span></cite></figure></div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" id="about">
   <div class="wrap about">
     <div class="about__media" data-rv><img src="img/about.jpg" alt="Gym interior with racks" loading="lazy"><div class="about__badge"><b>No contracts</b>cancel anytime, no fees</div></div>
     <div><p class="eyebrow">About</p><h2 data-rv>Built for <em>everyone</em></h2><p data-rv>We opened Iron &amp; Oak in an old lumber yard because most gyms felt either too fancy or too scary. Here, your first deadlift and your hundredth get the same high five.</p><ul class="points" data-rv><li>12 squat racks and 6 lifting platforms</li><li>Coached classes for every level</li><li>Free childcare during morning classes</li></ul><div class="stats" data-rv><div><b data-count="900">900</b><span>members</span></div><div><b data-count="14">14</b><span>coaches</span></div><div><b data-count="60">60</b><span>classes a week</span></div></div></div>
   </div>
 </section>
 
-<section class="sec" style="padding-top:0" aria-label="Gallery">
-  <div class="wrap"><div class="gal"><a href="img/p4.jpg" data-zoom data-rv><img src="img/p4.jpg" alt="Dumbbells on a rack" loading="lazy"></a><a href="img/p5.jpg" data-zoom data-rv><img src="img/p5.jpg" alt="Woman training in the gym" loading="lazy"></a><a href="img/p6.jpg" data-zoom data-rv><img src="img/p6.jpg" alt="Gym floor" loading="lazy"></a><a href="img/p2.jpg" data-zoom data-rv><img src="img/p2.jpg" alt="Kettlebell workout" loading="lazy"></a></div></div>
-</section>
-
-<section class="sec" id="steps" style="padding-top:0">
+<section class="sec" style="padding-top:0" id="steps">
   <div class="wrap">
     <div class="head"><div><p class="eyebrow">How it works</p><h2 data-rv>Your <em>first</em> week</h2></div></div>
     <div class="steps"><div class="step" data-rv><h3>Sign up</h3><p>Free week, no card needed.</p></div><div class="step" data-rv><h3>Meet a coach</h3><p>30-minute intro and goal setting.</p></div><div class="step" data-rv><h3>Train</h3><p>Try any class or open gym.</p></div><div class="step" data-rv><h3>Decide</h3><p>Pick a plan or walk away, no pressure.</p></div></div>
   </div>
 </section>
 
-<section class="sec" id="reviews" style="padding-top:0">
-  <div class="wrap">
-    <p class="eyebrow">Reviews</p>
-    <div class="rvs"><div class="rvs__t" data-slides><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“First gym where I did not feel judged. I deadlifted my bodyweight after three months.”</blockquote><cite><i>M</i><span><b>Megan Ross</b><small>Member</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Coaches are top-tier and the kettlebell class is brutal in the best way.”</blockquote><cite><i>D</i><span><b>Diego Alvarez</b><small>Member</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Clean, friendly and never crowded. Worth every dollar.”</blockquote><cite><i>J</i><span><b>Jordan Blake</b><small>Member</small></span></cite></figure></div></div>
-    <div class="rvs__nav"><button type="button" data-prev aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button type="button" data-next aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><div class="dots" data-dots></div></div>
-  </div>
-</section>
-
-<section class="sec" id="faq" style="padding-top:0">
+<section class="sec" style="padding-top:0" id="faq">
   <div class="wrap faqw">
     <div><p class="eyebrow">FAQ</p><h2 data-rv>Gym <em>FAQ</em></h2><p class="lead">Still unsure? Write to us, we reply fast.</p></div>
     <div class="faq"><details><summary>Do I need experience?<i aria-hidden="true"></i></summary><p>No. Most members started with our Strength 101 course.</p></details><details><summary>Is there a contract?<i aria-hidden="true"></i></summary><p>No contracts. Cancel with 7 days notice.</p></details><details><summary>Do you have showers?<i aria-hidden="true"></i></summary><p>Yes, plus towels and lockers.</p></details><details><summary>Can I bring a friend?<i aria-hidden="true"></i></summary><p>Members get two free guest passes a month.</p></details></div>
   </div>
 </section>
 
-<section class="sec" id="contact" style="padding-top:0">
+<section class="sec" style="padding-top:0" id="contact">
   <div class="wrap">
     <div class="book" data-rv>
       <div>

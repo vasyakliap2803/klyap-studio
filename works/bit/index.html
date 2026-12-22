@@ -12,9 +12,10 @@
   <link rel="stylesheet" href="css/reset.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="v-hero-split v-nav-bar v-offer-list v-about-over v-gal-strip v-steps-cards v-rv-slider v-faq-center v-book-full v-ft-cols v-marq-off v-order-a">
 <div class="progress" data-progress></div>
 <header class="hd" data-hd>
+<div class="hd__bar"><div class="wrap"><span>Kounicova 20, 602 00 Brno</span><span>Po–Pá 9:00–19:00, So 10:00–14:00</span><a href="tel:+420555541020">+420 555 541 020</a></div></div>
   <div class="wrap hd__in">
     <a href="#top" class="logo" aria-label="IT servis Bit"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="3" width="15" height="15" rx="3" fill="#3dff8a"/><rect x="22" y="3" width="15" height="15" rx="8" fill="currentColor"/><rect x="3" y="22" width="15" height="15" rx="8" fill="currentColor"/><rect x="22" y="22" width="15" height="15" rx="3" fill="#3dff8a"/></svg><span>IT servis Bit</span></a>
     <nav class="nav" aria-label="Menu">
@@ -26,10 +27,8 @@
 </header>
 
 <main>
-<section class="hero" id="top"><div class="hero__bg" data-tilt><img src="img/hero.jpg" alt="Oprava notebooku" fetchpriority="high"></div><div class="wrap">
-<p class="eyebrow" data-in style="--i:60ms">Diagnostika zdarma</p><h1><span class="ln"><span style="--i:120ms">Opraveno</span></span><span class="ln"><span style="--i:230ms"><em>do</em> zítřka.</span></span></h1><div class="hero__row"><p class="lead" data-in style="--i:420ms">Notebooky, počítače a telefony opravujeme většinou do 24 hodin. Záchrana dat, upgrady a IT správa pro malé firmy.</p><div class="hero__btns" data-in style="--i:540ms"><a href="#contact" class="btn">Objednat opravu <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#offer" class="btn btn--ghost">Ceník</a></div></div></div></section>
-
-<div class="marq" aria-hidden="true"><div class="marq__t"><span>Notebooky</span><span>Telefony</span><span>Záchrana dat</span><span>Upgrady SSD</span><span>IT pro firmy</span></div><div class="marq__t"><span>Notebooky</span><span>Telefony</span><span>Záchrana dat</span><span>Upgrady SSD</span><span>IT pro firmy</span></div></div>
+<section class="hero hx hx--split" id="top"><div class="hx__txt"><div><p class="eyebrow" data-in style="--i:60ms">Diagnostika zdarma</p><h1><span class="ln"><span style="--i:120ms">Opraveno</span></span><span class="ln"><span style="--i:230ms"><em>do</em> zítřka.</span></span></h1><p class="lead" data-in style="--i:420ms">Notebooky, počítače a telefony opravujeme většinou do 24 hodin. Záchrana dat, upgrady a IT správa pro malé firmy.</p><div class="hero__btns" data-in style="--i:540ms"><a href="#contact" class="btn">Objednat opravu <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#offer" class="btn btn--ghost">Ceník</a></div><div class="hx__mini" data-in style="--i:660ms"><div><b>24 h</b><span>běžná oprava</span></div><div><b>11 000</b><span>opravených zařízení</span></div></div></div></div>
+<div class="hx__media" data-in style="--i:200ms"><img src="img/hero.jpg" alt="Oprava notebooku" fetchpriority="high" data-tilt><div class="hx__chip"><b>6 měs.</b><span>záruka</span></div></div></section>
 
 <section class="sec" id="offer">
   <div class="wrap">
@@ -39,7 +38,7 @@
   </div>
 </section>
 
-<section class="sec" id="about" style="padding-top:0">
+<section class="sec" style="padding-top:0" id="about">
   <div class="wrap about">
     <div class="about__media" data-rv><img src="img/about.jpg" alt="Servis počítačů" loading="lazy"><div class="about__badge"><b>Data v bezpečí</b>vaše soubory nikdy neopouštějí servis</div></div>
     <div><p class="eyebrow">O nás</p><h2 data-rv>Technici, kteří <em>vysvětlí</em></h2><p data-rv>Bit založili dva studenti VUT, kteří opravovali počítače spolužákům. Dnes máme servis v centru Brna a staráme se o IT 60 firem.</p><ul class="points" data-rv><li>Diagnostika zdarma</li><li>Cena předem, bez překvapení</li><li>Svoz a rozvoz po Brně</li></ul><div class="stats" data-rv><div><b data-count="24 h">24 h</b><span>běžná oprava</span></div><div><b data-count="11 000">11 000</b><span>opravených zařízení</span></div><div><b data-count="6 měs.">6 měs.</b><span>záruka</span></div></div></div>
@@ -50,14 +49,14 @@
   <div class="wrap"><div class="gal"><a href="img/p4.jpg" data-zoom data-rv><img src="img/p4.jpg" alt="Nářadí na opravy" loading="lazy"></a><a href="img/p5.jpg" data-zoom data-rv><img src="img/p5.jpg" alt="Procesor zblízka" loading="lazy"></a><a href="img/p6.jpg" data-zoom data-rv><img src="img/p6.jpg" alt="Pracovní stůl technika" loading="lazy"></a><a href="img/p2.jpg" data-zoom data-rv><img src="img/p2.jpg" alt="Technik opravuje telefon" loading="lazy"></a></div></div>
 </section>
 
-<section class="sec" id="steps" style="padding-top:0">
+<section class="sec" style="padding-top:0" id="steps">
   <div class="wrap">
     <div class="head"><div><p class="eyebrow">Jak to funguje</p><h2 data-rv>Jak to <em>probíhá</em></h2></div></div>
     <div class="steps"><div class="step" data-rv><h3>Přineste</h3><p>Nebo si zařízení vyzvedneme.</p></div><div class="step" data-rv><h3>Diagnostika</h3><p>Zdarma do 2 hodin.</p></div><div class="step" data-rv><h3>Oprava</h3><p>Po vašem schválení ceny.</p></div><div class="step" data-rv><h3>Převzetí</h3><p>Se zárukou 6 měsíců.</p></div></div>
   </div>
 </section>
 
-<section class="sec" id="reviews" style="padding-top:0">
+<section class="sec" style="padding-top:0" id="reviews">
   <div class="wrap">
     <p class="eyebrow">Recenze</p>
     <div class="rvs"><div class="rvs__t" data-slides><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Zachránili mi data z rozbitého disku, včetně fotek dětí. Děkuju!”</blockquote><cite><i>A</i><span><b>Alena Moravcová</b><small>zákaznice</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“SSD upgrade a notebook je jako nový. Rychlé a levné.”</blockquote><cite><i>F</i><span><b>Filip Šebesta</b><small>student</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Starají se o IT naší kanceláře. Spolehliví a rychlí.”</blockquote><cite><i>I</i><span><b>Ing. Pavla Kubíčková</b><small>jednatelka</small></span></cite></figure></div></div>
@@ -65,14 +64,14 @@
   </div>
 </section>
 
-<section class="sec" id="faq" style="padding-top:0">
+<section class="sec" style="padding-top:0" id="faq">
   <div class="wrap faqw">
     <div><p class="eyebrow">Časté dotazy</p><h2 data-rv>Časté <em>dotazy</em></h2><p class="lead">Nenašli jste odpověď? Napište nám, odpovídáme rychle.</p></div>
     <div class="faq"><details><summary>Jak dlouho oprava trvá?<i aria-hidden="true"></i></summary><p>Většina oprav do 24 hodin.</p></details><details><summary>Co když se oprava nevyplatí?<i aria-hidden="true"></i></summary><p>Řekneme vám to rovnou a diagnostika je zdarma.</p></details><details><summary>Opravujete Macy?<i aria-hidden="true"></i></summary><p>Ano, MacBooky i iMacy.</p></details><details><summary>Máte zápůjčku?<i aria-hidden="true"></i></summary><p>Pro firmy zapůjčíme náhradní notebook.</p></details></div>
   </div>
 </section>
 
-<section class="sec" id="contact" style="padding-top:0">
+<section class="sec" style="padding-top:0" id="contact">
   <div class="wrap">
     <div class="book" data-rv>
       <div>
@@ -102,8 +101,13 @@
 
 <footer class="ft">
   <div class="wrap">
-    <div class="ft__big" aria-hidden="true">IT servis Bit</div>
-    <div class="ft__row"><span>© <span data-year>2026</span> IT servis Bit · Brno. Všechna práva vyhrazena.</span><nav><a href="#offer">Ceník</a><a href="#faq">Časté dotazy</a><a href="#top">Nahoru ↑</a></nav></div>
+    <div class="ftc">
+      <div><a href="#top" class="logo"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="3" width="15" height="15" rx="3" fill="#3dff8a"/><rect x="22" y="3" width="15" height="15" rx="8" fill="currentColor"/><rect x="3" y="22" width="15" height="15" rx="8" fill="currentColor"/><rect x="22" y="22" width="15" height="15" rx="3" fill="#3dff8a"/></svg><span>IT servis Bit</span></a><p>Opravy notebooků, počítačů a telefonů, záchrana dat a IT správa pro firmy v Brně. Diagnostika zdarma.</p></div>
+      <div><h4>Menu</h4><ul><li><a href="#offer">Ceník</a></li><li><a href="#about">O nás</a></li><li><a href="#reviews">Recenze</a></li><li><a href="#faq">Časté dotazy</a></li></ul></div>
+      <div><h4>Kontakt</h4><ul><li><a href="tel:+420555541020">+420 555 541 020</a></li><li><a href="mailto:servis@itbit.cz">servis@itbit.cz</a></li><li>Kounicova 20, 602 00 Brno</li></ul></div>
+      <div><h4>Otevírací doba</h4><ul><li>Po–Pá 9:00–19:00, So 10:00–14:00</li></ul></div>
+    </div>
+    <div class="ft__row"><span>© <span data-year>2026</span> IT servis Bit · Brno. Všechna práva vyhrazena.</span><nav><a href="#top">Nahoru ↑</a></nav></div>
   </div>
 </footer>
 

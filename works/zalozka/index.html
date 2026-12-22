@@ -12,9 +12,10 @@
   <link rel="stylesheet" href="css/reset.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="v-hero-frame v-nav-base v-offer-rows v-about-right v-gal-strip v-steps-line v-rv-grid v-faq-split v-book-full v-ft-cols v-marq-on v-order-a">
 <div class="progress" data-progress></div>
 <header class="hd" data-hd>
+
   <div class="wrap hd__in">
     <a href="#top" class="logo" aria-label="Knihkupectví Záložka"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="10" fill="#bce784"/><path d="M12 28 28 12" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg><span>Knihkupectví Záložka</span></a>
     <nav class="nav" aria-label="Menu">
@@ -26,14 +27,9 @@
 </header>
 
 <main>
-<section class="hero" id="top"><div class="wrap hero__g">
-<div><p class="eyebrow" data-in style="--i:60ms">Letná · Praha 7</p><h1><span class="ln"><span style="--i:120ms">Knihy,</span></span><span class="ln"><span style="--i:230ms">káva a</span></span><span class="ln"><span style="--i:340ms"><em>klid</em></span></span></h1><p class="lead" data-in style="--i:420ms">Nezávislé knihkupectví s 12 000 tituly, kavárnou a křesly, ze kterých se nechce vstávat. Rezervujte si knihu a vyzvedněte do 24 hodin.</p><div class="hero__btns" data-in style="--i:540ms"><a href="#contact" class="btn">Rezervovat knihu <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#offer" class="btn btn--ghost">Tipy knihkupců</a></div></div>
-<div class="hero__wrapm" data-in style="--i:300ms"><div class="hero__media" data-tilt><img src="img/hero.jpg" alt="Regály s knihami" fetchpriority="high"></div>
-<div class="sticker"><div>12 000<small>titulů</small></div></div></div>
-</div></section>
-
+<section class="hero hx hx--frame" id="top"><div class="hx__frame"><img src="img/hero.jpg" alt="Regály s knihami" fetchpriority="high" data-tilt><div class="hx__chip"><b>12 000</b><span>titulů</span></div>
+<div class="hx__panel"><p class="eyebrow" data-in style="--i:60ms">Letná · Praha 7</p><h1><span class="ln"><span style="--i:120ms">Knihy,</span></span><span class="ln"><span style="--i:230ms">káva a</span></span><span class="ln"><span style="--i:340ms"><em>klid</em></span></span></h1><p class="lead" data-in style="--i:420ms">Nezávislé knihkupectví s 12 000 tituly, kavárnou a křesly, ze kterých se nechce vstávat. Rezervujte si knihu a vyzvedněte do 24 hodin.</p><div class="hero__btns" data-in style="--i:540ms"><a href="#contact" class="btn">Rezervovat knihu <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#offer" class="btn btn--ghost">Tipy knihkupců</a></div></div></div></section>
 <div class="marq" aria-hidden="true"><div class="marq__t"><span>Beletrie</span><span>Dětské knihy</span><span>Komiksy</span><span>Poezie</span><span>Autorská čtení</span></div><div class="marq__t"><span>Beletrie</span><span>Dětské knihy</span><span>Komiksy</span><span>Poezie</span><span>Autorská čtení</span></div></div>
-
 <section class="sec" id="offer">
   <div class="wrap">
     <div class="head"><div><p class="eyebrow">Tipy</p><h2 data-rv>Tipy <em>knihkupců</em></h2></div><p class="lead" data-rv>Klikněte na + a rezervujte si knihu nebo akci.</p></div>
@@ -42,7 +38,7 @@
   </div>
 </section>
 
-<section class="sec" id="about" style="padding-top:0">
+<section class="sec" style="padding-top:0" id="about">
   <div class="wrap about">
     <div class="about__media" data-rv><img src="img/about.jpg" alt="Interiér knihkupectví" loading="lazy"><div class="about__badge"><b>Čtenářský klub</b>každé první úterý v měsíci</div></div>
     <div><p class="eyebrow">O nás</p><h2 data-rv>Místo pro <em>čtenáře</em></h2><p data-rv>Záložku jsme otevřeli v bývalé galanterii. Chtěli jsme knihkupectví, kde se nespěchá, kde vám poradí člověk, ne algoritmus, a kde se dá číst u kávy.</p><ul class="points" data-rv><li>Objednáme jakoukoli knihu do 24 hodin</li><li>Dárkové balení zdarma</li><li>Dětský koutek s polštáři</li></ul><div class="stats" data-rv><div><b data-count="12 000">12 000</b><span>titulů</span></div><div><b data-count="48">48</b><span>akcí ročně</span></div><div><b data-count="24 h">24 h</b><span>objednávka knihy</span></div></div></div>
@@ -53,29 +49,28 @@
   <div class="wrap"><div class="gal"><a href="img/p4.jpg" data-zoom data-rv><img src="img/p4.jpg" alt="Kavárna v knihkupectví" loading="lazy"></a><a href="img/p5.jpg" data-zoom data-rv><img src="img/p5.jpg" alt="Otevřená kniha" loading="lazy"></a><a href="img/p6.jpg" data-zoom data-rv><img src="img/p6.jpg" alt="Hromádka knih" loading="lazy"></a><a href="img/p2.jpg" data-zoom data-rv><img src="img/p2.jpg" alt="Čtení v křesle" loading="lazy"></a></div></div>
 </section>
 
-<section class="sec" id="steps" style="padding-top:0">
+<section class="sec" style="padding-top:0" id="steps">
   <div class="wrap">
     <div class="head"><div><p class="eyebrow">Jak to funguje</p><h2 data-rv>Rezervace <em>knihy</em></h2></div></div>
     <div class="steps"><div class="step" data-rv><h3>Vyberte</h3><p>Klikněte na + nebo napište titul.</p></div><div class="step" data-rv><h3>Rezervace</h3><p>Knihu odložíme na 3 dny.</p></div><div class="step" data-rv><h3>Vyzvednutí</h3><p>Osobně, ideálně s kávou.</p></div><div class="step" data-rv><h3>Čtení</h3><p>Pak přijďte na klub.</p></div></div>
   </div>
 </section>
 
-<section class="sec" id="reviews" style="padding-top:0">
+<section class="sec" style="padding-top:0" id="reviews">
   <div class="wrap">
     <p class="eyebrow">Recenze</p>
-    <div class="rvs"><div class="rvs__t" data-slides><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Nejhezčí knihkupectví v Praze. Knihkupci mají skvělý vkus.”</blockquote><cite><i>Z</i><span><b>Zuzana Holá</b><small>čtenářka</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Čtenářský klub je můj oblíbený večer v měsíci.”</blockquote><cite><i>V</i><span><b>Vojtěch Šafránek</b><small>člen klubu</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Objednali mi vzácnou knihu za den. Neuvěřitelné.”</blockquote><cite><i>I</i><span><b>Irena Doubravová</b><small>zákaznice</small></span></cite></figure></div></div>
-    <div class="rvs__nav"><button type="button" data-prev aria-label="Předchozí"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button type="button" data-next aria-label="Další"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><div class="dots" data-dots></div></div>
+    <div class="rvg"><figure class="rv" data-rv><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Nejhezčí knihkupectví v Praze. Knihkupci mají skvělý vkus.”</blockquote><cite><i>Z</i><span><b>Zuzana Holá</b><small>čtenářka</small></span></cite></figure><figure class="rv" data-rv><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Čtenářský klub je můj oblíbený večer v měsíci.”</blockquote><cite><i>V</i><span><b>Vojtěch Šafránek</b><small>člen klubu</small></span></cite></figure><figure class="rv" data-rv><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Objednali mi vzácnou knihu za den. Neuvěřitelné.”</blockquote><cite><i>I</i><span><b>Irena Doubravová</b><small>zákaznice</small></span></cite></figure></div>
   </div>
 </section>
 
-<section class="sec" id="faq" style="padding-top:0">
+<section class="sec" style="padding-top:0" id="faq">
   <div class="wrap faqw">
     <div><p class="eyebrow">Časté dotazy</p><h2 data-rv>Časté <em>dotazy</em></h2><p class="lead">Nenašli jste odpověď? Napište nám, odpovídáme rychle.</p></div>
     <div class="faq"><details><summary>Můžu si knihu objednat?<i aria-hidden="true"></i></summary><p>Ano, jakoukoli dostupnou knihu do 24 hodin.</p></details><details><summary>Posíláte knihy?<i aria-hidden="true"></i></summary><p>Ano, Zásilkovnou po celé ČR.</p></details><details><summary>Lze u vás uspořádat křest?<i aria-hidden="true"></i></summary><p>Ano, pro autory i nakladatele.</p></details><details><summary>Máte dárkové poukazy?<i aria-hidden="true"></i></summary><p>Ano, na libovolnou částku.</p></details></div>
   </div>
 </section>
 
-<section class="sec" id="contact" style="padding-top:0">
+<section class="sec" style="padding-top:0" id="contact">
   <div class="wrap">
     <div class="book" data-rv>
       <div>
@@ -105,8 +100,13 @@
 
 <footer class="ft">
   <div class="wrap">
-    <div class="ft__big" aria-hidden="true">Knihkupectví Záložka</div>
-    <div class="ft__row"><span>© <span data-year>2026</span> Knihkupectví Záložka · Praha. Všechna práva vyhrazena.</span><nav><a href="#offer">Tipy</a><a href="#faq">Časté dotazy</a><a href="#top">Nahoru ↑</a></nav></div>
+    <div class="ftc">
+      <div><a href="#top" class="logo"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="10" fill="#bce784"/><path d="M12 28 28 12" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg><span>Knihkupectví Záložka</span></a><p>Nezávislé knihkupectví s kavárnou na Letné. Knihy, čtenářský klub, autorská čtení a rezervace knih.</p></div>
+      <div><h4>Menu</h4><ul><li><a href="#offer">Tipy</a></li><li><a href="#about">O nás</a></li><li><a href="#reviews">Recenze</a></li><li><a href="#faq">Časté dotazy</a></li></ul></div>
+      <div><h4>Kontakt</h4><ul><li><a href="tel:+420555233012">+420 555 233 012</a></li><li><a href="mailto:knihy@zalozka.cz">knihy@zalozka.cz</a></li><li>Milady Horákové 12, 170 00 Praha 7</li></ul></div>
+      <div><h4>Otevírací doba</h4><ul><li>Po–So 9:00–20:00, Ne 10:00–18:00</li></ul></div>
+    </div>
+    <div class="ft__row"><span>© <span data-year>2026</span> Knihkupectví Záložka · Praha. Všechna práva vyhrazena.</span><nav><a href="#top">Nahoru ↑</a></nav></div>
   </div>
 </footer>
 
