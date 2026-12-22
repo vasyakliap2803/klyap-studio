@@ -5,8 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Klyap Studio — сайти для бізнесу під ключ</title>
 <!-- ДОМЕН: заміни https://vasyakliap2803.github.io/klyap-studio/ на свій справжній домен тут, у sitemap.xml і robots.txt -->
-<meta name="description" content="Klyap Studio робить лендінги, сайти-візитки й інтернет-магазини під ключ. Фіксована ціна до старту, лендінг від 350 €, запуск за 7 днів. 25 робіт у портфоліо.">
+<meta name="description" content="Klyap Studio робить лендінги, сайти-візитки й інтернет-магазини під ключ. Фіксована ціна до старту, лендінг від 350 €, запуск за 7 днів. 75 робіт у портфоліо.">
 <link rel="canonical" href="https://vasyakliap2803.github.io/klyap-studio/">
+<link rel="alternate" hreflang="uk" href="https://vasyakliap2803.github.io/klyap-studio/">
+<link rel="alternate" hreflang="cs" href="https://vasyakliap2803.github.io/klyap-studio/cs/">
 <meta name="theme-color" content="#0b0b0c">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0b0c'/%3E%3Ctext x='16' y='22.5' text-anchor='middle' font-family='Arial' font-weight='800' font-size='19' fill='%23f3f3f1'%3EK%3C/text%3E%3C/svg%3E">
 <meta property="og:type" content="website">
@@ -42,7 +44,7 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX',{anonymize_ip:true});</script>
 -->
 
-<meta name="claude:search" content="Темна преміальна версія. Портфоліо веб-студії Klyap Studio: сайти для бізнесу під ключ. Зрозумілий перший екран із заголовком і кнопкою зв'язку, одразу під ним 25 робіт із фільтрами за нішами, далі послуги з цінами, калькулятор вартості сайту, кроки роботи та контакти. Майже чорний фон, великі заголовки, що виїжджають при завантаженні, світловий відблиск за курсором, бігучий рядок ніш, роботи світлими плитками, блоки збираються з мяких форм при прокрутці, світлий фінальний блок і великий футер.">
+<meta name="claude:search" content="Темна преміальна версія. Портфоліо веб-студії Klyap Studio: сайти для бізнесу під ключ. Зрозумілий перший екран із заголовком і кнопкою зв'язку, одразу під ним 75 робіт із фільтрами за нішами, далі послуги з цінами, калькулятор вартості сайту, кроки роботи та контакти. Майже чорний фон, великі заголовки, що виїжджають при завантаженні, світловий відблиск за курсором, бігучий рядок ніш, роботи світлими плитками, блоки збираються з мяких форм при прокрутці, світлий фінальний блок і великий футер.">
 <script>document.documentElement.classList.add('js');window.LOCAL_WORKS=1</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -352,12 +354,28 @@ html.fxon .fx.on>*{opacity:1;transform:none}
 .fab svg{width:22px;height:22px}
 .fab.on{transform:none}
 @media(max-width:760px){.fab{display:inline-flex}footer.ft{padding-bottom:70px}}
+.wrows{display:grid;gap:46px}
+.wrow[hidden],.work[hidden]{display:none!important}
+.wrow-h{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:16px}
+.wrow-h h3{font-size:clamp(22px,2.4vw,30px);letter-spacing:-.02em}
+.wrow-h h3 b{font-weight:600;opacity:.45;margin-left:10px;font-size:.62em}
+.wrow-nav{display:flex;gap:8px}
+.wbtn{width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.06);color:var(--ink);font:700 18px Manrope,sans-serif;cursor:pointer;box-shadow:inset 0 0 0 1px rgba(255,255,255,.16);transition:background .2s,color .2s,opacity .2s}
+.wbtn:hover:not(:disabled){background:#fff;color:#0b0b0c}.wbtn:disabled{opacity:.3;cursor:default}
+.wtrack{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:8px 2px 26px;margin:-8px -2px 0;overscroll-behavior-x:contain}
+.wtrack::-webkit-scrollbar{display:none}
+.wtrack .work{flex:0 0 calc((100% - 40px)/3);scroll-snap-align:start}
+@media(max-width:1000px){.wtrack .work{flex-basis:calc((100% - 20px)/2)}}
+@media(max-width:760px){.wtrack .work{flex-basis:84%}.wbtn{width:40px;height:40px}.wrows{gap:36px}}
+.lng{margin-left:18px;font-weight:700;font-size:14px;padding:8px 12px;border-radius:99px;box-shadow:inset 0 0 0 1px rgba(127,127,127,.35);line-height:1;white-space:nowrap}.lng:hover{box-shadow:inset 0 0 0 1px currentColor}nav .lng+.btn{margin-left:12px}
+@media(max-width:760px){nav .lng{margin-left:auto}nav .lng+.btn{margin-left:10px}}
 </style>
 </head>
 <body>
 <nav id="nav"><div class="wrap">
  <a class="logo" href="#hero"><i>K</i>Klyap <span>Studio</span></a>
  <div class="links"><a href="#works">Роботи</a><a href="#services">Послуги</a><a href="#calc">Калькулятор</a><a href="#process">Як працюємо</a></div>
+ <a class="lng" href="cs/" hreflang="cs" lang="cs" title="Česká verze">CZ</a>
  <a class="btn" href="https://t.me/vasya_kliap_03" target="_blank" rel="noopener">Написати</a>
 </div></nav>
 
@@ -366,9 +384,9 @@ html.fxon .fx.on>*{opacity:1;transform:none}
  <div>
   <span class="label"><b></b>Приймаю нові проєкти</span>
   <h1><span class="w"><span>Сайти</span></span> <span class="w"><span>для</span></span> <span class="w"><span>бізнесу</span></span> <em><span class="w"><span>під</span></span> <span class="w"><span>ключ</span></span></em></h1>
-  <p class="sub">Лендінги, сайти-візитки й інтернет-магазини, які приводять клієнтів. Фіксована ціна до старту, ви бачите прогрес щодня, а сайт ідеально працює на телефоні.</p>
+  <p class="sub">Лендінги, сайти-візитки й інтернет-магазини, з яких клієнтам легко написати або замовити. Фіксована ціна до старту, ви бачите прогрес щодня, а сайт ідеально працює на телефоні.</p>
   <div class="cta"><a class="btn" href="https://t.me/vasya_kliap_03" target="_blank" rel="noopener">Обговорити проєкт <span class="ar">→</span></a><a class="btn ghost" href="#works">Переглянути роботи</a></div>
-  <div class="facts"><div><b>25</b><span>сайтів у портфоліо</span></div><div><b>від 350 €</b><span>лендінг під ключ</span></div><div><b>7 днів</b><span>до запуску</span></div></div>
+  <div class="facts"><div><b>75</b><span>сайтів у портфоліо</span></div><div><b>від 350 €</b><span>лендінг під ключ</span></div><div><b>7 днів</b><span>до запуску</span></div></div>
  </div>
  <div class="me">
   <!-- ФОТО: щоб замінити, поклади нове фото поруч із index.html як photo.jpg -->
@@ -380,11 +398,9 @@ html.fxon .fx.on>*{opacity:1;transform:none}
 <div class="mq" aria-hidden="true"><div><span>Кав'ярні</span><span>Піцерії</span><span>Барбершопи</span><span>Клініки</span><span>Готелі</span><span>Магазини</span><span>Юристи</span><span>Квіти</span><span>Ресторани</span><span>Агро</span></div><div><span>Кав'ярні</span><span>Піцерії</span><span>Барбершопи</span><span>Клініки</span><span>Готелі</span><span>Магазини</span><span>Юристи</span><span>Квіти</span><span>Ресторани</span><span>Агро</span></div></div>
 
 <section id="works"><div class="wrap">
- <div class="head"><h2>Роботи</h2><p id="wkp">75 сайтів для різних ніш: українською, англійською і чеською. Натисніть на будь-який і погортайте його просто тут, як на комп'ютері або як на телефоні.</p></div>
- <div class="filters" id="flt" role="group" aria-label="Фільтр робіт за нішею"></div>
- <div class="filters" id="fltl" role="group" aria-label="Фільтр робіт за мовою" style="margin-top:10px"></div>
- <div class="works" id="wk"></div>
- <div style="text-align:center;margin-top:34px"><button class="btn ghost" type="button" id="wkmore">Показати ще <b></b></button></div>
+ <div class="head"><h2>Роботи</h2><p id="wkp">75 сайтів для різних ніш: українською, англійською і чеською. Кожну нішу гортайте вбік, а сайт відкривайте просто тут, як на комп'ютері або як на телефоні.</p></div>
+ <div class="filters" id="fltl" role="group" aria-label="Фільтр робіт за мовою"></div>
+ <div class="wrows" id="wk"></div>
  <p class="note">Це концепт-сайти для вигаданих бізнесів, зроблені, щоб показати рівень роботи.</p>
 </div></section>
 
@@ -440,7 +456,7 @@ html.fxon .fx.on>*{opacity:1;transform:none}
 </main>
 <footer class="ft"><div class="wrap">
  <div class="ft-top">
-  <div><h3>Сайти, які працюють на бізнес. <span>Без шаблонів і сюрпризів у ціні.</span></h3></div>
+  <div><h3>Сайти, з яких легко написати або замовити. <span>Без шаблонів і сюрпризів у ціні.</span></h3></div>
   <div><h4>Розділи</h4><ul><li><a href="#works">Роботи</a></li><li><a href="#services">Послуги</a></li><li><a href="#calc">Калькулятор</a></li><li><a href="#process">Як працюємо</a></li></ul></div>
   <div><h4>Зв'язок</h4><ul><li><a href="https://t.me/vasya_kliap_03" target="_blank" rel="noopener">Telegram</a></li><li><a href="mailto:vasyakliap@gmail.com">vasyakliap@gmail.com</a></li></ul></div>
   <div><button class="up" id="up" type="button" aria-label="Нагору">↑</button></div>
@@ -468,14 +484,16 @@ const works=[["coffee","Кав'ярня «Пінка»","food","Кав'ярня 
 works.forEach(w=>{if(!w[4])w[4]="uk"});
 const LANGS={uk:"Українською",en:"Англійською",cs:"Чеською"},LS={uk:"UA",en:"EN",cs:"CZ"};
 const AU={coffee:'Rri5u5SwSCLAqG9nERzzbe',pizzeria:'Nk3F9yLuD9CtybzUhapih1',barbershop:'Li6k7JASp5TAnrjeFKcUyS',cleaning:'TQVNEnrkeQSJH8ZHmGYK64',kitsune:'WMXdvBgEJb6Dn8SfyY7ut6',tamada:'VAyxL3kG6k9wm3jC9PkzF5',krykhta:'LjgADVGpfgvNsuzUotryXB',borsuk:'A4QVQJgZZPvjS5QBaDJYvi','pink-pepper':'J1gL48mSSQsSXBaEpSzxCj',dentique:'XnzFNqRZXyz3hcMJ3Tx12U','holka-13':'VWQ5HS18dGj7BiZPzLT6cZ',tysha:'2f3b7i9XCt98nu2wTrCy17',ironhive:'WMZHZLGKYvaWp5mcHYyaFm',lapadoc:'9nEhhdv15WV1efYgs68mkd',oberty:'T3X13Q6J9f3YL2PfW7TkMr',vidves:'4voUkvboHQTG8pnickmtM8','zelena-khvylia':'HBnfbnYRnK6LbQvF2Ptxjv',speakeasy:'3HQH88zDqPHXrcNQgCxXKZ',svitlotin:'VV5utxhrkRDQEthfuybHXK',agrolink:'1D6VDUH7TUkaKq3HLZFVDu',verdikt:'7EMM3m4HhfpMvPQrJMVi1n',kvadratura:'2krgNnLSZjfFKgQ3Kmz8fB',halepa:'1gwrLwQbwiE622cjbQRvMh','buton-buro':'8YxBV5rJijF9N6HarwA6Fg',smereka:'Rz8oXMVzerrirmb7cM9PCs'},EMB=!!window.LOCAL_WORKS,AL=id=>'https://claude.ai/artifact/'+AU[id];
-$('#wk').innerHTML=EMB?works.map((w,i)=>`<article class="card work m" data-f="#fffdf9" data-r="26" data-cat="${w[2]}" data-lang="${w[4]}"><button class="thumb" type="button" data-open="${i}" aria-label="Переглянути ${w[1]}"><img loading="lazy" src="thumbs/${w[0]}.jpg" alt="${w[1]}: головна сторінка сайту"><span class="eye">Переглянути</span></button><div class="meta"><h3>${w[1]}</h3><span class="tag">${CATS[w[2]]} · ${LS[w[4]]}</span><p>${w[3]}</p></div><div class="wa"><button class="btn ink" type="button" data-open="${i}">Переглянути</button></div></article>`).join(''):works.map((w,i)=>`<article class="card work m" data-f="#fffdf9" data-r="26" data-cat="${w[2]}" data-lang="${w[4]}"><a class="thumb" href="${AL(w[0])}" target="_blank" rel="noopener" aria-label="Відкрити ${w[1]}"><img loading="lazy" src="thumbs/${w[0]}.jpg" alt="${w[1]}: головна сторінка сайту"><span class="eye">Відкрити ↗</span></a><div class="meta"><h3>${w[1]}</h3><span class="tag">${CATS[w[2]]} · ${LS[w[4]]}</span><p>${w[3]}</p></div><div class="wa"><a class="btn ink" href="${AL(w[0])}" target="_blank" rel="noopener">Відкрити сайт ↗</a></div></article>`).join('');
-$('#flt').innerHTML=[['all','Усі',works.length],...Object.entries(CATS).map(([k,v])=>[k,v,works.filter(w=>w[2]===k).length])].map(([k,v,n],i)=>`<button class="chipf" type="button" data-c="${k}" aria-pressed="${i?'false':'true'}">${v}<b>${n}</b></button>`).join('');
+const card=(w,i)=>EMB?`<article class="card work m" data-f="#fffdf9" data-r="26" data-cat="${w[2]}" data-lang="${w[4]}"><button class="thumb" type="button" data-open="${i}" aria-label="Переглянути ${w[1]}"><img loading="lazy" src="thumbs/${w[0]}.jpg" alt="${w[1]}: головна сторінка сайту"><span class="eye">Переглянути</span></button><div class="meta"><h3>${w[1]}</h3><span class="tag">${CATS[w[2]]} · ${LS[w[4]]}</span><p>${w[3]}</p></div><div class="wa"><button class="btn ink" type="button" data-open="${i}">Переглянути</button></div></article>`:`<article class="card work m" data-f="#fffdf9" data-r="26" data-cat="${w[2]}" data-lang="${w[4]}"><a class="thumb" href="${AL(w[0])}" target="_blank" rel="noopener" aria-label="Відкрити ${w[1]}"><img loading="lazy" src="thumbs/${w[0]}.jpg" alt="${w[1]}: головна сторінка сайту"><span class="eye">Відкрити ↗</span></a><div class="meta"><h3>${w[1]}</h3><span class="tag">${CATS[w[2]]} · ${LS[w[4]]}</span><p>${w[3]}</p></div><div class="wa"><a class="btn ink" href="${AL(w[0])}" target="_blank" rel="noopener">Відкрити сайт ↗</a></div></article>`;
 $('#fltl').innerHTML=[['all','Усі мови',works.length],...Object.entries(LANGS).map(([k,v])=>[k,v,works.filter(w=>w[4]===k).length])].map(([k,v,n],i)=>`<button class="chipf" type="button" data-l="${k}" aria-pressed="${i?'false':'true'}">${v}<b>${n}</b></button>`).join('');
-let fC='all',fL='all',lim=12;
-function applyF(){let n=0,tot=0;$$('#wk .work').forEach(a=>{const ok=(fC==='all'||a.dataset.cat===fC)&&(fL==='all'||a.dataset.lang===fL);if(ok)tot++;const sh=ok&&n<lim;if(sh)n++;a.style.display=sh?'':'none'});const mb=$('#wkmore');mb.hidden=tot<=lim;mb.querySelector('b').textContent='('+(tot-lim)+')'}
-$('#flt').addEventListener('click',e=>{const b=e.target.closest('.chipf');if(!b)return;$$('#flt .chipf').forEach(x=>x.setAttribute('aria-pressed',x===b));fC=b.dataset.c;lim=12;applyF()});
-$('#fltl').addEventListener('click',e=>{const b=e.target.closest('.chipf');if(!b)return;$$('#fltl .chipf').forEach(x=>x.setAttribute('aria-pressed',x===b));fL=b.dataset.l;lim=12;applyF()});
-$('#wkmore').addEventListener('click',()=>{lim+=12;applyF()});
+$('#wk').innerHTML=Object.entries(CATS).map(([k,v])=>`<div class="wrow" data-cat="${k}"><div class="wrow-h"><h3>${v}<b></b></h3><div class="wrow-nav"><button type="button" class="wbtn" data-dir="-1" aria-label="Назад">←</button><button type="button" class="wbtn" data-dir="1" aria-label="Далі">→</button></div></div><div class="wtrack">${works.map((w,i)=>w[2]===k?card(w,i):'').join('')}</div></div>`).join('');
+let fL='all';
+function navS(r){const t=r.querySelector('.wtrack'),b=r.querySelectorAll('.wbtn');b[0].disabled=t.scrollLeft<4;b[1].disabled=t.scrollLeft+t.clientWidth>=t.scrollWidth-4}
+function applyF(){$$('#wk .wrow').forEach(r=>{let n=0;r.querySelectorAll('.work').forEach(a=>{const ok=fL==='all'||a.dataset.lang===fL;a.hidden=!ok;if(ok)n++});r.hidden=!n;r.querySelector('h3 b').textContent=n;r.querySelector('.wtrack').scrollLeft=0;navS(r)})}
+$('#wk').addEventListener('click',e=>{const b=e.target.closest('.wbtn');if(!b)return;const t=b.closest('.wrow').querySelector('.wtrack'),c=t.querySelector('.work:not([hidden])');t.scrollBy({left:(+b.dataset.dir)*((c?c.offsetWidth:300)+20),behavior:'smooth'})});
+$$('#wk .wtrack').forEach(t=>t.addEventListener('scroll',()=>navS(t.closest('.wrow')),{passive:true}));
+addEventListener('resize',()=>$$('#wk .wrow').forEach(navS));
+$('#fltl').addEventListener('click',e=>{const b=e.target.closest('.chipf');if(!b)return;$$('#fltl .chipf').forEach(x=>x.setAttribute('aria-pressed',x===b));fL=b.dataset.l;applyF()});
 applyF();
 const vw=$('#vw'),vif=$('#vif'),vf=$('#vf');let cur=null,ver='after',lastFocus=null;
 function show(){const u=`works/${cur[0]}/index.html`;vif.src=u;$('#vopen').href=u;$('#vt').textContent=cur[1]}
@@ -534,7 +552,7 @@ $$('.ft-word span').forEach((s,i)=>s.style.transitionDelay=i*70+'ms');
 $('#up').onclick=()=>scrollTo({top:0,behavior:RM?'instant':'smooth'});
 // ---------- living shapes: blocks fly in as soft forms and settle into cards ----------
 {
-const T=$$('#works .work,#services .svc,#calc .cform,#calc .res,#process .step,#contact .final');
+const T=$$('#services .svc,#calc .cform,#calc .res,#process .step,#contact .final');
 T.forEach(el=>{io.unobserve(el);el.classList.remove('m','in');el.style.transitionDelay='';el.classList.add('fx')});
 if(RM){T.forEach(el=>el.classList.add('on'))}else{
 html.classList.add('fxon');
@@ -551,7 +569,7 @@ let vw=innerWidth,vh=innerHeight,docH=1,sc=1;
 function measure(){vw=innerWidth;vh=innerHeight;sc=cl(Math.min(vw,vh)/850,.55,1.25);const y=scrollY;
  for(const s of S){const r=s.el.getBoundingClientRect();s.x=r.left;s.y=r.top+y;s.w=r.width;s.h=r.height;s.hid=r.width===0}docH=document.body.scrollHeight}
 measure();addEventListener('resize',measure);document.fonts&&document.fonts.ready.then(measure);new ResizeObserver(measure).observe(document.body);
-$('#flt').addEventListener('click',()=>requestAnimationFrame(measure));
+$('#fltl').addEventListener('click',()=>requestAnimationFrame(measure));
 let last=performance.now();
 function frame(t){const dt=Math.min(50,t-last);last=t;const y=scrollY,bottom=y>=docH-vh-4;
  for(const s of S){
