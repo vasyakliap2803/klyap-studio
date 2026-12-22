@@ -369,6 +369,10 @@ html.fxon .fx.on>*{opacity:1;transform:none}
 @media(max-width:760px){.wtrack .work{flex-basis:84%}.wbtn{width:40px;height:40px}.wrows{gap:36px}}
 .lng{margin-left:18px;font-weight:700;font-size:14px;padding:8px 12px;border-radius:99px;box-shadow:inset 0 0 0 1px rgba(127,127,127,.35);line-height:1;white-space:nowrap}.lng:hover{box-shadow:inset 0 0 0 1px currentColor}nav .lng+.btn{margin-left:12px}
 @media(max-width:760px){nav .lng{margin-left:auto}nav .lng+.btn{margin-left:10px}}
+.wtrack{overflow-y:hidden;touch-action:pan-x pan-y;-webkit-overflow-scrolling:touch}
+html.js .wtrack .work.m{transform:none!important}
+@media(hover:none){.wtrack .work:hover{transform:none;box-shadow:none}.wtrack .work:hover .thumb img{transform:scale(1.05)}}
+@media(max-width:760px){.wtrack{scroll-snap-type:x proximity}}
 </style>
 </head>
 <body>
