@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tidewater — Oyster &amp; seafood bar in Bristol</title>
+  <meta name="description" content="Fresh oysters, seafood platters and cold white wine on Bristol’s harbourside. Book a table or the raw bar.">
+  <meta name="theme-color" content="#fffdf6">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="progress" data-progress></div>
+<header class="hd" data-hd>
+  <div class="wrap hd__in">
+    <a href="#top" class="logo" aria-label="Tidewater"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2l4.6 12.4L38 20l-13.4 5.6L20 38l-4.6-12.4L2 20l13.4-5.6z" fill="#ffd23f"/></svg><span>Tidewater</span></a>
+    <nav class="nav" aria-label="Menu">
+      <a href="#offer">Menu</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn--sm hd__cta">Book the raw bar <span class="pick-count" data-pick-count>0</span></a>
+    <button class="burger" type="button" data-burger aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="top"><div class="wrap hero__g">
+<div><p class="eyebrow" data-in style="--i:60ms">Harbourside · Bristol</p><h1><span class="ln"><span style="--i:120ms">Shucked</span></span><span class="ln"><span style="--i:230ms"><em>to order.</em></span></span></h1><p class="lead" data-in style="--i:420ms">Oysters from Cornwall and Jersey, crab from Devon and a fridge full of cold muscadet. On the water since 2018.</p><div class="hero__btns" data-in style="--i:540ms"><a href="#contact" class="btn">Book the raw bar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#offer" class="btn btn--ghost">See the menu</a></div></div>
+<div class="hero__wrapm" data-in style="--i:300ms"><div class="hero__media" data-tilt><img src="img/hero.jpg" alt="Fresh oysters on ice" fetchpriority="high"></div>
+<div class="sticker"><div>£1.50<small>oysters Tue 5–7pm</small></div></div></div>
+</div></section>
+
+<div class="marq" aria-hidden="true"><div class="marq__t"><span>Rock oysters</span><span>Devon crab</span><span>Moules frites</span><span>Lobster roll</span><span>Muscadet</span></div><div class="marq__t"><span>Rock oysters</span><span>Devon crab</span><span>Moules frites</span><span>Lobster roll</span><span>Muscadet</span></div></div>
+
+<section class="sec" id="offer">
+  <div class="wrap">
+    <div class="head"><div><p class="eyebrow">Menu</p><h2 data-rv>Today on <em>ice</em></h2></div><p class="lead" data-rv>Our menu changes with the catch. Tap + to note what you want on your table.</p></div>
+    <div class="tabs" role="tablist"><button class="tab" type="button" role="tab" aria-selected="true" data-tab="all">All</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t0">Raw bar</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t1">Plates</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t2">Drinks</button></div>
+    <div class="items"><article class="it it--img" data-item="t0" data-rv><img src="img/p1.jpg" alt="Oysters with lemon" loading="lazy"><div class="it__b"><span class="it__tag">Raw bar</span><h3>Six rock oysters</h3><p>Porthilly, Cornwall. Mignonette, lemon and Tabasco.</p><div class="it__f"><span class="price">£16</span><button class="add" type="button" data-pick="Six rock oysters" aria-pressed="false" aria-label="Add to request: Six rock oysters"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it it--img" data-item="t1" data-rv><img src="img/p2.jpg" alt="Seafood platter" loading="lazy"><div class="it__b"><span class="it__tag">Plates</span><h3>Seafood platter</h3><p>Oysters, crab, prawns, mussels and whelks for two.</p><div class="it__f"><span class="price">£58</span><button class="add" type="button" data-pick="Seafood platter" aria-pressed="false" aria-label="Add to request: Seafood platter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it it--img" data-item="t1" data-rv><img src="img/p3.jpg" alt="Shrimp and seafood" loading="lazy"><div class="it__b"><span class="it__tag">Plates</span><h3>Lobster roll</h3><p>Brioche, brown butter, chives and fries.</p><div class="it__f"><span class="price">£24</span><button class="add" type="button" data-pick="Lobster roll" aria-pressed="false" aria-label="Add to request: Lobster roll"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it" data-item="t1" data-rv><span class="it__tag">Plates</span><h3>Moules frites</h3><p>Cider, shallots, cream and a pile of fries.</p><div class="it__f"><span class="price">£17</span><button class="add" type="button" data-pick="Moules frites" aria-pressed="false" aria-label="Add to request: Moules frites"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article><article class="it" data-item="t0" data-rv><span class="it__tag">Raw bar</span><h3>Scallop crudo</h3><p>Citrus, chilli and olive oil.</p><div class="it__f"><span class="price">£13</span><button class="add" type="button" data-pick="Scallop crudo" aria-pressed="false" aria-label="Add to request: Scallop crudo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article><article class="it" data-item="t2" data-rv><span class="it__tag">Drinks</span><h3>Muscadet, Loire</h3><p>Bone-dry, salty and made for oysters.</p><div class="it__f"><span class="price">£8 / glass</span><button class="add" type="button" data-pick="Muscadet, Loire" aria-pressed="false" aria-label="Add to request: Muscadet, Loire"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article></div>
+  </div>
+</section>
+
+<section class="sec" id="about" style="padding-top:0">
+  <div class="wrap about">
+    <div class="about__media" data-rv><img src="img/about.jpg" alt="Seafood restaurant interior" loading="lazy"><div class="about__badge"><b>Day-boat</b>fish landed in Brixham every morning</div></div>
+    <div><p class="eyebrow">About</p><h2 data-rv>Straight from the <em>coast</em></h2><p data-rv>We buy from five small fisheries in Devon and Cornwall and change the board every day. If it did not swim yesterday, it is not on the menu.</p><ul class="points" data-rv><li>Day-boat fish only</li><li>Sustainable MSC-certified shellfish</li><li>Shucking classes on Sunday afternoons</li></ul><div class="stats" data-rv><div><b data-count="6">6</b><span>oyster varieties</span></div><div><b data-count="24h">24h</b><span>from sea to plate</span></div><div><b data-count="40">40</b><span>seats by the water</span></div></div></div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" aria-label="Gallery">
+  <div class="wrap"><div class="gal"><a href="img/p4.jpg" data-zoom data-rv><img src="img/p4.jpg" alt="Bar by the harbour" loading="lazy"></a><a href="img/p5.jpg" data-zoom data-rv><img src="img/p5.jpg" alt="Grilled fish" loading="lazy"></a><a href="img/p6.jpg" data-zoom data-rv><img src="img/p6.jpg" alt="Glass of white wine" loading="lazy"></a><a href="img/p2.jpg" data-zoom data-rv><img src="img/p2.jpg" alt="Seafood platter" loading="lazy"></a></div></div>
+</section>
+
+<section class="sec" id="steps" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><div><p class="eyebrow">How it works</p><h2 data-rv>How it <em>works</em></h2></div></div>
+    <div class="steps"><div class="step" data-rv><h3>Book</h3><p>Raw bar or a table on the terrace.</p></div><div class="step" data-rv><h3>Pick from the board</h3><p>Ask what came in this morning.</p></div><div class="step" data-rv><h3>Watch the shuck</h3><p>Every oyster opened in front of you.</p></div><div class="step" data-rv><h3>Happy hour</h3><p>Oysters for £1.50 every Tuesday.</p></div></div>
+  </div>
+</section>
+
+<section class="sec" id="reviews" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">Reviews</p>
+    <div class="rvs"><div class="rvs__t" data-slides><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“The freshest oysters in Bristol, full stop. The lobster roll is ridiculous.”</blockquote><cite><i>O</i><span><b>Olivia Hart</b><small>Bristol Foodie</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Sitting on the terrace with a platter and a cold glass is my favourite summer evening.”</blockquote><cite><i>G</i><span><b>George Banks</b><small>Regular</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Staff know everything about every oyster. Proper seafood place.”</blockquote><cite><i>N</i><span><b>Nina Patel</b><small>Chef</small></span></cite></figure></div></div>
+    <div class="rvs__nav"><button type="button" data-prev aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button type="button" data-next aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><div class="dots" data-dots></div></div>
+  </div>
+</section>
+
+<section class="sec" id="faq" style="padding-top:0">
+  <div class="wrap faqw">
+    <div><p class="eyebrow">FAQ</p><h2 data-rv>Good <em>questions</em></h2><p class="lead">Still unsure? Write to us, we reply fast.</p></div>
+    <div class="faq"><details><summary>Are oysters safe all year?<i aria-hidden="true"></i></summary><p>Yes. Our oysters are purified and tested; we follow the season for each variety.</p></details><details><summary>Do you have non-seafood dishes?<i aria-hidden="true"></i></summary><p>Always a vegetarian plate, a steak and a kids’ menu.</p></details><details><summary>Can we book the whole bar?<i aria-hidden="true"></i></summary><p>Yes, for up to 40 guests on Mondays.</p></details><details><summary>Is the terrace covered?<i aria-hidden="true"></i></summary><p>Partly, with heaters from October to April.</p></details></div>
+  </div>
+</section>
+
+<section class="sec" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="book" data-rv>
+      <div>
+        <h2>Grab a <em>spot</em></h2>
+        <p class="lead">Tables are held for 15 minutes. The raw bar seats 8, so book early on weekends.</p>
+        <ul class="info">
+          <li><small>Address</small><span>Wapping Wharf, 3 Gaol Ferry Steps, Bristol BS1 6WP</span></li>
+          <li><small>Phone</small><a href="tel:+441175550318">+44 117 555 0318</a></li>
+          <li><small>Email</small><a href="mailto:ahoy@tidewaterbar.co.uk">ahoy@tidewaterbar.co.uk</a></li>
+          <li><small>Opening hours</small><span>Tue–Sun 12:00–22:30</span></li>
+        </ul>
+      </div>
+      <form class="form" data-form novalidate>
+        <div class="fld"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="fld"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required placeholder="+44 …"></div>
+        <div class="fld"><label for="f-type">Where</label><select id="f-type" name="type"><option>Raw bar</option><option>Terrace</option><option>Inside</option><option>Private event</option></select></div>
+        <div class="fld"><label for="f-date">Preferred date</label><input id="f-date" name="date" type="date"></div>
+        <div class="picked"><b>Your picks</b><span data-picked></span></div>
+        <div class="fld fld--w"><label for="f-msg">Anything we should know?</label><textarea id="f-msg" name="msg"></textarea></div>
+        <button class="btn" type="submit">Send request <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <div class="form__ok" aria-live="polite">Thank you! We will call you back soon.</div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft__big" aria-hidden="true">Tidewater</div>
+    <div class="ft__row"><span>© <span data-year>2026</span> Tidewater · Bristol. All rights reserved.</span><nav><a href="#offer">Menu</a><a href="#faq">FAQ</a><a href="#top">Back to top ↑</a></nav></div>
+  </div>
+</footer>
+
+<div class="lb" data-lb role="dialog" aria-modal="true"><img alt=""></div>
+<div class="toast" data-toast role="status" aria-live="polite"></div>
+<script>window.__T={"sent": "Thanks! We will get back to you within 2 hours.", "check": "Please check the highlighted fields", "added": "Added", "none": "Nothing picked yet — tap + on any item"}</script>
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Optika Ostrá — oční optika v Ostravě</title>
+  <meta name="description" content="Měření zraku, brýle na míru a kontaktní čočky v centru Ostravy. Brýle hotové do 48 hodin.">
+  <meta name="theme-color" content="#f6f7fb">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="progress" data-progress></div>
+<header class="hd" data-hd>
+  <div class="wrap hd__in">
+    <a href="#top" class="logo" aria-label="Optika Ostrá"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#ffd23f"/><circle cx="20" cy="20" r="7" fill="currentColor"/></svg><span>Optika Ostrá</span></a>
+    <nav class="nav" aria-label="Menu">
+      <a href="#offer">Nabídka</a><a href="#about">O nás</a><a href="#reviews">Recenze</a><a href="#faq">Časté dotazy</a><a href="#contact">Kontakt</a>
+    </nav>
+    <a href="#contact" class="btn btn--sm hd__cta">Objednat měření <span class="pick-count" data-pick-count>0</span></a>
+    <button class="burger" type="button" data-burger aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="top"><div class="wrap hero__g">
+<div><p class="eyebrow" data-in style="--i:60ms">Měření zraku zdarma ke brýlím</p><h1><span class="ln"><span style="--i:120ms">Svět je</span></span><span class="ln"><span style="--i:230ms"><em>ostřejší</em></span></span><span class="ln"><span style="--i:340ms">s námi</span></span></h1><p class="lead" data-in style="--i:420ms">Měření zraku optometristou, 600 obrub skladem a brýle hotové do 48 hodin. V centru Ostravy od roku 2010.</p><div class="hero__btns" data-in style="--i:540ms"><a href="#contact" class="btn">Objednat měření <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#offer" class="btn btn--ghost">Nabídka</a></div></div>
+<div class="hero__wrapm" data-in style="--i:300ms"><div class="hero__media" data-tilt><img src="img/hero.jpg" alt="Brýle na stole" fetchpriority="high"></div>
+<div class="sticker"><div>48 h<small>brýle hotové</small></div></div></div>
+</div></section>
+
+<div class="marq" aria-hidden="true"><div class="marq__t"><span>Měření zraku</span><span>Dioptrické brýle</span><span>Sluneční brýle</span><span>Kontaktní čočky</span><span>Dětské brýle</span></div><div class="marq__t"><span>Měření zraku</span><span>Dioptrické brýle</span><span>Sluneční brýle</span><span>Kontaktní čočky</span><span>Dětské brýle</span></div></div>
+
+<section class="sec" id="offer">
+  <div class="wrap">
+    <div class="head"><div><p class="eyebrow">Nabídka</p><h2 data-rv>Co <em>nabízíme</em></h2></div><p class="lead" data-rv>Klikněte na + a přidejte si službu k objednávce.</p></div>
+    <div class="tabs" role="tablist"><button class="tab" type="button" role="tab" aria-selected="true" data-tab="all">Vše</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t0">Měření</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t1">Brýle</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t2">Čočky</button></div>
+    <div class="items"><article class="it it--img" data-item="t0" data-rv><img src="img/p1.jpg" alt="Žena zkouší brýle" loading="lazy"><div class="it__b"><span class="it__tag">Měření</span><h3>Měření zraku</h3><p>Komplexní vyšetření optometristou. 30 min.</p><div class="it__f"><span class="price">490 Kč</span><button class="add" type="button" data-pick="Měření zraku" aria-pressed="false" aria-label="Přidat do poptávky: Měření zraku"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it it--img" data-item="t1" data-rv><img src="img/p2.jpg" alt="Měření zraku" loading="lazy"><div class="it__b"><span class="it__tag">Brýle</span><h3>Brýle komplet</h3><p>Obruba a jednoohniskové čočky s antireflexem.</p><div class="it__f"><span class="price">od 1 990 Kč</span><button class="add" type="button" data-pick="Brýle komplet" aria-pressed="false" aria-label="Přidat do poptávky: Brýle komplet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it it--img" data-item="t1" data-rv><img src="img/p3.jpg" alt="Obruby brýlí" loading="lazy"><div class="it__b"><span class="it__tag">Brýle</span><h3>Progresivní brýle</h3><p>Pro blízko i do dálky v jedněch brýlích.</p><div class="it__f"><span class="price">od 6 900 Kč</span><button class="add" type="button" data-pick="Progresivní brýle" aria-pressed="false" aria-label="Přidat do poptávky: Progresivní brýle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it" data-item="t2" data-rv><span class="it__tag">Čočky</span><h3>Aplikace čoček</h3><p>Měření, nácvik a zkušební čočky.</p><div class="it__f"><span class="price">590 Kč</span><button class="add" type="button" data-pick="Aplikace čoček" aria-pressed="false" aria-label="Přidat do poptávky: Aplikace čoček"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article><article class="it" data-item="t1" data-rv><span class="it__tag">Brýle</span><h3>Sluneční brýle s dioptriemi</h3><p>Polarizační čočky, UV400.</p><div class="it__f"><span class="price">od 2 900 Kč</span><button class="add" type="button" data-pick="Sluneční brýle s dioptriemi" aria-pressed="false" aria-label="Přidat do poptávky: Sluneční brýle s dioptriemi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article><article class="it" data-item="t2" data-rv><span class="it__tag">Čočky</span><h3>Měsíční čočky</h3><p>Balení na 3 měsíce.</p><div class="it__f"><span class="price">od 690 Kč</span><button class="add" type="button" data-pick="Měsíční čočky" aria-pressed="false" aria-label="Přidat do poptávky: Měsíční čočky"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article></div>
+  </div>
+</section>
+
+<section class="sec" id="about" style="padding-top:0">
+  <div class="wrap about">
+    <div class="about__media" data-rv><img src="img/about.jpg" alt="Interiér oční optiky" loading="lazy"><div class="about__badge"><b>Optometrista</b>měří zrak ke každým brýlím</div></div>
+    <div><p class="eyebrow">O nás</p><h2 data-rv>Péče o <em>vaše</em> oči</h2><p data-rv>Optiku Ostrá vede optometristka Ivana Šťastná. Každé brýle seřizujeme na míru a když nebudete spokojeni, předěláme je zdarma.</p><ul class="points" data-rv><li>Měření zdarma k nákupu brýlí</li><li>Garance spokojenosti 30 dní</li><li>Servis a seřízení brýlí zdarma</li></ul><div class="stats" data-rv><div><b data-count="600">600</b><span>obrub skladem</span></div><div><b data-count="48 h">48 h</b><span>výroba brýlí</span></div><div><b data-count="2010">2010</b><span>jsme tu od</span></div></div></div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" aria-label="Galerie">
+  <div class="wrap"><div class="gal"><a href="img/p4.jpg" data-zoom data-rv><img src="img/p4.jpg" alt="Optometrista" loading="lazy"></a><a href="img/p5.jpg" data-zoom data-rv><img src="img/p5.jpg" alt="Sluneční brýle" loading="lazy"></a><a href="img/p6.jpg" data-zoom data-rv><img src="img/p6.jpg" alt="Brýle zblízka" loading="lazy"></a><a href="img/p2.jpg" data-zoom data-rv><img src="img/p2.jpg" alt="Měření zraku" loading="lazy"></a></div></div>
+</section>
+
+<section class="sec" id="steps" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><div><p class="eyebrow">Jak to funguje</p><h2 data-rv>Nové brýle za <em>48 hodin</em></h2></div></div>
+    <div class="steps"><div class="step" data-rv><h3>Měření</h3><p>Vyšetření zraku optometristou.</p></div><div class="step" data-rv><h3>Výběr</h3><p>Obruba z 600 modelů.</p></div><div class="step" data-rv><h3>Výroba</h3><p>Brýle hotové do 48 hodin.</p></div><div class="step" data-rv><h3>Seřízení</h3><p>Brýle sedí jako ulité.</p></div></div>
+  </div>
+</section>
+
+<section class="sec" id="reviews" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">Recenze</p>
+    <div class="rvs"><div class="rvs__t" data-slides><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Profesionální měření a skvělé poradenství při výběru obrub.”</blockquote><cite><i>J</i><span><b>Jitka Kratochvílová</b><small>zákaznice</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Progresivky hotové za dva dny a vidím perfektně.”</blockquote><cite><i>Z</i><span><b>Zdeněk Hájek</b><small>zákazník</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Synovi vybrali odolné dětské brýle a byli moc trpěliví.”</blockquote><cite><i>M</i><span><b>Markéta Urbanová</b><small>maminka</small></span></cite></figure></div></div>
+    <div class="rvs__nav"><button type="button" data-prev aria-label="Předchozí"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button type="button" data-next aria-label="Další"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><div class="dots" data-dots></div></div>
+  </div>
+</section>
+
+<section class="sec" id="faq" style="padding-top:0">
+  <div class="wrap faqw">
+    <div><p class="eyebrow">Časté dotazy</p><h2 data-rv>Časté <em>dotazy</em></h2><p class="lead">Nenašli jste odpověď? Napište nám, odpovídáme rychle.</p></div>
+    <div class="faq"><details><summary>Jak často měřit zrak?<i aria-hidden="true"></i></summary><p>Dospělí jednou za 2 roky, děti každý rok.</p></details><details><summary>Přispívá pojišťovna?<i aria-hidden="true"></i></summary><p>Na dětské brýle ano, zařídíme vše za vás.</p></details><details><summary>Mohu si přinést vlastní obrubu?<i aria-hidden="true"></i></summary><p>Ano, nové čočky zasadíme do vaší obruby.</p></details><details><summary>Opravujete brýle?<i aria-hidden="true"></i></summary><p>Ano, drobné opravy a seřízení zdarma.</p></details></div>
+  </div>
+</section>
+
+<section class="sec" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="book" data-rv>
+      <div>
+        <h2>Objednejte se na <em>měření</em></h2>
+        <p class="lead">Termín potvrdíme SMS do hodiny.</p>
+        <ul class="info">
+          <li><small>Adresa</small><span>Nádražní 18, 702 00 Ostrava</span></li>
+          <li><small>Telefon</small><a href="tel:+420555596018">+420 555 596 018</a></li>
+          <li><small>E-mail</small><a href="mailto:optika@optikaostra.cz">optika@optikaostra.cz</a></li>
+          <li><small>Otevírací doba</small><span>Po–Pá 9:00–18:00, So 9:00–12:00</span></li>
+        </ul>
+      </div>
+      <form class="form" data-form novalidate>
+        <div class="fld"><label for="f-name">Vaše jméno</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="fld"><label for="f-phone">Telefon</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required placeholder="+420 …"></div>
+        <div class="fld"><label for="f-type">Služba</label><select id="f-type" name="type"><option>Měření zraku</option><option>Nové brýle</option><option>Kontaktní čočky</option><option>Dětské brýle</option></select></div>
+        <div class="fld"><label for="f-date">Preferovaný termín</label><input id="f-date" name="date" type="date"></div>
+        <div class="picked"><b>Vybráno</b><span data-picked></span></div>
+        <div class="fld fld--w"><label for="f-msg">Chcete nám něco vzkázat?</label><textarea id="f-msg" name="msg"></textarea></div>
+        <button class="btn" type="submit">Odeslat poptávku <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <div class="form__ok" aria-live="polite">Děkujeme! Brzy se vám ozveme.</div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft__big" aria-hidden="true">Optika Ostrá</div>
+    <div class="ft__row"><span>© <span data-year>2026</span> Optika Ostrá · Ostrava. Všechna práva vyhrazena.</span><nav><a href="#offer">Nabídka</a><a href="#faq">Časté dotazy</a><a href="#top">Nahoru ↑</a></nav></div>
+  </div>
+</footer>
+
+<div class="lb" data-lb role="dialog" aria-modal="true"><img alt=""></div>
+<div class="toast" data-toast role="status" aria-live="polite"></div>
+<script>window.__T={"sent": "Děkujeme! Ozveme se do 2 hodin.", "check": "Zkontrolujte prosím označená pole", "added": "Přidáno", "none": "Zatím nic — klikněte na + u položky"}</script>
+<script src="js/script.js"></script>
+</body>
+</html>

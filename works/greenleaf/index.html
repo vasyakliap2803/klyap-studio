@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Greenleaf — Landscaping in Portland</title>
+  <meta name="description" content="Garden design, planting, lawn care and seasonal maintenance in Portland, Oregon. Free garden consultation.">
+  <meta name="theme-color" content="#f1f2ea">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="progress" data-progress></div>
+<header class="hd" data-hd>
+  <div class="wrap hd__in">
+    <a href="#top" class="logo" aria-label="Greenleaf"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 34C6 14 18 4 36 4c0 20-10 32-30 30z" fill="#3f7d3a"/><path d="M8 32 28 12" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><span>Greenleaf</span></a>
+    <nav class="nav" aria-label="Menu">
+      <a href="#offer">Services</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn--sm hd__cta">Free consultation <span class="pick-count" data-pick-count>0</span></a>
+    <button class="burger" type="button" data-burger aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="top"><div class="wrap hero__g">
+<div><p class="eyebrow" data-in style="--i:60ms">Garden design &amp; care</p><h1><span class="ln"><span style="--i:120ms">Gardens that</span></span><span class="ln"><span style="--i:230ms"><em>grow</em> with you</span></span></h1><p class="lead" data-in style="--i:420ms">Native planting, easy-care lawns and seasonal maintenance for Portland homes. Designed to look good and need less water.</p><div class="hero__btns" data-in style="--i:540ms"><a href="#contact" class="btn">Free consultation <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#offer" class="btn btn--ghost">Our services</a></div><div class="hero__mini" data-in style="--i:660ms"><div><b>480</b><span>gardens designed</span></div><div><b>70%</b><span>native plants</span></div></div></div>
+<div class="hero__wrapm" data-in style="--i:300ms"><svg class="hero__spin" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="c" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><text><textPath href="#c">• Greenleaf • Portland • gardens </textPath></text></svg><div class="hero__media" data-tilt><img src="img/hero.jpg" alt="Lush landscaped garden" fetchpriority="high"></div>
+<div class="hero__chip"><b>480</b><span>gardens designed</span></div></div>
+</div></section>
+
+<div class="marq" aria-hidden="true"><div class="marq__t"><span>Garden design</span><span>Native planting</span><span>Lawn care</span><span>Irrigation</span><span>Seasonal clean-up</span></div><div class="marq__t"><span>Garden design</span><span>Native planting</span><span>Lawn care</span><span>Irrigation</span><span>Seasonal clean-up</span></div></div>
+
+<section class="sec" id="offer">
+  <div class="wrap">
+    <div class="head"><div><p class="eyebrow">Services</p><h2 data-rv>Our <em>services</em></h2></div><p class="lead" data-rv>Every project starts with a free walk through your garden. Tap + to add a service.</p></div>
+    <div class="tabs" role="tablist"><button class="tab" type="button" role="tab" aria-selected="true" data-tab="all">All</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t0">Design</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t1">Care</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t2">Build</button></div>
+    <div class="items"><article class="it it--img" data-item="t0" data-rv><img src="img/p1.jpg" alt="Garden with stone path" loading="lazy"><div class="it__b"><span class="it__tag">Design</span><h3>Garden design</h3><p>Plan, plant list and 3D render of your new garden.</p><div class="it__f"><span class="price">from $900</span><button class="add" type="button" data-pick="Garden design" aria-pressed="false" aria-label="Add to request: Garden design"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it it--img" data-item="t1" data-rv><img src="img/p2.jpg" alt="Fresh mowed lawn" loading="lazy"><div class="it__b"><span class="it__tag">Care</span><h3>Lawn care plan</h3><p>Mowing, edging and feeding every two weeks.</p><div class="it__f"><span class="price">$140/mo</span><button class="add" type="button" data-pick="Lawn care plan" aria-pressed="false" aria-label="Add to request: Lawn care plan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it it--img" data-item="t2" data-rv><img src="img/p3.jpg" alt="Planting seedlings" loading="lazy"><div class="it__b"><span class="it__tag">Build</span><h3>Planting &amp; install</h3><p>Soil prep, plants, mulch and drip irrigation.</p><div class="it__f"><span class="price">from $3,500</span><button class="add" type="button" data-pick="Planting &amp; install" aria-pressed="false" aria-label="Add to request: Planting &amp; install"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it" data-item="t1" data-rv><span class="it__tag">Care</span><h3>Seasonal clean-up</h3><p>Leaves, pruning and beds ready for the season.</p><div class="it__f"><span class="price">from $350</span><button class="add" type="button" data-pick="Seasonal clean-up" aria-pressed="false" aria-label="Add to request: Seasonal clean-up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article><article class="it" data-item="t2" data-rv><span class="it__tag">Build</span><h3>Patio &amp; paths</h3><p>Stone, gravel and pavers laid to last.</p><div class="it__f"><span class="price">from $4,200</span><button class="add" type="button" data-pick="Patio &amp; paths" aria-pressed="false" aria-label="Add to request: Patio &amp; paths"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article><article class="it" data-item="t0" data-rv><span class="it__tag">Design</span><h3>Balcony garden</h3><p>Pots, plants and a watering plan for small spaces.</p><div class="it__f"><span class="price">from $450</span><button class="add" type="button" data-pick="Balcony garden" aria-pressed="false" aria-label="Add to request: Balcony garden"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article></div>
+  </div>
+</section>
+
+<section class="sec" id="about" style="padding-top:0">
+  <div class="wrap about">
+    <div class="about__media" data-rv><img src="img/about.jpg" alt="Gardener planting flowers" loading="lazy"><div class="about__badge"><b>-40%</b>water use with our native plant designs</div></div>
+    <div><p class="eyebrow">About</p><h2 data-rv>Rooted in <em>Portland</em></h2><p data-rv>Greenleaf was started by a horticulturist who grew up in the Willamette Valley. We plant what thrives here, so your garden stays beautiful with less work.</p><ul class="points" data-rv><li>Certified horticulturists on every team</li><li>Organic feeds and no harsh chemicals</li><li>Green waste composted locally</li></ul><div class="stats" data-rv><div><b data-count="480">480</b><span>gardens designed</span></div><div><b data-count="70%">70%</b><span>native plants</span></div><div><b data-count="12">12</b><span>gardeners</span></div></div></div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" aria-label="Gallery">
+  <div class="wrap"><div class="gal"><a href="img/p4.jpg" data-zoom data-rv><img src="img/p4.jpg" alt="Flower beds" loading="lazy"></a><a href="img/p5.jpg" data-zoom data-rv><img src="img/p5.jpg" alt="Backyard garden" loading="lazy"></a><a href="img/p6.jpg" data-zoom data-rv><img src="img/p6.jpg" alt="Garden tools" loading="lazy"></a><a href="img/p2.jpg" data-zoom data-rv><img src="img/p2.jpg" alt="Fresh mowed lawn" loading="lazy"></a></div></div>
+</section>
+
+<section class="sec" id="steps" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><div><p class="eyebrow">How it works</p><h2 data-rv>From idea to <em>garden</em></h2></div></div>
+    <div class="steps"><div class="step" data-rv><h3>Walk</h3><p>Free 45-minute consultation.</p></div><div class="step" data-rv><h3>Design</h3><p>Plan and render in two weeks.</p></div><div class="step" data-rv><h3>Build</h3><p>Our crew installs everything.</p></div><div class="step" data-rv><h3>Care</h3><p>Optional monthly maintenance.</p></div></div>
+  </div>
+</section>
+
+<section class="sec" id="reviews" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">Reviews</p>
+    <div class="rvs"><div class="rvs__t" data-slides><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Our backyard went from mud to a little paradise. The native plants attract so many birds.”</blockquote><cite><i>H</i><span><b>Hannah Price</b><small>Homeowner</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Reliable lawn care, always on time and always tidy.”</blockquote><cite><i>T</i><span><b>Tom Fischer</b><small>Homeowner</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“They designed a balcony garden I can actually keep alive.”</blockquote><cite><i>A</i><span><b>Ava Morales</b><small>Apartment owner</small></span></cite></figure></div></div>
+    <div class="rvs__nav"><button type="button" data-prev aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button type="button" data-next aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><div class="dots" data-dots></div></div>
+  </div>
+</section>
+
+<section class="sec" id="faq" style="padding-top:0">
+  <div class="wrap faqw">
+    <div><p class="eyebrow">FAQ</p><h2 data-rv>Garden <em>FAQ</em></h2><p class="lead">Still unsure? Write to us, we reply fast.</p></div>
+    <div class="faq"><details><summary>When is the best time to plant?<i aria-hidden="true"></i></summary><p>Spring and autumn. We plan installs around the weather.</p></details><details><summary>Do you install irrigation?<i aria-hidden="true"></i></summary><p>Yes, efficient drip systems with smart timers.</p></details><details><summary>Can I keep some of my plants?<i aria-hidden="true"></i></summary><p>Of course. We design around what you love.</p></details><details><summary>Do you work in winter?<i aria-hidden="true"></i></summary><p>Yes, pruning, clean-ups and hardscaping.</p></details></div>
+  </div>
+</section>
+
+<section class="sec" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="book" data-rv>
+      <div>
+        <h2>Book a <em>garden</em> walk</h2>
+        <p class="lead">Free, no obligation. We will call to set a time.</p>
+        <ul class="info">
+          <li><small>Address</small><span>3825 SE Division St, Portland, OR 97202</span></li>
+          <li><small>Phone</small><a href="tel:+15035550382">+1 503 555 0382</a></li>
+          <li><small>Email</small><a href="mailto:grow@greenleafpdx.com">grow@greenleafpdx.com</a></li>
+          <li><small>Opening hours</small><span>Mon–Fri 7:00–17:00</span></li>
+        </ul>
+      </div>
+      <form class="form" data-form novalidate>
+        <div class="fld"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="fld"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required placeholder="+1 …"></div>
+        <div class="fld"><label for="f-type">Project</label><select id="f-type" name="type"><option>Garden design</option><option>Lawn care</option><option>Planting</option><option>Patio &amp; paths</option><option>Seasonal clean-up</option></select></div>
+        <div class="fld"><label for="f-date">Preferred date</label><input id="f-date" name="date" type="date"></div>
+        <div class="picked"><b>Your picks</b><span data-picked></span></div>
+        <div class="fld fld--w"><label for="f-msg">Anything we should know?</label><textarea id="f-msg" name="msg"></textarea></div>
+        <button class="btn" type="submit">Send request <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <div class="form__ok" aria-live="polite">Thank you! We will call you back soon.</div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft__big" aria-hidden="true">Greenleaf</div>
+    <div class="ft__row"><span>© <span data-year>2026</span> Greenleaf · Portland. All rights reserved.</span><nav><a href="#offer">Services</a><a href="#faq">FAQ</a><a href="#top">Back to top ↑</a></nav></div>
+  </div>
+</footer>
+
+<div class="lb" data-lb role="dialog" aria-modal="true"><img alt=""></div>
+<div class="toast" data-toast role="status" aria-live="polite"></div>
+<script>window.__T={"sent": "Thanks! We will get back to you within 2 hours.", "check": "Please check the highlighted fields", "added": "Added", "none": "Nothing picked yet — tap + on any item"}</script>
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Box Klub Ring — boxerský klub v Ostravě</title>
+  <meta name="description" content="Box, kickbox a kondiční tréninky pro začátečníky i závodníky v Ostravě. První trénink zdarma.">
+  <meta name="theme-color" content="#0d0d0d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="progress" data-progress></div>
+<header class="hd" data-hd>
+  <div class="wrap hd__in">
+    <a href="#top" class="logo" aria-label="Box Klub Ring"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="10" fill="#e10600"/><path d="M12 28 28 12" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg><span>Box Klub Ring</span></a>
+    <nav class="nav" aria-label="Menu">
+      <a href="#offer">Členství</a><a href="#about">O nás</a><a href="#reviews">Recenze</a><a href="#faq">Časté dotazy</a><a href="#contact">Kontakt</a>
+    </nav>
+    <a href="#contact" class="btn btn--sm hd__cta">Trénink zdarma <span class="pick-count" data-pick-count>0</span></a>
+    <button class="burger" type="button" data-burger aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="top"><div class="hero__bg" data-tilt><img src="img/hero.jpg" alt="Boxer trénuje v ringu" fetchpriority="high"></div><div class="wrap">
+<p class="eyebrow" data-in style="--i:60ms">Ostrava · Vítkovice</p><h1><span class="ln"><span style="--i:120ms">Rukavice</span></span><span class="ln"><span style="--i:230ms">nahoru.</span></span><span class="ln"><span style="--i:340ms"><em>Začni.</em></span></span></h1><div class="hero__row"><p class="lead" data-in style="--i:420ms">Box a kickbox pro každého, kdo chce shodit stres, nabrat kondici nebo jít do ringu. První trénink máš zdarma.</p><div class="hero__btns" data-in style="--i:540ms"><a href="#contact" class="btn">Trénink zdarma <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#offer" class="btn btn--ghost">Členství</a></div></div></div></section>
+
+<div class="marq" aria-hidden="true"><div class="marq__t"><span>Box</span><span>Kickbox</span><span>Kondice</span><span>Ženský box</span><span>Děti 8+</span></div><div class="marq__t"><span>Box</span><span>Kickbox</span><span>Kondice</span><span>Ženský box</span><span>Děti 8+</span></div></div>
+
+<section class="sec" id="offer">
+  <div class="wrap">
+    <div class="head"><div><p class="eyebrow">Členství</p><h2 data-rv>Vyber si <em>členství</em></h2></div><p class="lead" data-rv>Rukavice půjčíme na první tréninky. Klikni na + a přidej k přihlášce.</p></div>
+    <div class="tabs" role="tablist"><button class="tab" type="button" role="tab" aria-selected="true" data-tab="all">Vše</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t0">Členství</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t1">Tréninky</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t2">Osobní</button></div>
+    <div class="items"><article class="it it--img" data-item="t0" data-rv><img src="img/p1.jpg" alt="Boxerské rukavice" loading="lazy"><div class="it__b"><span class="it__tag">Členství</span><h3>Neomezené</h3><p>Všechny skupinové tréninky bez omezení.</p><div class="it__f"><span class="price">1 390 Kč/měs.</span><button class="add" type="button" data-pick="Neomezené" aria-pressed="false" aria-label="Přidat do poptávky: Neomezené"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it it--img" data-item="t1" data-rv><img src="img/p2.jpg" alt="Trénink na pytli" loading="lazy"><div class="it__b"><span class="it__tag">Tréninky</span><h3>Box pro začátečníky</h3><p>Technika, postoj a první sparingy.</p><div class="it__f"><span class="price">190 Kč/vstup</span><button class="add" type="button" data-pick="Box pro začátečníky" aria-pressed="false" aria-label="Přidat do poptávky: Box pro začátečníky"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it it--img" data-item="t2" data-rv><img src="img/p3.jpg" alt="Boxerský trénink" loading="lazy"><div class="it__b"><span class="it__tag">Osobní</span><h3>Osobní trénink</h3><p>Jeden na jednoho s trenérem. 60 min.</p><div class="it__f"><span class="price">690 Kč</span><button class="add" type="button" data-pick="Osobní trénink" aria-pressed="false" aria-label="Přidat do poptávky: Osobní trénink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it" data-item="t0" data-rv><span class="it__tag">Členství</span><h3>10 vstupů</h3><p>Platnost 3 měsíce, jakýkoli trénink.</p><div class="it__f"><span class="price">1 590 Kč</span><button class="add" type="button" data-pick="10 vstupů" aria-pressed="false" aria-label="Přidat do poptávky: 10 vstupů"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article><article class="it" data-item="t1" data-rv><span class="it__tag">Tréninky</span><h3>Ženský box</h3><p>Kondice a sebeobrana v ženské skupině.</p><div class="it__f"><span class="price">190 Kč/vstup</span><button class="add" type="button" data-pick="Ženský box" aria-pressed="false" aria-label="Přidat do poptávky: Ženský box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article><article class="it" data-item="t1" data-rv><span class="it__tag">Tréninky</span><h3>Děti 8–14 let</h3><p>Disciplína, koordinace a zábava.</p><div class="it__f"><span class="price">890 Kč/měs.</span><button class="add" type="button" data-pick="Děti 8–14 let" aria-pressed="false" aria-label="Přidat do poptávky: Děti 8–14 let"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article></div>
+  </div>
+</section>
+
+<section class="sec" id="about" style="padding-top:0">
+  <div class="wrap about">
+    <div class="about__media" data-rv><img src="img/about.jpg" alt="Boxerská tělocvična" loading="lazy"><div class="about__badge"><b>Mistři ČR</b>trenéři s vlastní závodní kariérou</div></div>
+    <div><p class="eyebrow">O nás</p><h2 data-rv>Ring pro <em>každého</em></h2><p data-rv>Klub založil bývalý reprezentant Radek Kříž ve staré dílně ve Vítkovicích. Dnes tu trénují manažeři, studenti i závodníci, a všichni se navzájem respektují.</p><ul class="points" data-rv><li>Plnohodnotný ring a 14 pytlů</li><li>Šatny se sprchami</li><li>Trenéři s licencí ČBA</li></ul><div class="stats" data-rv><div><b data-count="350">350</b><span>členů</span></div><div><b data-count="42">42</b><span>tréninků týdně</span></div><div><b data-count="5">5</b><span>trenérů</span></div></div></div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" aria-label="Galerie">
+  <div class="wrap"><div class="gal"><a href="img/p4.jpg" data-zoom data-rv><img src="img/p4.jpg" alt="Ring v klubu" loading="lazy"></a><a href="img/p5.jpg" data-zoom data-rv><img src="img/p5.jpg" alt="Boxer zblízka" loading="lazy"></a><a href="img/p6.jpg" data-zoom data-rv><img src="img/p6.jpg" alt="Bandáže na rukou" loading="lazy"></a><a href="img/p2.jpg" data-zoom data-rv><img src="img/p2.jpg" alt="Trénink na pytli" loading="lazy"></a></div></div>
+</section>
+
+<section class="sec" id="steps" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><div><p class="eyebrow">Jak to funguje</p><h2 data-rv>První <em>trénink</em></h2></div></div>
+    <div class="steps"><div class="step" data-rv><h3>Přihlas se</h3><p>Formulář nebo telefon.</p></div><div class="step" data-rv><h3>Přijď</h3><p>Sportovní oblečení, ručník.</p></div><div class="step" data-rv><h3>Trénuj</h3><p>Rukavice ti půjčíme.</p></div><div class="step" data-rv><h3>Pokračuj</h3><p>Vyber si členství.</p></div></div>
+  </div>
+</section>
+
+<section class="sec" id="reviews" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">Recenze</p>
+    <div class="rvs"><div class="rvs__t" data-slides><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Za půl roku dolů 12 kilo a hlava čistá jako nikdy.”</blockquote><cite><i>M</i><span><b>Michal Holub</b><small>člen</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Ženský box je skvělý. Trenérka je přísná, ale férová.”</blockquote><cite><i>N</i><span><b>Nikola Vlčková</b><small>členka</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Syn chodí na dětský box a je mnohem soustředěnější.”</blockquote><cite><i>J</i><span><b>Josef Matoušek</b><small>táta</small></span></cite></figure></div></div>
+    <div class="rvs__nav"><button type="button" data-prev aria-label="Předchozí"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button type="button" data-next aria-label="Další"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><div class="dots" data-dots></div></div>
+  </div>
+</section>
+
+<section class="sec" id="faq" style="padding-top:0">
+  <div class="wrap faqw">
+    <div><p class="eyebrow">Časté dotazy</p><h2 data-rv>Časté <em>dotazy</em></h2><p class="lead">Nenašli jste odpověď? Napište nám, odpovídáme rychle.</p></div>
+    <div class="faq"><details><summary>Musím mít zkušenosti?<i aria-hidden="true"></i></summary><p>Ne, většina členů začínala úplně od nuly.</p></details><details><summary>Budu muset sparovat?<i aria-hidden="true"></i></summary><p>Jen pokud budeš chtít. Sparing je dobrovolný.</p></details><details><summary>Co potřebuju?<i aria-hidden="true"></i></summary><p>Na začátek jen sportovní oblečení a pití.</p></details><details><summary>Je to bezpečné?<i aria-hidden="true"></i></summary><p>Ano, technika a ochrana jsou na prvním místě.</p></details></div>
+  </div>
+</section>
+
+<section class="sec" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="book" data-rv>
+      <div>
+        <h2>Trénink <em>zdarma</em></h2>
+        <p class="lead">Ozveme se ti do 2 hodin a domluvíme termín.</p>
+        <ul class="info">
+          <li><small>Adresa</small><span>Ruská 61, 703 00 Ostrava-Vítkovice</span></li>
+          <li><small>Telefon</small><a href="tel:+420555595061">+420 555 595 061</a></li>
+          <li><small>E-mail</small><a href="mailto:trenink@boxklubring.cz">trenink@boxklubring.cz</a></li>
+          <li><small>Otevírací doba</small><span>Po–Pá 6:30–21:30, So 9:00–13:00</span></li>
+        </ul>
+      </div>
+      <form class="form" data-form novalidate>
+        <div class="fld"><label for="f-name">Vaše jméno</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="fld"><label for="f-phone">Telefon</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required placeholder="+420 …"></div>
+        <div class="fld"><label for="f-type">Zájem o</label><select id="f-type" name="type"><option>Box</option><option>Kickbox</option><option>Ženský box</option><option>Děti 8–14</option><option>Osobní trénink</option></select></div>
+        <div class="fld"><label for="f-date">Preferovaný termín</label><input id="f-date" name="date" type="date"></div>
+        <div class="picked"><b>Vybráno</b><span data-picked></span></div>
+        <div class="fld fld--w"><label for="f-msg">Chcete nám něco vzkázat?</label><textarea id="f-msg" name="msg"></textarea></div>
+        <button class="btn" type="submit">Odeslat poptávku <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <div class="form__ok" aria-live="polite">Děkujeme! Brzy se vám ozveme.</div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft__big" aria-hidden="true">Box Klub Ring</div>
+    <div class="ft__row"><span>© <span data-year>2026</span> Box Klub Ring · Ostrava. Všechna práva vyhrazena.</span><nav><a href="#offer">Členství</a><a href="#faq">Časté dotazy</a><a href="#top">Nahoru ↑</a></nav></div>
+  </div>
+</footer>
+
+<div class="lb" data-lb role="dialog" aria-modal="true"><img alt=""></div>
+<div class="toast" data-toast role="status" aria-live="polite"></div>
+<script>window.__T={"sent": "Děkujeme! Ozveme se do 2 hodin.", "check": "Zkontrolujte prosím označená pole", "added": "Přidáno", "none": "Zatím nic — klikněte na + u položky"}</script>
+<script src="js/script.js"></script>
+</body>
+</html>

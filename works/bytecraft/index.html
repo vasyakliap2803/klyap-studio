@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bytecraft — Web development studio</title>
+  <meta name="description" content="Websites, web apps and MVPs for startups and growing companies. Senior team, fixed-scope sprints.">
+  <meta name="theme-color" content="#0f0e17">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="progress" data-progress></div>
+<header class="hd" data-hd>
+  <div class="wrap hd__in">
+    <a href="#top" class="logo" aria-label="Bytecraft"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="3" width="15" height="15" rx="3" fill="#7f5af0"/><rect x="22" y="3" width="15" height="15" rx="8" fill="currentColor"/><rect x="3" y="22" width="15" height="15" rx="8" fill="currentColor"/><rect x="22" y="22" width="15" height="15" rx="3" fill="#7f5af0"/></svg><span>Bytecraft</span></a>
+    <nav class="nav" aria-label="Menu">
+      <a href="#offer">Services</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn--sm hd__cta">Book a discovery call <span class="pick-count" data-pick-count>0</span></a>
+    <button class="burger" type="button" data-burger aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="top"><span class="blob" style="width:520px;height:520px;background:#7f5af0;left:-160px;top:40px"></span><span class="blob" style="width:460px;height:460px;background:#2cb67d;right:-140px;top:220px;animation-delay:-6s"></span>
+<div class="wrap"><p class="eyebrow" data-in style="--i:60ms">Now booking Q1 projects</p><h1><span class="ln"><span style="--i:120ms">We ship</span></span><span class="ln"><span style="--i:230ms"><em>products</em>, not decks</span></span></h1><p class="lead" data-in style="--i:420ms">A senior team of designers and engineers building websites, web apps and MVPs in fixed two-week sprints. Remote-first, based in Berlin.</p><div class="hero__btns" data-in style="--i:540ms"><a href="#contact" class="btn">Book a discovery call <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#offer" class="btn btn--ghost">What we do</a></div>
+<div class="fan" data-tilt data-in style="--i:640ms"><figure><img src="img/p2.jpg" alt="Team working together"></figure><figure><img src="img/hero.jpg" alt="Developer writing code" fetchpriority="high"></figure><figure><img src="img/p3.jpg" alt="Laptop with code"></figure></div></div></section>
+
+<div class="marq" aria-hidden="true"><div class="marq__t"><span>Web apps</span><span>MVPs</span><span>Design systems</span><span>Next.js</span><span>Product strategy</span></div><div class="marq__t"><span>Web apps</span><span>MVPs</span><span>Design systems</span><span>Next.js</span><span>Product strategy</span></div></div>
+
+<section class="sec" id="offer">
+  <div class="wrap">
+    <div class="head"><div><p class="eyebrow">Services</p><h2 data-rv>What we <em>build</em></h2></div><p class="lead" data-rv>Fixed-scope sprints with a demo every Friday. Tap + to add a service.</p></div>
+    <div class="tabs" role="tablist"><button class="tab" type="button" role="tab" aria-selected="true" data-tab="all">All</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t0">Build</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t1">Design</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t2">Grow</button></div>
+    <div class="items"><article class="it it--img" data-item="t0" data-rv><img src="img/p1.jpg" alt="Code on a laptop screen" loading="lazy"><div class="it__b"><span class="it__tag">Build</span><h3>MVP in 8 weeks</h3><p>From idea to launched product with real users.</p><div class="it__f"><span class="price">from €38k</span><button class="add" type="button" data-pick="MVP in 8 weeks" aria-pressed="false" aria-label="Add to request: MVP in 8 weeks"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it it--img" data-item="t1" data-rv><img src="img/p2.jpg" alt="Team working together" loading="lazy"><div class="it__b"><span class="it__tag">Design</span><h3>Product design sprint</h3><p>Research, flows and a clickable prototype.</p><div class="it__f"><span class="price">€9,500</span><button class="add" type="button" data-pick="Product design sprint" aria-pressed="false" aria-label="Add to request: Product design sprint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it it--img" data-item="t0" data-rv><img src="img/p3.jpg" alt="Laptop with code" loading="lazy"><div class="it__b"><span class="it__tag">Build</span><h3>Web app development</h3><p>Next.js, Node and Postgres, built to scale.</p><div class="it__f"><span class="price">€14k/sprint</span><button class="add" type="button" data-pick="Web app development" aria-pressed="false" aria-label="Add to request: Web app development"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it" data-item="t1" data-rv><span class="it__tag">Design</span><h3>Design system</h3><p>Components, tokens and docs for your team.</p><div class="it__f"><span class="price">from €16k</span><button class="add" type="button" data-pick="Design system" aria-pressed="false" aria-label="Add to request: Design system"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article><article class="it" data-item="t2" data-rv><span class="it__tag">Grow</span><h3>Marketing website</h3><p>Fast, beautiful and easy to edit.</p><div class="it__f"><span class="price">from €12k</span><button class="add" type="button" data-pick="Marketing website" aria-pressed="false" aria-label="Add to request: Marketing website"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article><article class="it" data-item="t2" data-rv><span class="it__tag">Grow</span><h3>Tech audit</h3><p>Code, security and performance review.</p><div class="it__f"><span class="price">€3,800</span><button class="add" type="button" data-pick="Tech audit" aria-pressed="false" aria-label="Add to request: Tech audit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article></div>
+  </div>
+</section>
+
+<section class="sec" id="about" style="padding-top:0">
+  <div class="wrap about">
+    <div class="about__media" data-rv><img src="img/about.jpg" alt="Startup office" loading="lazy"><div class="about__badge"><b>Senior only</b>no juniors learning on your budget</div></div>
+    <div><p class="eyebrow">About</p><h2 data-rv>Small team, <em>big</em> output</h2><p data-rv>Bytecraft is twelve people who left big agencies to work the way we always wanted: small teams, direct contact with founders and shipping every week.</p><ul class="points" data-rv><li>Demo every Friday</li><li>You own all code from day one</li><li>Fixed price per sprint</li></ul><div class="stats" data-rv><div><b data-count="70+">70+</b><span>products shipped</span></div><div><b data-count="2 wks">2 wks</b><span>sprint length</span></div><div><b data-count="98%">98%</b><span>clients return</span></div></div></div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" aria-label="Gallery">
+  <div class="wrap"><div class="gal"><a href="img/p4.jpg" data-zoom data-rv><img src="img/p4.jpg" alt="Design workshop" loading="lazy"></a><a href="img/p5.jpg" data-zoom data-rv><img src="img/p5.jpg" alt="Modern workspace" loading="lazy"></a><a href="img/p6.jpg" data-zoom data-rv><img src="img/p6.jpg" alt="Monitor with code" loading="lazy"></a><a href="img/p2.jpg" data-zoom data-rv><img src="img/p2.jpg" alt="Team working together" loading="lazy"></a></div></div>
+</section>
+
+<section class="sec" id="steps" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><div><p class="eyebrow">How it works</p><h2 data-rv>How we <em>work</em></h2></div></div>
+    <div class="steps"><div class="step" data-rv><h3>Discover</h3><p>A 45-minute call and a written plan.</p></div><div class="step" data-rv><h3>Design</h3><p>Prototype tested with real users.</p></div><div class="step" data-rv><h3>Build</h3><p>Two-week sprints with demos.</p></div><div class="step" data-rv><h3>Launch</h3><p>Monitoring, support and growth.</p></div></div>
+  </div>
+</section>
+
+<section class="sec" id="reviews" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">Reviews</p>
+    <div class="rvs"><div class="rvs__t" data-slides><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Bytecraft took our MVP from Figma to paying customers in seven weeks.”</blockquote><cite><i>L</i><span><b>Lena Vogel</b><small>CEO, Fieldnote</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“The most senior, calm and reliable team we have worked with.”</blockquote><cite><i>T</i><span><b>Tom Becker</b><small>CTO, Pantry</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Their design system cut our dev time in half.”</blockquote><cite><i>S</i><span><b>Sara Lindqvist</b><small>Head of Product, Kova</small></span></cite></figure></div></div>
+    <div class="rvs__nav"><button type="button" data-prev aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button type="button" data-next aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><div class="dots" data-dots></div></div>
+  </div>
+</section>
+
+<section class="sec" id="faq" style="padding-top:0">
+  <div class="wrap faqw">
+    <div><p class="eyebrow">FAQ</p><h2 data-rv>Project <em>FAQ</em></h2><p class="lead">Still unsure? Write to us, we reply fast.</p></div>
+    <div class="faq"><details><summary>Do you work with non-technical founders?<i aria-hidden="true"></i></summary><p>Yes, most of our MVP clients are.</p></details><details><summary>Who owns the code?<i aria-hidden="true"></i></summary><p>You do, from the first commit.</p></details><details><summary>Can you join an existing team?<i aria-hidden="true"></i></summary><p>Yes, we often embed with in-house engineers.</p></details><details><summary>Where are you based?<i aria-hidden="true"></i></summary><p>Berlin, working with clients across Europe and the US.</p></details></div>
+  </div>
+</section>
+
+<section class="sec" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="book" data-rv>
+      <div>
+        <h2>Let’s <em>talk</em></h2>
+        <p class="lead">Tell us what you are building. We reply within one working day.</p>
+        <ul class="info">
+          <li><small>Address</small><span>Torstraße 140, 10119 Berlin</span></li>
+          <li><small>Phone</small><a href="tel:+493055501400">+49 30 5550 1400</a></li>
+          <li><small>Email</small><a href="mailto:hello@bytecraft.dev">hello@bytecraft.dev</a></li>
+          <li><small>Opening hours</small><span>Mon–Fri 9:00–18:00 CET</span></li>
+        </ul>
+      </div>
+      <form class="form" data-form novalidate>
+        <div class="fld"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="fld"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required placeholder="+49 …"></div>
+        <div class="fld"><label for="f-type">Project</label><select id="f-type" name="type"><option>MVP</option><option>Web app</option><option>Design sprint</option><option>Marketing website</option><option>Tech audit</option></select></div>
+        <div class="fld"><label for="f-date">Preferred date</label><input id="f-date" name="date" type="date"></div>
+        <div class="picked"><b>Your picks</b><span data-picked></span></div>
+        <div class="fld fld--w"><label for="f-msg">Anything we should know?</label><textarea id="f-msg" name="msg"></textarea></div>
+        <button class="btn" type="submit">Send request <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <div class="form__ok" aria-live="polite">Thank you! We will call you back soon.</div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft__big" aria-hidden="true">Bytecraft</div>
+    <div class="ft__row"><span>© <span data-year>2026</span> Bytecraft · Berlin. All rights reserved.</span><nav><a href="#offer">Services</a><a href="#faq">FAQ</a><a href="#top">Back to top ↑</a></nav></div>
+  </div>
+</footer>
+
+<div class="lb" data-lb role="dialog" aria-modal="true"><img alt=""></div>
+<div class="toast" data-toast role="status" aria-live="polite"></div>
+<script>window.__T={"sent": "Thanks! We will get back to you within 2 hours.", "check": "Please check the highlighted fields", "added": "Added", "none": "Nothing picked yet — tap + on any item"}</script>
+<script src="js/script.js"></script>
+</body>
+</html>

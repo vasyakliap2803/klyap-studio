@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Masáže Klid — masážní studio v Karlových Varech</title>
+  <meta name="description" content="Relaxační, sportovní a lávové masáže v Karlových Varech. Dárkové poukazy a online rezervace.">
+  <meta name="theme-color" content="#f5f1ea">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="progress" data-progress></div>
+<header class="hd" data-hd>
+  <div class="wrap hd__in">
+    <a href="#top" class="logo" aria-label="Masáže Klid"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 34C6 14 18 4 36 4c0 20-10 32-30 30z" fill="#9a7b56"/><path d="M8 32 28 12" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><span>Masáže Klid</span></a>
+    <nav class="nav" aria-label="Menu">
+      <a href="#offer">Masáže</a><a href="#about">O nás</a><a href="#reviews">Recenze</a><a href="#faq">Časté dotazy</a><a href="#contact">Kontakt</a>
+    </nav>
+    <a href="#contact" class="btn btn--sm hd__cta">Rezervovat masáž <span class="pick-count" data-pick-count>0</span></a>
+    <button class="burger" type="button" data-burger aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="top"><span class="blob" style="width:520px;height:520px;background:#9a7b56;left:-160px;top:40px"></span><span class="blob" style="width:460px;height:460px;background:#c7b08e;right:-140px;top:220px;animation-delay:-6s"></span>
+<div class="wrap"><p class="eyebrow" data-in style="--i:60ms">Masážní studio · Karlovy Vary</p><h1><span class="ln"><span style="--i:120ms">Hodina, kdy</span></span><span class="ln"><span style="--i:230ms"><em>nemusíte</em> nic</span></span></h1><p class="lead" data-in style="--i:420ms">Relaxační, sportovní a lávové masáže v klidném studiu u Teplé. Teplé oleje, tichá hudba a čaj na závěr.</p><div class="hero__btns" data-in style="--i:540ms"><a href="#contact" class="btn">Rezervovat masáž <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#offer" class="btn btn--ghost">Masáže</a></div>
+<div class="fan" data-tilt data-in style="--i:640ms"><figure><img src="img/p2.jpg" alt="Masážní olej"></figure><figure><img src="img/hero.jpg" alt="Relaxační masáž zad" fetchpriority="high"></figure><figure><img src="img/p3.jpg" alt="Masáž ramen"></figure></div></div></section>
+
+<div class="marq" aria-hidden="true"><div class="marq__t"><span>Relaxační masáž</span><span>Lávové kameny</span><span>Sportovní masáž</span><span>Masáž pro páry</span><span>Dárkové poukazy</span></div><div class="marq__t"><span>Relaxační masáž</span><span>Lávové kameny</span><span>Sportovní masáž</span><span>Masáž pro páry</span><span>Dárkové poukazy</span></div></div>
+
+<section class="sec" id="offer">
+  <div class="wrap">
+    <div class="head"><div><p class="eyebrow">Masáže</p><h2 data-rv>Vyberte si <em>masáž</em></h2></div><p class="lead" data-rv>Klikněte na + a přidejte si masáž k rezervaci.</p></div>
+    <div class="tabs" role="tablist"><button class="tab" type="button" role="tab" aria-selected="true" data-tab="all">Vše</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t0">Relax</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t1">Terapie</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t2">Pro páry</button></div>
+    <div class="items"><article class="it it--img" data-item="t0" data-rv><img src="img/p1.jpg" alt="Lávové kameny na zádech" loading="lazy"><div class="it__b"><span class="it__tag">Relax</span><h3>Relaxační masáž</h3><p>Celé tělo, teplý mandlový olej. 60 min.</p><div class="it__f"><span class="price">990 Kč</span><button class="add" type="button" data-pick="Relaxační masáž" aria-pressed="false" aria-label="Přidat do poptávky: Relaxační masáž"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it it--img" data-item="t0" data-rv><img src="img/p2.jpg" alt="Masážní olej" loading="lazy"><div class="it__b"><span class="it__tag">Relax</span><h3>Lávové kameny</h3><p>Prohřátí hlubokých svalů. 75 min.</p><div class="it__f"><span class="price">1 390 Kč</span><button class="add" type="button" data-pick="Lávové kameny" aria-pressed="false" aria-label="Přidat do poptávky: Lávové kameny"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it it--img" data-item="t2" data-rv><img src="img/p3.jpg" alt="Masáž ramen" loading="lazy"><div class="it__b"><span class="it__tag">Pro páry</span><h3>Masáž pro páry</h3><p>Dva maséři, jedna místnost, sekt. 60 min.</p><div class="it__f"><span class="price">2 290 Kč</span><button class="add" type="button" data-pick="Masáž pro páry" aria-pressed="false" aria-label="Přidat do poptávky: Masáž pro páry"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it" data-item="t1" data-rv><span class="it__tag">Terapie</span><h3>Sportovní masáž</h3><p>Pro regeneraci po tréninku. 60 min.</p><div class="it__f"><span class="price">1 090 Kč</span><button class="add" type="button" data-pick="Sportovní masáž" aria-pressed="false" aria-label="Přidat do poptávky: Sportovní masáž"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article><article class="it" data-item="t1" data-rv><span class="it__tag">Terapie</span><h3>Masáž zad a šíje</h3><p>Uvolnění po dlouhém sezení. 30 min.</p><div class="it__f"><span class="price">590 Kč</span><button class="add" type="button" data-pick="Masáž zad a šíje" aria-pressed="false" aria-label="Přidat do poptávky: Masáž zad a šíje"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article><article class="it" data-item="t0" data-rv><span class="it__tag">Relax</span><h3>Aromaterapie</h3><p>Esenciální oleje podle nálady. 60 min.</p><div class="it__f"><span class="price">1 150 Kč</span><button class="add" type="button" data-pick="Aromaterapie" aria-pressed="false" aria-label="Přidat do poptávky: Aromaterapie"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article></div>
+  </div>
+</section>
+
+<section class="sec" id="about" style="padding-top:0">
+  <div class="wrap about">
+    <div class="about__media" data-rv><img src="img/about.jpg" alt="Klidné masážní studio" loading="lazy"><div class="about__badge"><b>Certifikovaní</b>maséři s praxí v lázních</div></div>
+    <div><p class="eyebrow">O nás</p><h2 data-rv>Studio pro <em>odpočinek</em></h2><p data-rv>Klid jsme otevřeli v secesním domě kousek od kolonády. Pracujeme s maséry, kteří prošli lázeňskými domy, a dbáme na ticho a soukromí.</p><ul class="points" data-rv><li>Tichá studia s vyhřívanými lehátky</li><li>Sprchy a župany</li><li>Bylinkový čaj po každé masáži</li></ul><div class="stats" data-rv><div><b data-count="6">6</b><span>masérů</span></div><div><b data-count="12">12</b><span>druhů masáží</span></div><div><b data-count="4,9">4,9</b><span>hodnocení</span></div></div></div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" aria-label="Galerie">
+  <div class="wrap"><div class="gal"><a href="img/p4.jpg" data-zoom data-rv><img src="img/p4.jpg" alt="Svíčky a ručníky" loading="lazy"></a><a href="img/p5.jpg" data-zoom data-rv><img src="img/p5.jpg" alt="Wellness relax" loading="lazy"></a><a href="img/p6.jpg" data-zoom data-rv><img src="img/p6.jpg" alt="Masérka při práci" loading="lazy"></a><a href="img/p2.jpg" data-zoom data-rv><img src="img/p2.jpg" alt="Masážní olej" loading="lazy"></a></div></div>
+</section>
+
+<section class="sec" id="steps" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><div><p class="eyebrow">Jak to funguje</p><h2 data-rv>Jak to <em>probíhá</em></h2></div></div>
+    <div class="steps"><div class="step" data-rv><h3>Rezervace</h3><p>Online nebo telefonicky.</p></div><div class="step" data-rv><h3>Příchod</h3><p>10 minut předem na čaj.</p></div><div class="step" data-rv><h3>Masáž</h3><p>Jen vy a váš masér.</p></div><div class="step" data-rv><h3>Odpočinek</h3><p>Čaj a chvíle ticha.</p></div></div>
+  </div>
+</section>
+
+<section class="sec" id="reviews" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">Recenze</p>
+    <div class="rvs"><div class="rvs__t" data-slides><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Nejlepší lávová masáž, jakou jsem kdy měla. Odcházela jsem jako znovuzrozená.”</blockquote><cite><i>S</i><span><b>Simona Králová</b><small>klientka</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Masáž pro páry jsme dostali jako svatební dar. Nádherný zážitek.”</blockquote><cite><i>L</i><span><b>Lukáš a Tereza</b><small>klienti</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Pravidelně chodím na sportovní masáž. Profesionální přístup.”</blockquote><cite><i>J</i><span><b>Jan Kopecký</b><small>triatlonista</small></span></cite></figure></div></div>
+    <div class="rvs__nav"><button type="button" data-prev aria-label="Předchozí"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button type="button" data-next aria-label="Další"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><div class="dots" data-dots></div></div>
+  </div>
+</section>
+
+<section class="sec" id="faq" style="padding-top:0">
+  <div class="wrap faqw">
+    <div><p class="eyebrow">Časté dotazy</p><h2 data-rv>Časté <em>dotazy</em></h2><p class="lead">Nenašli jste odpověď? Napište nám, odpovídáme rychle.</p></div>
+    <div class="faq"><details><summary>Co si mám vzít s sebou?<i aria-hidden="true"></i></summary><p>Nic, župan i ručník dostanete u nás.</p></details><details><summary>Prodáváte poukazy?<i aria-hidden="true"></i></summary><p>Ano, tištěné i elektronické, platné 12 měsíců.</p></details><details><summary>Mohu na masáž v těhotenství?<i aria-hidden="true"></i></summary><p>Ano, nabízíme těhotenskou masáž od 2. trimestru.</p></details><details><summary>Jak zrušit termín?<i aria-hidden="true"></i></summary><p>Zdarma do 24 hodin předem.</p></details></div>
+  </div>
+</section>
+
+<section class="sec" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="book" data-rv>
+      <div>
+        <h2>Rezervujte si <em>klid</em></h2>
+        <p class="lead">Termín potvrdíme SMS zprávou do hodiny.</p>
+        <ul class="info">
+          <li><small>Adresa</small><span>Stará louka 22, 360 01 Karlovy Vary</span></li>
+          <li><small>Telefon</small><a href="tel:+420555353022">+420 555 353 022</a></li>
+          <li><small>E-mail</small><a href="mailto:klid@masazeklid.cz">klid@masazeklid.cz</a></li>
+          <li><small>Otevírací doba</small><span>Po–Ne 10:00–21:00</span></li>
+        </ul>
+      </div>
+      <form class="form" data-form novalidate>
+        <div class="fld"><label for="f-name">Vaše jméno</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="fld"><label for="f-phone">Telefon</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required placeholder="+420 …"></div>
+        <div class="fld"><label for="f-type">Masáž</label><select id="f-type" name="type"><option>Relaxační</option><option>Lávové kameny</option><option>Sportovní</option><option>Pro páry</option><option>Dárkový poukaz</option></select></div>
+        <div class="fld"><label for="f-date">Preferovaný termín</label><input id="f-date" name="date" type="date"></div>
+        <div class="picked"><b>Vybráno</b><span data-picked></span></div>
+        <div class="fld fld--w"><label for="f-msg">Chcete nám něco vzkázat?</label><textarea id="f-msg" name="msg"></textarea></div>
+        <button class="btn" type="submit">Odeslat poptávku <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <div class="form__ok" aria-live="polite">Děkujeme! Brzy se vám ozveme.</div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft__big" aria-hidden="true">Masáže Klid</div>
+    <div class="ft__row"><span>© <span data-year>2026</span> Masáže Klid · Karlovy Vary. Všechna práva vyhrazena.</span><nav><a href="#offer">Masáže</a><a href="#faq">Časté dotazy</a><a href="#top">Nahoru ↑</a></nav></div>
+  </div>
+</footer>
+
+<div class="lb" data-lb role="dialog" aria-modal="true"><img alt=""></div>
+<div class="toast" data-toast role="status" aria-live="polite"></div>
+<script>window.__T={"sent": "Děkujeme! Ozveme se do 2 hodin.", "check": "Zkontrolujte prosím označená pole", "added": "Přidáno", "none": "Zatím nic — klikněte na + u položky"}</script>
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fyzio Pohyb — fyzioterapie v Brně</title>
+  <meta name="description" content="Fyzioterapie, rehabilitace po úrazech a sportovní fyzio v Brně. Vstupní vyšetření do 48 hodin.">
+  <meta name="theme-color" content="#f2f5f4">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="progress" data-progress></div>
+<header class="hd" data-hd>
+  <div class="wrap hd__in">
+    <a href="#top" class="logo" aria-label="Fyzio Pohyb"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="3"/><path d="M20 2a18 18 0 0 1 0 36z" fill="#00a37a"/></svg><span>Fyzio Pohyb</span></a>
+    <nav class="nav" aria-label="Menu">
+      <a href="#offer">Služby</a><a href="#about">O nás</a><a href="#reviews">Recenze</a><a href="#faq">Časté dotazy</a><a href="#contact">Kontakt</a>
+    </nav>
+    <a href="#contact" class="btn btn--sm hd__cta">Objednat vyšetření <span class="pick-count" data-pick-count>0</span></a>
+    <button class="burger" type="button" data-burger aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="top"><div class="wrap"><div class="hero__top" data-in><span>Brno-střed</span><span>Vyšetření do 48 h</span><span>Sportovní fyzio</span></div><h1><span class="ln"><span style="--i:120ms">Bez bolesti</span></span><span class="ln"><span style="--i:230ms"><em>zpátky</em> do pohybu.</span></span></h1></div>
+<div class="wrap hero__g" data-in style="--i:400ms"><div class="hero__media" data-tilt><img src="img/hero.jpg" alt="Fyzioterapeut ošetřuje pacienta" fetchpriority="high"></div>
+<div class="hero__side"><p class="eyebrow">Fyzioterapie &amp; rehabilitace</p><p class="lead">Vstupní vyšetření do 48 hodin, individuální plán a cvičení, která zvládnete i doma. Bez čekání na pojišťovnu.</p><div class="hero__mini"><div><b>48 h</b><span>na vstupní vyšetření</span></div><div><b>8</b><span>fyzioterapeutů</span></div></div><a href="#contact" class="btn">Objednat vyšetření <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></section>
+
+<div class="marq" aria-hidden="true"><div class="marq__t"><span>Bolesti zad</span><span>Sportovní úrazy</span><span>Po operaci</span><span>Držení těla</span><span>Kineziotaping</span></div><div class="marq__t"><span>Bolesti zad</span><span>Sportovní úrazy</span><span>Po operaci</span><span>Držení těla</span><span>Kineziotaping</span></div></div>
+
+<section class="sec" id="offer">
+  <div class="wrap">
+    <div class="head"><div><p class="eyebrow">Služby</p><h2 data-rv>Jak <em>pomáháme</em></h2></div><p class="lead" data-rv>Klikněte na + a přidejte službu k objednávce.</p></div>
+    <div class="tabs" role="tablist"><button class="tab" type="button" role="tab" aria-selected="true" data-tab="all">Vše</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t0">Terapie</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t1">Sport</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t2">Prevence</button></div>
+    <div class="items"><article class="it it--img" data-item="t0" data-rv><img src="img/p1.jpg" alt="Fyzioterapie kolena" loading="lazy"><div class="it__b"><span class="it__tag">Terapie</span><h3>Vstupní vyšetření</h3><p>Diagnostika, první terapie a plán. 60 min.</p><div class="it__f"><span class="price">1 290 Kč</span><button class="add" type="button" data-pick="Vstupní vyšetření" aria-pressed="false" aria-label="Přidat do poptávky: Vstupní vyšetření"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it it--img" data-item="t0" data-rv><img src="img/p2.jpg" alt="Cvičení s gumou" loading="lazy"><div class="it__b"><span class="it__tag">Terapie</span><h3>Terapie</h3><p>Manuální techniky a cvičení. 50 min.</p><div class="it__f"><span class="price">990 Kč</span><button class="add" type="button" data-pick="Terapie" aria-pressed="false" aria-label="Přidat do poptávky: Terapie"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it it--img" data-item="t1" data-rv><img src="img/p3.jpg" alt="Sportovní masáž" loading="lazy"><div class="it__b"><span class="it__tag">Sport</span><h3>Sportovní fyzio</h3><p>Návrat po úrazu a prevence zranění.</p><div class="it__f"><span class="price">1 090 Kč</span><button class="add" type="button" data-pick="Sportovní fyzio" aria-pressed="false" aria-label="Přidat do poptávky: Sportovní fyzio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it" data-item="t1" data-rv><span class="it__tag">Sport</span><h3>Kineziotaping</h3><p>Podpora svalů a kloubů při sportu.</p><div class="it__f"><span class="price">290 Kč</span><button class="add" type="button" data-pick="Kineziotaping" aria-pressed="false" aria-label="Přidat do poptávky: Kineziotaping"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article><article class="it" data-item="t2" data-rv><span class="it__tag">Prevence</span><h3>Analýza držení těla</h3><p>Fotografie, měření a cvičební plán.</p><div class="it__f"><span class="price">890 Kč</span><button class="add" type="button" data-pick="Analýza držení těla" aria-pressed="false" aria-label="Přidat do poptávky: Analýza držení těla"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article><article class="it" data-item="t2" data-rv><span class="it__tag">Prevence</span><h3>Skupinové cvičení zad</h3><p>Max. 6 lidí, 60 min.</p><div class="it__f"><span class="price">290 Kč</span><button class="add" type="button" data-pick="Skupinové cvičení zad" aria-pressed="false" aria-label="Přidat do poptávky: Skupinové cvičení zad"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article></div>
+  </div>
+</section>
+
+<section class="sec" id="about" style="padding-top:0">
+  <div class="wrap about">
+    <div class="about__media" data-rv><img src="img/about.jpg" alt="Rehabilitační cvičení" loading="lazy"><div class="about__badge"><b>Do 48 h</b>termín vstupního vyšetření</div></div>
+    <div><p class="eyebrow">O nás</p><h2 data-rv>Léčíme <em>příčinu</em></h2><p data-rv>Pohyb založili dva fyzioterapeuti z Fakultní nemocnice Brno. Nehledáme jen místo bolesti, ale důvod, proč vznikla.</p><ul class="points" data-rv><li>Vstupní vyšetření do 48 hodin</li><li>Videa cviků do mobilu</li><li>Spolupráce s ortopedy a trenéry</li></ul><div class="stats" data-rv><div><b data-count="48 h">48 h</b><span>na vstupní vyšetření</span></div><div><b data-count="8">8</b><span>fyzioterapeutů</span></div><div><b data-count="6 000">6 000</b><span>pacientů</span></div></div></div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" aria-label="Galerie">
+  <div class="wrap"><div class="gal"><a href="img/p4.jpg" data-zoom data-rv><img src="img/p4.jpg" alt="Ordinace fyzioterapie" loading="lazy"></a><a href="img/p5.jpg" data-zoom data-rv><img src="img/p5.jpg" alt="Protahování" loading="lazy"></a><a href="img/p6.jpg" data-zoom data-rv><img src="img/p6.jpg" alt="Terapie zad" loading="lazy"></a><a href="img/p2.jpg" data-zoom data-rv><img src="img/p2.jpg" alt="Cvičení s gumou" loading="lazy"></a></div></div>
+</section>
+
+<section class="sec" id="steps" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><div><p class="eyebrow">Jak to funguje</p><h2 data-rv>Váš <em>postup</em></h2></div></div>
+    <div class="steps"><div class="step" data-rv><h3>Vyšetření</h3><p>Diagnostika a první terapie.</p></div><div class="step" data-rv><h3>Plán</h3><p>Počet terapií a cíle.</p></div><div class="step" data-rv><h3>Terapie</h3><p>V ordinaci i doma.</p></div><div class="step" data-rv><h3>Kontrola</h3><p>Měříme pokrok.</p></div></div>
+  </div>
+</section>
+
+<section class="sec" id="reviews" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">Recenze</p>
+    <div class="rvs"><div class="rvs__t" data-slides><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Po třech terapiích jsem po letech bez bolesti zad. Neskutečné.”</blockquote><cite><i>P</i><span><b>Pavel Novák</b><small>pacient</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Pomohli mi vrátit se k běhání po zranění kolena.”</blockquote><cite><i>L</i><span><b>Lenka Horáková</b><small>běžkyně</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Konečně fyzio, kde vám vysvětlí, co a proč děláte.”</blockquote><cite><i>R</i><span><b>Roman Bartoš</b><small>pacient</small></span></cite></figure></div></div>
+    <div class="rvs__nav"><button type="button" data-prev aria-label="Předchozí"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button type="button" data-next aria-label="Další"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><div class="dots" data-dots></div></div>
+  </div>
+</section>
+
+<section class="sec" id="faq" style="padding-top:0">
+  <div class="wrap faqw">
+    <div><p class="eyebrow">Časté dotazy</p><h2 data-rv>Časté <em>dotazy</em></h2><p class="lead">Nenašli jste odpověď? Napište nám, odpovídáme rychle.</p></div>
+    <div class="faq"><details><summary>Potřebuji doporučení od lékaře?<i aria-hidden="true"></i></summary><p>Ne, jsme samoplátecké pracoviště.</p></details><details><summary>Kolik terapií budu potřebovat?<i aria-hidden="true"></i></summary><p>Většinou 4 až 6, řekneme po vyšetření.</p></details><details><summary>Co si vzít s sebou?<i aria-hidden="true"></i></summary><p>Pohodlné oblečení a lékařské zprávy, pokud máte.</p></details><details><summary>Přispívá pojišťovna?<i aria-hidden="true"></i></summary><p>Některé pojišťovny přispívají z fondů prevence.</p></details></div>
+  </div>
+</section>
+
+<section class="sec" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="book" data-rv>
+      <div>
+        <h2>Objednejte se <em>dnes</em></h2>
+        <p class="lead">Ozveme se do 2 hodin s termínem.</p>
+        <ul class="info">
+          <li><small>Adresa</small><span>Pekařská 12, 602 00 Brno</span></li>
+          <li><small>Telefon</small><a href="tel:+420555543112">+420 555 543 112</a></li>
+          <li><small>E-mail</small><a href="mailto:recepce@fyziopohyb.cz">recepce@fyziopohyb.cz</a></li>
+          <li><small>Otevírací doba</small><span>Po–Pá 7:00–20:00</span></li>
+        </ul>
+      </div>
+      <form class="form" data-form novalidate>
+        <div class="fld"><label for="f-name">Vaše jméno</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="fld"><label for="f-phone">Telefon</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required placeholder="+420 …"></div>
+        <div class="fld"><label for="f-type">Potíže</label><select id="f-type" name="type"><option>Bolesti zad</option><option>Sportovní úraz</option><option>Po operaci</option><option>Držení těla</option><option>Jiné</option></select></div>
+        <div class="fld"><label for="f-date">Preferovaný termín</label><input id="f-date" name="date" type="date"></div>
+        <div class="picked"><b>Vybráno</b><span data-picked></span></div>
+        <div class="fld fld--w"><label for="f-msg">Chcete nám něco vzkázat?</label><textarea id="f-msg" name="msg"></textarea></div>
+        <button class="btn" type="submit">Odeslat poptávku <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <div class="form__ok" aria-live="polite">Děkujeme! Brzy se vám ozveme.</div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft__big" aria-hidden="true">Fyzio Pohyb</div>
+    <div class="ft__row"><span>© <span data-year>2026</span> Fyzio Pohyb · Brno. Všechna práva vyhrazena.</span><nav><a href="#offer">Služby</a><a href="#faq">Časté dotazy</a><a href="#top">Nahoru ↑</a></nav></div>
+  </div>
+</footer>
+
+<div class="lb" data-lb role="dialog" aria-modal="true"><img alt=""></div>
+<div class="toast" data-toast role="status" aria-live="polite"></div>
+<script>window.__T={"sent": "Děkujeme! Ozveme se do 2 hodin.", "check": "Zkontrolujte prosím označená pole", "added": "Přidáno", "none": "Zatím nic — klikněte na + u položky"}</script>
+<script src="js/script.js"></script>
+</body>
+</html>

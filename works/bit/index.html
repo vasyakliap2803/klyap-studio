@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IT servis Bit — oprava počítačů v Brně</title>
+  <meta name="description" content="Opravy notebooků, počítačů a telefonů, záchrana dat a IT správa pro firmy v Brně. Diagnostika zdarma.">
+  <meta name="theme-color" content="#0b0f0d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="progress" data-progress></div>
+<header class="hd" data-hd>
+  <div class="wrap hd__in">
+    <a href="#top" class="logo" aria-label="IT servis Bit"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="3" width="15" height="15" rx="3" fill="#3dff8a"/><rect x="22" y="3" width="15" height="15" rx="8" fill="currentColor"/><rect x="3" y="22" width="15" height="15" rx="8" fill="currentColor"/><rect x="22" y="22" width="15" height="15" rx="3" fill="#3dff8a"/></svg><span>IT servis Bit</span></a>
+    <nav class="nav" aria-label="Menu">
+      <a href="#offer">Ceník</a><a href="#about">O nás</a><a href="#reviews">Recenze</a><a href="#faq">Časté dotazy</a><a href="#contact">Kontakt</a>
+    </nav>
+    <a href="#contact" class="btn btn--sm hd__cta">Objednat opravu <span class="pick-count" data-pick-count>0</span></a>
+    <button class="burger" type="button" data-burger aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="top"><div class="hero__bg" data-tilt><img src="img/hero.jpg" alt="Oprava notebooku" fetchpriority="high"></div><div class="wrap">
+<p class="eyebrow" data-in style="--i:60ms">Diagnostika zdarma</p><h1><span class="ln"><span style="--i:120ms">Opraveno</span></span><span class="ln"><span style="--i:230ms"><em>do</em> zítřka.</span></span></h1><div class="hero__row"><p class="lead" data-in style="--i:420ms">Notebooky, počítače a telefony opravujeme většinou do 24 hodin. Záchrana dat, upgrady a IT správa pro malé firmy.</p><div class="hero__btns" data-in style="--i:540ms"><a href="#contact" class="btn">Objednat opravu <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#offer" class="btn btn--ghost">Ceník</a></div></div></div></section>
+
+<div class="marq" aria-hidden="true"><div class="marq__t"><span>Notebooky</span><span>Telefony</span><span>Záchrana dat</span><span>Upgrady SSD</span><span>IT pro firmy</span></div><div class="marq__t"><span>Notebooky</span><span>Telefony</span><span>Záchrana dat</span><span>Upgrady SSD</span><span>IT pro firmy</span></div></div>
+
+<section class="sec" id="offer">
+  <div class="wrap">
+    <div class="head"><div><p class="eyebrow">Ceník</p><h2 data-rv>Ceník <em>oprav</em></h2></div><p class="lead" data-rv>Ceny práce bez dílů. Klikněte na + a přidejte do objednávky.</p></div>
+    <div class="tabs" role="tablist"><button class="tab" type="button" role="tab" aria-selected="true" data-tab="all">Vše</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t0">Počítače</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t1">Telefony</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t2">Firmy</button></div>
+    <div class="items"><article class="it it--img" data-item="t0" data-rv><img src="img/p1.jpg" alt="Deska plošných spojů" loading="lazy"><div class="it__b"><span class="it__tag">Počítače</span><h3>Výměna displeje notebooku</h3><p>Originální nebo kompatibilní panel.</p><div class="it__f"><span class="price">od 1 490 Kč</span><button class="add" type="button" data-pick="Výměna displeje notebooku" aria-pressed="false" aria-label="Přidat do poptávky: Výměna displeje notebooku"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it it--img" data-item="t0" data-rv><img src="img/p2.jpg" alt="Technik opravuje telefon" loading="lazy"><div class="it__b"><span class="it__tag">Počítače</span><h3>Upgrade na SSD</h3><p>Zrychlení až 5× a přenos dat.</p><div class="it__f"><span class="price">890 Kč</span><button class="add" type="button" data-pick="Upgrade na SSD" aria-pressed="false" aria-label="Přidat do poptávky: Upgrade na SSD"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it it--img" data-item="t1" data-rv><img src="img/p3.jpg" alt="Notebook rozebraný" loading="lazy"><div class="it__b"><span class="it__tag">Telefony</span><h3>Výměna displeje iPhone</h3><p>Hotovo do 2 hodin.</p><div class="it__f"><span class="price">od 1 990 Kč</span><button class="add" type="button" data-pick="Výměna displeje iPhone" aria-pressed="false" aria-label="Přidat do poptávky: Výměna displeje iPhone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it" data-item="t0" data-rv><span class="it__tag">Počítače</span><h3>Záchrana dat</h3><p>Z disků, SSD i paměťových karet.</p><div class="it__f"><span class="price">od 1 900 Kč</span><button class="add" type="button" data-pick="Záchrana dat" aria-pressed="false" aria-label="Přidat do poptávky: Záchrana dat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article><article class="it" data-item="t2" data-rv><span class="it__tag">Firmy</span><h3>IT správa firmy</h3><p>Do 10 počítačů, servis a zálohy.</p><div class="it__f"><span class="price">od 3 900 Kč/měs.</span><button class="add" type="button" data-pick="IT správa firmy" aria-pressed="false" aria-label="Přidat do poptávky: IT správa firmy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article><article class="it" data-item="t1" data-rv><span class="it__tag">Telefony</span><h3>Výměna baterie</h3><p>Telefony a notebooky.</p><div class="it__f"><span class="price">od 790 Kč</span><button class="add" type="button" data-pick="Výměna baterie" aria-pressed="false" aria-label="Přidat do poptávky: Výměna baterie"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article></div>
+  </div>
+</section>
+
+<section class="sec" id="about" style="padding-top:0">
+  <div class="wrap about">
+    <div class="about__media" data-rv><img src="img/about.jpg" alt="Servis počítačů" loading="lazy"><div class="about__badge"><b>Data v bezpečí</b>vaše soubory nikdy neopouštějí servis</div></div>
+    <div><p class="eyebrow">O nás</p><h2 data-rv>Technici, kteří <em>vysvětlí</em></h2><p data-rv>Bit založili dva studenti VUT, kteří opravovali počítače spolužákům. Dnes máme servis v centru Brna a staráme se o IT 60 firem.</p><ul class="points" data-rv><li>Diagnostika zdarma</li><li>Cena předem, bez překvapení</li><li>Svoz a rozvoz po Brně</li></ul><div class="stats" data-rv><div><b data-count="24 h">24 h</b><span>běžná oprava</span></div><div><b data-count="11 000">11 000</b><span>opravených zařízení</span></div><div><b data-count="6 měs.">6 měs.</b><span>záruka</span></div></div></div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" aria-label="Galerie">
+  <div class="wrap"><div class="gal"><a href="img/p4.jpg" data-zoom data-rv><img src="img/p4.jpg" alt="Nářadí na opravy" loading="lazy"></a><a href="img/p5.jpg" data-zoom data-rv><img src="img/p5.jpg" alt="Procesor zblízka" loading="lazy"></a><a href="img/p6.jpg" data-zoom data-rv><img src="img/p6.jpg" alt="Pracovní stůl technika" loading="lazy"></a><a href="img/p2.jpg" data-zoom data-rv><img src="img/p2.jpg" alt="Technik opravuje telefon" loading="lazy"></a></div></div>
+</section>
+
+<section class="sec" id="steps" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><div><p class="eyebrow">Jak to funguje</p><h2 data-rv>Jak to <em>probíhá</em></h2></div></div>
+    <div class="steps"><div class="step" data-rv><h3>Přineste</h3><p>Nebo si zařízení vyzvedneme.</p></div><div class="step" data-rv><h3>Diagnostika</h3><p>Zdarma do 2 hodin.</p></div><div class="step" data-rv><h3>Oprava</h3><p>Po vašem schválení ceny.</p></div><div class="step" data-rv><h3>Převzetí</h3><p>Se zárukou 6 měsíců.</p></div></div>
+  </div>
+</section>
+
+<section class="sec" id="reviews" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">Recenze</p>
+    <div class="rvs"><div class="rvs__t" data-slides><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Zachránili mi data z rozbitého disku, včetně fotek dětí. Děkuju!”</blockquote><cite><i>A</i><span><b>Alena Moravcová</b><small>zákaznice</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“SSD upgrade a notebook je jako nový. Rychlé a levné.”</blockquote><cite><i>F</i><span><b>Filip Šebesta</b><small>student</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Starají se o IT naší kanceláře. Spolehliví a rychlí.”</blockquote><cite><i>I</i><span><b>Ing. Pavla Kubíčková</b><small>jednatelka</small></span></cite></figure></div></div>
+    <div class="rvs__nav"><button type="button" data-prev aria-label="Předchozí"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button type="button" data-next aria-label="Další"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><div class="dots" data-dots></div></div>
+  </div>
+</section>
+
+<section class="sec" id="faq" style="padding-top:0">
+  <div class="wrap faqw">
+    <div><p class="eyebrow">Časté dotazy</p><h2 data-rv>Časté <em>dotazy</em></h2><p class="lead">Nenašli jste odpověď? Napište nám, odpovídáme rychle.</p></div>
+    <div class="faq"><details><summary>Jak dlouho oprava trvá?<i aria-hidden="true"></i></summary><p>Většina oprav do 24 hodin.</p></details><details><summary>Co když se oprava nevyplatí?<i aria-hidden="true"></i></summary><p>Řekneme vám to rovnou a diagnostika je zdarma.</p></details><details><summary>Opravujete Macy?<i aria-hidden="true"></i></summary><p>Ano, MacBooky i iMacy.</p></details><details><summary>Máte zápůjčku?<i aria-hidden="true"></i></summary><p>Pro firmy zapůjčíme náhradní notebook.</p></details></div>
+  </div>
+</section>
+
+<section class="sec" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="book" data-rv>
+      <div>
+        <h2>Objednejte <em>opravu</em></h2>
+        <p class="lead">Ozveme se do hodiny s termínem.</p>
+        <ul class="info">
+          <li><small>Adresa</small><span>Kounicova 20, 602 00 Brno</span></li>
+          <li><small>Telefon</small><a href="tel:+420555541020">+420 555 541 020</a></li>
+          <li><small>E-mail</small><a href="mailto:servis@itbit.cz">servis@itbit.cz</a></li>
+          <li><small>Otevírací doba</small><span>Po–Pá 9:00–19:00, So 10:00–14:00</span></li>
+        </ul>
+      </div>
+      <form class="form" data-form novalidate>
+        <div class="fld"><label for="f-name">Vaše jméno</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="fld"><label for="f-phone">Telefon</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required placeholder="+420 …"></div>
+        <div class="fld"><label for="f-type">Zařízení</label><select id="f-type" name="type"><option>Notebook</option><option>Počítač</option><option>Telefon</option><option>Tablet</option><option>IT pro firmu</option></select></div>
+        <div class="fld"><label for="f-date">Preferovaný termín</label><input id="f-date" name="date" type="date"></div>
+        <div class="picked"><b>Vybráno</b><span data-picked></span></div>
+        <div class="fld fld--w"><label for="f-msg">Chcete nám něco vzkázat?</label><textarea id="f-msg" name="msg"></textarea></div>
+        <button class="btn" type="submit">Odeslat poptávku <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <div class="form__ok" aria-live="polite">Děkujeme! Brzy se vám ozveme.</div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft__big" aria-hidden="true">IT servis Bit</div>
+    <div class="ft__row"><span>© <span data-year>2026</span> IT servis Bit · Brno. Všechna práva vyhrazena.</span><nav><a href="#offer">Ceník</a><a href="#faq">Časté dotazy</a><a href="#top">Nahoru ↑</a></nav></div>
+  </div>
+</footer>
+
+<div class="lb" data-lb role="dialog" aria-modal="true"><img alt=""></div>
+<div class="toast" data-toast role="status" aria-live="polite"></div>
+<script>window.__T={"sent": "Děkujeme! Ozveme se do 2 hodin.", "check": "Zkontrolujte prosím označená pole", "added": "Přidáno", "none": "Zatím nic — klikněte na + u položky"}</script>
+<script src="js/script.js"></script>
+</body>
+</html>

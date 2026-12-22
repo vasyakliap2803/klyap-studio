@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lodě Vltava — půjčovna lodí v Českém Krumlově</title>
+  <meta name="description" content="Půjčovna kanoí a raftů, sjíždění Vltavy s dopravou a kempy. Český Krumlov a okolí.">
+  <meta name="theme-color" content="#0b1714">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="progress" data-progress></div>
+<header class="hd" data-hd>
+  <div class="wrap hd__in">
+    <a href="#top" class="logo" aria-label="Lodě Vltava"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2C12 14 6 20 6 26a14 14 0 0 0 28 0c0-6-6-12-14-24z" fill="#5ce1b4"/><circle cx="20" cy="27" r="5" fill="currentColor"/></svg><span>Lodě Vltava</span></a>
+    <nav class="nav" aria-label="Menu">
+      <a href="#offer">Trasy</a><a href="#about">O nás</a><a href="#reviews">Recenze</a><a href="#faq">Časté dotazy</a><a href="#contact">Kontakt</a>
+    </nav>
+    <a href="#contact" class="btn btn--sm hd__cta">Rezervovat loď <span class="pick-count" data-pick-count>0</span></a>
+    <button class="burger" type="button" data-burger aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="top"><div class="hero__bg" data-tilt><img src="img/hero.jpg" alt="Kanoe na řece" fetchpriority="high"></div><div class="wrap">
+<p class="eyebrow" data-in style="--i:60ms">Český Krumlov · Vltava</p><h1><span class="ln"><span style="--i:120ms">Řeka</span></span><span class="ln"><span style="--i:230ms"><em>volá.</em></span></span></h1><div class="hero__row"><p class="lead" data-in style="--i:420ms">Kanoe, rafty a kajaky na nejkrásnějším úseku Vltavy. Odvezeme vás na start, lodě vyzvedneme v cíli.</p><div class="hero__btns" data-in style="--i:540ms"><a href="#contact" class="btn">Rezervovat loď <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#offer" class="btn btn--ghost">Trasy</a></div></div></div></section>
+
+<div class="marq" aria-hidden="true"><div class="marq__t"><span>Kanoe</span><span>Rafty</span><span>Kajaky</span><span>Doprava</span><span>Kempy</span></div><div class="marq__t"><span>Kanoe</span><span>Rafty</span><span>Kajaky</span><span>Doprava</span><span>Kempy</span></div></div>
+
+<section class="sec" id="offer">
+  <div class="wrap">
+    <div class="head"><div><p class="eyebrow">Trasy</p><h2 data-rv>Trasy &amp; <em>lodě</em></h2></div><p class="lead" data-rv>Ceny za loď včetně vesel, vest a barelu. Klikněte na + a přidejte k rezervaci.</p></div>
+    <div class="tabs" role="tablist"><button class="tab" type="button" role="tab" aria-selected="true" data-tab="all">Vše</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t0">Jednodenní</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t1">Vícedenní</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t2">Lodě</button></div>
+    <div class="items"><article class="it it--img" data-item="t0" data-rv><img src="img/p1.jpg" alt="Kajak na vodě" loading="lazy"><div class="it__b"><span class="it__tag">Jednodenní</span><h3>Vyšší Brod → Krumlov</h3><p>33 km, 6–8 hodin, nejkrásnější úsek.</p><div class="it__f"><span class="price">1 290 Kč</span><button class="add" type="button" data-pick="Vyšší Brod → Krumlov" aria-pressed="false" aria-label="Přidat do poptávky: Vyšší Brod → Krumlov"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it it--img" data-item="t0" data-rv><img src="img/p2.jpg" alt="Vodáci na řece" loading="lazy"><div class="it__b"><span class="it__tag">Jednodenní</span><h3>Krumlov → Zlatá Koruna</h3><p>13 km, 3 hodiny, ideální pro rodiny.</p><div class="it__f"><span class="price">890 Kč</span><button class="add" type="button" data-pick="Krumlov → Zlatá Koruna" aria-pressed="false" aria-label="Přidat do poptávky: Krumlov → Zlatá Koruna"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it it--img" data-item="t1" data-rv><img src="img/p3.jpg" alt="Město u řeky" loading="lazy"><div class="it__b"><span class="it__tag">Vícedenní</span><h3>Tři dny po Vltavě</h3><p>Vyšší Brod → Boršov, kempy po cestě.</p><div class="it__f"><span class="price">2 990 Kč</span><button class="add" type="button" data-pick="Tři dny po Vltavě" aria-pressed="false" aria-label="Přidat do poptávky: Tři dny po Vltavě"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it" data-item="t2" data-rv><span class="it__tag">Lodě</span><h3>Raft pro 6 osob</h3><p>Pro partu nebo firemní akci.</p><div class="it__f"><span class="price">2 400 Kč/den</span><button class="add" type="button" data-pick="Raft pro 6 osob" aria-pressed="false" aria-label="Přidat do poptávky: Raft pro 6 osob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article><article class="it" data-item="t2" data-rv><span class="it__tag">Lodě</span><h3>Kajak</h3><p>Pro jednoho, rychlý a obratný.</p><div class="it__f"><span class="price">690 Kč/den</span><button class="add" type="button" data-pick="Kajak" aria-pressed="false" aria-label="Přidat do poptávky: Kajak"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article><article class="it" data-item="t1" data-rv><span class="it__tag">Vícedenní</span><h3>Týden na řece</h3><p>Lenora → Boršov s dopravou.</p><div class="it__f"><span class="price">4 900 Kč</span><button class="add" type="button" data-pick="Týden na řece" aria-pressed="false" aria-label="Přidat do poptávky: Týden na řece"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article></div>
+  </div>
+</section>
+
+<section class="sec" id="about" style="padding-top:0">
+  <div class="wrap about">
+    <div class="about__media" data-rv><img src="img/about.jpg" alt="Řeka v létě" loading="lazy"><div class="about__badge"><b>Doprava v ceně</b>odvezeme vás i lodě</div></div>
+    <div><p class="eyebrow">O nás</p><h2 data-rv>Na řece <em>doma</em></h2><p data-rv>Lodě Vltava vede vodák Honza Brabec, který Vltavu sjel více než stokrát. Známe každý jez, každou hospodu na břehu a nejlepší místa na koupání.</p><ul class="points" data-rv><li>Odvoz na start a z cíle</li><li>Mapa jezů a kempů zdarma</li><li>Úschovna aut a zavazadel</li></ul><div class="stats" data-rv><div><b data-count="300">300</b><span>lodí</span></div><div><b data-count="7">7</b><span>tras</span></div><div><b data-count="20 let">20 let</b><span>na řece</span></div></div></div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" aria-label="Galerie">
+  <div class="wrap"><div class="gal"><a href="img/p4.jpg" data-zoom data-rv><img src="img/p4.jpg" alt="Lodě na břehu" loading="lazy"></a><a href="img/p5.jpg" data-zoom data-rv><img src="img/p5.jpg" alt="Rafting" loading="lazy"></a><a href="img/p6.jpg" data-zoom data-rv><img src="img/p6.jpg" alt="Klidná řeka" loading="lazy"></a><a href="img/p2.jpg" data-zoom data-rv><img src="img/p2.jpg" alt="Vodáci na řece" loading="lazy"></a></div></div>
+</section>
+
+<section class="sec" id="steps" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><div><p class="eyebrow">Jak to funguje</p><h2 data-rv>Jak to <em>funguje</em></h2></div></div>
+    <div class="steps"><div class="step" data-rv><h3>Rezervace</h3><p>Vyberte trasu a lodě.</p></div><div class="step" data-rv><h3>Sraz</h3><p>V půjčovně v Krumlově.</p></div><div class="step" data-rv><h3>Odvoz</h3><p>Na start trasy.</p></div><div class="step" data-rv><h3>Pluje se</h3><p>Lodě vyzvedneme v cíli.</p></div></div>
+  </div>
+</section>
+
+<section class="sec" id="reviews" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">Recenze</p>
+    <div class="rvs"><div class="rvs__t" data-slides><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Perfektní organizace, lodě v dobrém stavu a skvělé tipy na cestu.”</blockquote><cite><i>L</i><span><b>Lukáš Vávra</b><small>vodák</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Jeli jsme s dětmi Krumlov → Zlatá Koruna. Zážitek na celý život.”</blockquote><cite><i>J</i><span><b>Jitka Burešová</b><small>maminka</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Firemní raftování dopadlo skvěle. Doporučujeme.”</blockquote><cite><i>T</i><span><b>Tomáš Hruška</b><small>HR manažer</small></span></cite></figure></div></div>
+    <div class="rvs__nav"><button type="button" data-prev aria-label="Předchozí"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button type="button" data-next aria-label="Další"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><div class="dots" data-dots></div></div>
+  </div>
+</section>
+
+<section class="sec" id="faq" style="padding-top:0">
+  <div class="wrap faqw">
+    <div><p class="eyebrow">Časté dotazy</p><h2 data-rv>Časté <em>dotazy</em></h2><p class="lead">Nenašli jste odpověď? Napište nám, odpovídáme rychle.</p></div>
+    <div class="faq"><details><summary>Musím umět plavat?<i aria-hidden="true"></i></summary><p>Doporučujeme, ale vesty jsou povinné a v ceně.</p></details><details><summary>Jaká je sezóna?<i aria-hidden="true"></i></summary><p>Od 1. května do konce září.</p></details><details><summary>Můžou jet děti?<i aria-hidden="true"></i></summary><p>Ano, od 3 let s vestou, kterou zapůjčíme.</p></details><details><summary>Co když bude málo vody?<i aria-hidden="true"></i></summary><p>Vltava je sjízdná celé léto díky Lipnu.</p></details></div>
+  </div>
+</section>
+
+<section class="sec" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="book" data-rv>
+      <div>
+        <h2>Rezervujte <em>loď</em></h2>
+        <p class="lead">V červenci a srpnu rezervujte aspoň týden předem.</p>
+        <ul class="info">
+          <li><small>Adresa</small><span>Rooseveltova 28, 381 01 Český Krumlov</span></li>
+          <li><small>Telefon</small><a href="tel:+420555380028">+420 555 380 028</a></li>
+          <li><small>E-mail</small><a href="mailto:lode@lodevltava.cz">lode@lodevltava.cz</a></li>
+          <li><small>Otevírací doba</small><span>Květen–září denně 8:00–19:00</span></li>
+        </ul>
+      </div>
+      <form class="form" data-form novalidate>
+        <div class="fld"><label for="f-name">Vaše jméno</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="fld"><label for="f-phone">Telefon</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required placeholder="+420 …"></div>
+        <div class="fld"><label for="f-type">Trasa</label><select id="f-type" name="type"><option>Vyšší Brod → Krumlov</option><option>Krumlov → Zlatá Koruna</option><option>Vícedenní</option><option>Raft pro skupinu</option></select></div>
+        <div class="fld"><label for="f-date">Preferovaný termín</label><input id="f-date" name="date" type="date"></div>
+        <div class="picked"><b>Vybráno</b><span data-picked></span></div>
+        <div class="fld fld--w"><label for="f-msg">Chcete nám něco vzkázat?</label><textarea id="f-msg" name="msg"></textarea></div>
+        <button class="btn" type="submit">Odeslat poptávku <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <div class="form__ok" aria-live="polite">Děkujeme! Brzy se vám ozveme.</div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft__big" aria-hidden="true">Lodě Vltava</div>
+    <div class="ft__row"><span>© <span data-year>2026</span> Lodě Vltava · Český Krumlov. Všechna práva vyhrazena.</span><nav><a href="#offer">Trasy</a><a href="#faq">Časté dotazy</a><a href="#top">Nahoru ↑</a></nav></div>
+  </div>
+</footer>
+
+<div class="lb" data-lb role="dialog" aria-modal="true"><img alt=""></div>
+<div class="toast" data-toast role="status" aria-live="polite"></div>
+<script>window.__T={"sent": "Děkujeme! Ozveme se do 2 hodin.", "check": "Zkontrolujte prosím označená pole", "added": "Přidáno", "none": "Zatím nic — klikněte na + u položky"}</script>
+<script src="js/script.js"></script>
+</body>
+</html>

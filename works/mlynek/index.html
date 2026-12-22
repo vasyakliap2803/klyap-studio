@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kavárna Mlýnek — výběrová kavárna v Brně</title>
+  <meta name="description" content="Výběrová káva, domácí dorty a snídaně celý den v centru Brna. Rezervujte si stůl online.">
+  <meta name="theme-color" content="#f4eee6">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="progress" data-progress></div>
+<header class="hd" data-hd>
+  <div class="wrap hd__in">
+    <a href="#top" class="logo" aria-label="Kavárna Mlýnek"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#9c4f2e"/><circle cx="20" cy="20" r="7" fill="currentColor"/></svg><span>Kavárna Mlýnek</span></a>
+    <nav class="nav" aria-label="Menu">
+      <a href="#offer">Nabídka</a><a href="#about">O nás</a><a href="#reviews">Recenze</a><a href="#faq">Časté dotazy</a><a href="#contact">Kontakt</a>
+    </nav>
+    <a href="#contact" class="btn btn--sm hd__cta">Rezervovat stůl <span class="pick-count" data-pick-count>0</span></a>
+    <button class="burger" type="button" data-burger aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="top"><div class="wrap hero__g">
+<div><p class="eyebrow" data-in style="--i:60ms">Veveří · Brno</p><h1><span class="ln"><span style="--i:120ms">Káva, která</span></span><span class="ln"><span style="--i:230ms"><em>voní</em> celou</span></span><span class="ln"><span style="--i:340ms">ulicí</span></span></h1><p class="lead" data-in style="--i:420ms">Pražíme v Brně, pečeme každé ráno a snídaně podáváme až do zavíračky. Malá kavárna s velkým srdcem od roku 2015.</p><div class="hero__btns" data-in style="--i:540ms"><a href="#contact" class="btn">Rezervovat stůl <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#offer" class="btn btn--ghost">Prohlédnout menu</a></div><div class="hero__mini" data-in style="--i:660ms"><div><b>2015</b><span>jsme tu od</span></div><div><b>14</b><span>druhů dortů týdně</span></div></div></div>
+<div class="hero__wrapm" data-in style="--i:300ms"><svg class="hero__spin" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="c" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><text><textPath href="#c">• Kavárna Mlýnek • Brno • od 2015 </textPath></text></svg><div class="hero__media" data-tilt><img src="img/hero.jpg" alt="Šálek espressa" fetchpriority="high"></div>
+<div class="hero__chip"><b>4,9</b><span>hodnocení na Googlu</span></div></div>
+</div></section>
+
+<div class="marq" aria-hidden="true"><div class="marq__t"><span>Flat white</span><span>Mrkvový dort</span><span>Avokádový toast</span><span>Filtr V60</span><span>Domácí limonáda</span></div><div class="marq__t"><span>Flat white</span><span>Mrkvový dort</span><span>Avokádový toast</span><span>Filtr V60</span><span>Domácí limonáda</span></div></div>
+
+<section class="sec" id="offer">
+  <div class="wrap">
+    <div class="head"><div><p class="eyebrow">Nabídka</p><h2 data-rv>Naše <em>menu</em></h2></div><p class="lead" data-rv>Všechno připravujeme na místě. Klikněte na + a přidejte si položku k rezervaci.</p></div>
+    <div class="tabs" role="tablist"><button class="tab" type="button" role="tab" aria-selected="true" data-tab="all">Vše</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t0">Káva</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t1">Snídaně</button><button class="tab" type="button" role="tab" aria-selected="false" data-tab="t2">Dorty</button></div>
+    <div class="items"><article class="it it--img" data-item="t0" data-rv><img src="img/p1.jpg" alt="Flat white s latte art" loading="lazy"><div class="it__b"><span class="it__tag">Káva</span><h3>Flat white</h3><p>Dvojité espresso z naší pražírny s jemně našlehaným mlékem.</p><div class="it__f"><span class="price">79 Kč</span><button class="add" type="button" data-pick="Flat white" aria-pressed="false" aria-label="Přidat do poptávky: Flat white"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it it--img" data-item="t1" data-rv><img src="img/p2.jpg" alt="Kousek dortu" loading="lazy"><div class="it__b"><span class="it__tag">Snídaně</span><h3>Snídaně Mlýnek</h3><p>Vejce Benedikt, kváskový chléb, salát a čerstvý džus.</p><div class="it__f"><span class="price">189 Kč</span><button class="add" type="button" data-pick="Snídaně Mlýnek" aria-pressed="false" aria-label="Přidat do poptávky: Snídaně Mlýnek"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it it--img" data-item="t2" data-rv><img src="img/p3.jpg" alt="Snídaně na stole" loading="lazy"><div class="it__b"><span class="it__tag">Dorty</span><h3>Mrkvový dort</h3><p>Vláčný korpus, ořechy a krémový sýr. Recept babičky Věry.</p><div class="it__f"><span class="price">95 Kč</span><button class="add" type="button" data-pick="Mrkvový dort" aria-pressed="false" aria-label="Přidat do poptávky: Mrkvový dort"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div></article><article class="it" data-item="t0" data-rv><span class="it__tag">Káva</span><h3>Filtrovaná káva V60</h3><p>Výběrová Etiopie nebo Kolumbie podle sezóny.</p><div class="it__f"><span class="price">89 Kč</span><button class="add" type="button" data-pick="Filtrovaná káva V60" aria-pressed="false" aria-label="Přidat do poptávky: Filtrovaná káva V60"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article><article class="it" data-item="t1" data-rv><span class="it__tag">Snídaně</span><h3>Avokádový toast</h3><p>Kvásek, avokádo, sázené vejce a chilli.</p><div class="it__f"><span class="price">165 Kč</span><button class="add" type="button" data-pick="Avokádový toast" aria-pressed="false" aria-label="Přidat do poptávky: Avokádový toast"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article><article class="it" data-item="t2" data-rv><span class="it__tag">Dorty</span><h3>Cheesecake</h3><p>Pečený, s lesním ovocem.</p><div class="it__f"><span class="price">99 Kč</span><button class="add" type="button" data-pick="Cheesecake" aria-pressed="false" aria-label="Přidat do poptávky: Cheesecake"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></article></div>
+  </div>
+</section>
+
+<section class="sec" id="about" style="padding-top:0">
+  <div class="wrap about">
+    <div class="about__media" data-rv><img src="img/about.jpg" alt="Interiér kavárny" loading="lazy"><div class="about__badge"><b>Vlastní pražírna</b>káva pražená 2 km od kavárny</div></div>
+    <div><p class="eyebrow">O nás</p><h2 data-rv>Malá kavárna, <em>velká</em> láska</h2><p data-rv>Mlýnek jsme otevřeli v bývalém mlynářském krámku. Dodnes tu melete kávu na původním dřevěném pultu a každý dort peče naše cukrářka Klára.</p><ul class="points" data-rv><li>Káva z vlastní brněnské pražírny</li><li>Mléko z rodinné farmy z Vysočiny</li><li>Rostlinná mléka bez příplatku</li></ul><div class="stats" data-rv><div><b data-count="2015">2015</b><span>jsme tu od</span></div><div><b data-count="14">14</b><span>druhů dortů týdně</span></div><div><b data-count="7:30">7:30</b><span>otevíráme</span></div></div></div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" aria-label="Galerie">
+  <div class="wrap"><div class="gal"><a href="img/p4.jpg" data-zoom data-rv><img src="img/p4.jpg" alt="Barista připravuje kávu" loading="lazy"></a><a href="img/p5.jpg" data-zoom data-rv><img src="img/p5.jpg" alt="Kavárna s výlohou" loading="lazy"></a><a href="img/p6.jpg" data-zoom data-rv><img src="img/p6.jpg" alt="Zákusky ve vitríně" loading="lazy"></a><a href="img/p2.jpg" data-zoom data-rv><img src="img/p2.jpg" alt="Kousek dortu" loading="lazy"></a></div></div>
+</section>
+
+<section class="sec" id="steps" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><div><p class="eyebrow">Jak to funguje</p><h2 data-rv>Rezervace ve <em>čtyřech</em> krocích</h2></div></div>
+    <div class="steps"><div class="step" data-rv><h3>Vyberte</h3><p>Klikněte na + u čehokoli z menu.</p></div><div class="step" data-rv><h3>Zvolte čas</h3><p>Stůl držíme 15 minut.</p></div><div class="step" data-rv><h3>Potvrdíme</h3><p>Pošleme SMS s potvrzením.</p></div><div class="step" data-rv><h3>Užijte si</h3><p>Káva už na vás čeká.</p></div></div>
+  </div>
+</section>
+
+<section class="sec" id="reviews" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">Recenze</p>
+    <div class="rvs"><div class="rvs__t" data-slides><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Nejlepší flat white v Brně a mrkvový dort, kvůli kterému se vracím každý týden.”</blockquote><cite><i>T</i><span><b>Tereza Novotná</b><small>stálá zákaznice</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Útulné místo na práci i na rande. Obsluha je milá a rychlá.”</blockquote><cite><i>J</i><span><b>Jakub Dvořák</b><small>host</small></span></cite></figure><figure class="rv"><div class="stars" aria-label="5/5">★★★★★</div><blockquote>“Snídaně jsou výborné a porce opravdu poctivé.”</blockquote><cite><i>L</i><span><b>Lucie Králová</b><small>foodblogerka</small></span></cite></figure></div></div>
+    <div class="rvs__nav"><button type="button" data-prev aria-label="Předchozí"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button type="button" data-next aria-label="Další"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><div class="dots" data-dots></div></div>
+  </div>
+</section>
+
+<section class="sec" id="faq" style="padding-top:0">
+  <div class="wrap faqw">
+    <div><p class="eyebrow">Časté dotazy</p><h2 data-rv>Časté <em>dotazy</em></h2><p class="lead">Nenašli jste odpověď? Napište nám, odpovídáme rychle.</p></div>
+    <div class="faq"><details><summary>Máte bezlepkové dorty?<i aria-hidden="true"></i></summary><p>Ano, každý den alespoň jeden bezlepkový a jeden veganský.</p></details><details><summary>Můžu si objednat dort na oslavu?<i aria-hidden="true"></i></summary><p>Ano, s předstihem 3 dnů. Napište nám přes formulář.</p></details><details><summary>Je u vás Wi-Fi?<i aria-hidden="true"></i></summary><p>Ano, rychlá a zdarma. Zásuvky jsou u většiny stolů.</p></details><details><summary>Můžu přijít se psem?<i aria-hidden="true"></i></summary><p>Psi jsou vítáni, miska s vodou je u dveří.</p></details></div>
+  </div>
+</section>
+
+<section class="sec" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="book" data-rv>
+      <div>
+        <h2>Rezervujte si <em>stůl</em></h2>
+        <p class="lead">Odpovídáme do 30 minut během otevírací doby.</p>
+        <ul class="info">
+          <li><small>Adresa</small><span>Veveří 41, 602 00 Brno</span></li>
+          <li><small>Telefon</small><a href="tel:+420555104141">+420 555 104 141</a></li>
+          <li><small>E-mail</small><a href="mailto:ahoj@kavarnamlynek.cz">ahoj@kavarnamlynek.cz</a></li>
+          <li><small>Otevírací doba</small><span>Po–Pá 7:30–19:00, So–Ne 9:00–18:00</span></li>
+        </ul>
+      </div>
+      <form class="form" data-form novalidate>
+        <div class="fld"><label for="f-name">Vaše jméno</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="fld"><label for="f-phone">Telefon</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required placeholder="+420 …"></div>
+        <div class="fld"><label for="f-type">Počet osob</label><select id="f-type" name="type"><option>1–2 osoby</option><option>3–4 osoby</option><option>5–8 osob</option><option>Oslava</option></select></div>
+        <div class="fld"><label for="f-date">Preferovaný termín</label><input id="f-date" name="date" type="date"></div>
+        <div class="picked"><b>Vybráno</b><span data-picked></span></div>
+        <div class="fld fld--w"><label for="f-msg">Chcete nám něco vzkázat?</label><textarea id="f-msg" name="msg"></textarea></div>
+        <button class="btn" type="submit">Odeslat poptávku <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <div class="form__ok" aria-live="polite">Děkujeme! Brzy se vám ozveme.</div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft__big" aria-hidden="true">Kavárna Mlýnek</div>
+    <div class="ft__row"><span>© <span data-year>2026</span> Kavárna Mlýnek · Brno. Všechna práva vyhrazena.</span><nav><a href="#offer">Nabídka</a><a href="#faq">Časté dotazy</a><a href="#top">Nahoru ↑</a></nav></div>
+  </div>
+</footer>
+
+<div class="lb" data-lb role="dialog" aria-modal="true"><img alt=""></div>
+<div class="toast" data-toast role="status" aria-live="polite"></div>
+<script>window.__T={"sent": "Děkujeme! Ozveme se do 2 hodin.", "check": "Zkontrolujte prosím označená pole", "added": "Přidáno", "none": "Zatím nic — klikněte na + u položky"}</script>
+<script src="js/script.js"></script>
+</body>
+</html>
